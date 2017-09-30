@@ -4,7 +4,9 @@
 
 The user inputs text such as:
 
-`{"ShipA":{"VesselData":{"Length":100, "Breadth":30, "Depth":8, "Draft":5, "BlockCoefficient":0.75, "PrismaticCoefficient":0.8},"ObjectsData":{"Engine":{"General":{"Type": "Engine", "Length":2, "Width":4, "Height":2}, "Capabilities": {"RPM": 500}}}, "HullData":{"Offsets":{"Data":[1, 2, 3]}}}}`
+```
+{"ShipA":{"VesselData":{"Length":100, "Breadth":30, "Depth":8, "Draft":5, "BlockCoefficient":0.75, "PrismaticCoefficient":0.8},"ObjectsData":{"Engine":{"General":{"Type": "Engine", "Length":2, "Width":4, "Height":2}, "Capabilities": {"RPM": 500}}}, "HullData":{"Offsets":{"Data":[1, 2, 3]}}}}
+```
 
 # Output
 
@@ -12,7 +14,7 @@ Given a text input, the user can obtain a chain of outputs, each associated with
 
 ## Update values
 
-Pretty form of the text as a JSON element. For the example input, it would show as:
+Pretty form of the text as a JSON element. For the input example, it would show as:
 
 ```{
     "ShipA": {
