@@ -1,0 +1,1 @@
+Add lab projects on a grid/table view.
