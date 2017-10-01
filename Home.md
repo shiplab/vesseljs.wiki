@@ -8,3 +8,6 @@ the current version is v.0.1
 * [Introduction]()
 * [Project](https://github.com/hmgaspar/vesseljs/wiki/Projects)
 * [Ship as an Object](https://github.com/hmgaspar/vesseljs/wiki/Ship-as-an-Object)
+* [Propellers and Actuator]()
+* [Dynamic Positioning]()
+* [Fuel Calculation]()
