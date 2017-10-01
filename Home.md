@@ -7,4 +7,4 @@ the current version is v.0.1
 ##   Resources
 * [Introduction]()
 * [Project](https://github.com/hmgaspar/vesseljs/wiki/Projects)
-* 
+* [Ship as an Object]()
