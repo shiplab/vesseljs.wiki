@@ -12,13 +12,14 @@ There is a pre-loaded input included in the app, located in the [PX121_ship.js f
 
 # Output
 
-Given a text input, the user can obtain a chain of outputs, each associated with their respective buttons.
+Given a text input, the user can obtain a chain of outputs, each associated with their respective button.
 
 ## Update values
 
-Pretty form of the text as a JSON element. For the input written, it would show as:
+The string is converted to a JSON element and displayed on its pretty form. For the input written above, it would show as:
 
-```{
+```
+{
     "ShipA": {
         "VesselData": {
             "Length": 100,
