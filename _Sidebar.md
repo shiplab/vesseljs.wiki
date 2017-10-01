@@ -5,3 +5,4 @@ Ship Design and Operation Lab
 
 - [[Home]]
 - [[Projects]]
+-[[Ship as an Object]]
