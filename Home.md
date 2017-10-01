@@ -1,0 +1,1 @@
+**vessel.js** is a Javascript library that has been developed by the Ship Design and Operation Lab of the Norwegian University of Science and Technology(NTNU)
