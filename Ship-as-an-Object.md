@@ -65,7 +65,7 @@ Estimation of the ship's longitudinal center of gravity.
 
 ## Create Scene
 
-Create a new WebGL 3D scene to visualize the ship model. Currently, the model is loaded statically from the [PX121_DBB.csv file](https://github.com/hmgaspar/vesseljs/blob/master/PX121_DBB.csv).
+Create a new WebGL 3D scene to visualize the ship model. Currently, the model is loaded from the [PX121_DBB.csv file](https://github.com/hmgaspar/vesseljs/blob/master/PX121_DBB.csv).
 
 ## Update Blocks
 
