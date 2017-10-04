@@ -10,9 +10,9 @@ This page showcases some of the Ship Lab projects.
         <td width="25%">SFI Group System<br><a href="https://github.com/icarofonseca/ShipLab/tree/master/SFI%20Tools"><img width="133" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SFI_Triangle.png/1024px-SFI_Triangle.png"></a></td>
     </tr>
     <tr valign="top">
-        <td width="25%">Placeholder<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
-        <td width="25%">Placeholder<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
-        <td width="25%">Placeholder<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
-        <td width="25%">Placeholder<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 1<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 2<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 3<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 4<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
     </tr>
 </table>
