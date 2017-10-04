@@ -1,1 +1,3 @@
-Add lab projects on a grid/table view.
+> [Wiki](Home) ▸ **Projects**
+
+This page showcases some of the Ship Lab projects.
