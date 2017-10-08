@@ -1,77 +1,18 @@
 > [Wiki](Home) ▸ **Ship as an Object**
 
-**Ship as an Object** is an web app for ship conceptual design and evaluation with an object oriented paradigm.
+**Ship as an Object** is an web app for ship conceptual design and evaluation with an object-oriented paradigm.
 
-# Input
+## Demo
 
-The user inputs text such as:
+To follow this demo, open the following page: https://hmgaspar.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
-```
-{"ShipA":{"VesselData":{"Length":100, "Breadth":30, "Depth":8, "Draft":5, "BlockCoefficient":0.75, "PrismaticCoefficient":0.8},"ObjectsData":{"Engine":{"General":{"Type": "Engine", "Length":2, "Width":4, "Height":2}, "Capabilities": {"RPM": 500}}}, "HullData":{"Offsets":{"Data":[1, 2, 3]}}}}
-```
+The app receives a JSON file with ship model data as input. A pre-loaded input file is included in the app.
 
-There is a pre-loaded input included in the app, located in the [PX121_ship.js file](https://github.com/hmgaspar/vesseljs/blob/master/PX121_ship.js).
+The app returns an expandable tree representation of the JSON object and a 3D scene generated from the model in the file. The outputs can be updated with new model data. To do that, download the sample file [PX121.json](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json). Open it on your computer using an text editor and save the modifications. Then, on the web page, click on the `Choose File` button, locate and open the modified file. The outputs will be updated with the new model data.
 
-# Output
+## JSON input file
 
-Given a text input, the user can obtain a chain of outputs, each associated with their respective button.
-
-## Update values
-
-The string is converted to a JSON element and displayed on its pretty form. For the input written above, it would show as:
-
-```
-{
-    "ShipA": {
-        "VesselData": {
-            "Length": 100,
-            "Breadth": 30,
-            "Depth": 8,
-            "Draft": 5,
-            "BlockCoefficient": 0.75,
-            "PrismaticCoefficient": 0.8
-        },
-        "ObjectsData": {
-            "Engine": {
-                "General": {
-                    "Type": "Engine",
-                    "Length": 2,
-                    "Width": 4,
-                    "Height": 2
-                },
-                "Capabilities": {
-                    "RPM": 500
-                }
-            }
-        },
-        "HullData": {
-            "Offsets": {
-                "Data": [
-                    1,
-                    2,
-                    3
-                ]
-            }
-        }
-    }
-}
-```
-
-## Calculate Cost
-
-Estimation of the total ship cost.
-
-## Calculate LCG
-
-Estimation of the ship's longitudinal center of gravity.
-
-## Create Scene
-
-Create a new WebGL 3D scene to visualize the ship model. Currently, the model is loaded from the [PX121_DBB.csv file](https://github.com/hmgaspar/vesseljs/blob/master/PX121_DBB.csv).
-
-## Update Blocks
-
-Update the last scene based on a new text input.
+The JSON file should read as [PX121.json](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json).
 
 ## Credited Libraries
 
