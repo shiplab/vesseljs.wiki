@@ -1,7 +1,12 @@
 # Dynamic Positioning Systems
+The Norwegian classification society(DnV) defines DP as a free-floating vessel which maintains its position( fixed location or predetermined track) exclusively by means of thrusters. 
+
 > the great success with PID-based autopilot systems in the 70s and the development of local area positioning systems suggest that 3 decoupled PID controllers could be used to control the horizontal motion of a ship in surge,sway and yaw exclusively by means of thruster and propellers[FOSSEN,2014 p. 231]
 
-The concept was called Dynamic Positioning(DP) system and it is ones of main applications for the Guidance,Navigation and Control (GNC) system in marine craft.
+The concept was called Dynamic Positioning(DP) system and it is ones of main applications for the Guidance,Navigation and Control (GNC) system in marine craft. 
+
+
+
 ## Main Components
 
 
@@ -20,3 +25,5 @@ Model is the dynamic of the marine craft due the environment and the actuators. 
 If Guidance is where we should go, and control is how should we do it, Navigation  tries to answer where are we in terms of the path. More specific is the science of directing a craft by determined its position(velocity and acceleration as well),course and distance traveled [FOSSEN, 2014]. This usually done by the Global Navigation Satellite System (GNSS) combined with motion sensors.The system also feature observers that filter and estimate all variables necessary for the guidance system. The advances ones uses observers like Kalman filter and inertial navigation system (INS).
 
 ## Case Study 1
+
+DP system is the control of the surge, sway and yaw by the means of thruster. Therefore the simplest case for it would be:
