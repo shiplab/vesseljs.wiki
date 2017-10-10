@@ -27,4 +27,4 @@ If Guidance is where we should go, and control is how should we do it, Navigatio
 ## Case Study 1
 
 DP system is the control of the surge, sway and yaw by the means of thruster. Therefore the simplest case for it would be:
-![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.pdf)
+![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
