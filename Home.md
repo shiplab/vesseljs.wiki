@@ -4,5 +4,6 @@
 The current version is [v.0.1](https://github.com/hmgaspar/vesseljs/releases/v0.1), on pre-release status.
 
 ##   Resources
-* [Lab Projects](https://github.com/hmgaspar/vesseljs/wiki/Lab-Projects)
 * [Ship as an Object](https://github.com/hmgaspar/vesseljs/wiki/Ship-as-an-Object)
+* [Dynamic Positioning](https://github.com/hmgaspar/vesseljs/wiki/Dynamic-Positioning(DP))
+* [Lab Projects](https://github.com/hmgaspar/vesseljs/wiki/Lab-Projects)
