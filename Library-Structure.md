@@ -18,19 +18,19 @@ Then, in JavaScript, use classes and functions with a `ShipDesign` prefix, like 
 let vessel = new ShipDesign.Vessel(someSpecification);
 ```
 
-* [:page_facing_up:](https://github.com/hmgaspar/vesseljs/blob/master/build/makeBuild.py) **makeBuild.py**
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/build/makeBuild.py) **makeBuild.py**
 
 Python script for building the library source code into the ShipDesign.js file.
 
-### [:file_folder:](https://github.com/hmgaspar/vesseljs/tree/master/examples) examples
+### [📁](https://github.com/hmgaspar/vesseljs/tree/master/examples) examples
 
 
-[:page_facing_up:](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json) **PX121.json**
+[📄](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json) **PX121.json**
 
 The JSON file contains information about the ship and its component blocks.
 
 
 
-### [:file_folder:](https://github.com/hmgaspar/vesseljs/tree/master/source "Folder") source
+### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source "Folder") source
 
 
