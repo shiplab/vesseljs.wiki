@@ -3,6 +3,8 @@
 This page gives a brief outline of the main repository files and its functions. The repository root contains the folders:
 
 * [build](#build)
+* [examples](#examples)
+* [source](#source)
 
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/build "Folder") build
