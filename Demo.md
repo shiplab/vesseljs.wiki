@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Ship as an Object]] ▸ **Demo**
+> [Wiki](Home) ▸ **Demo**
 
 To follow this demo, open the following page: https://hmgaspar.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
