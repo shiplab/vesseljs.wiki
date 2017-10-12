@@ -6,7 +6,7 @@ The app receives a JSON file with ship model data as input. A preloaded input fi
 
 The outputs can be updated with new model data. To do that:
 
-1. Download the sample file [PX121.json](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json).
+1. Download the sample input file [PX121.json](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json).
 
 2. Open it on your computer using a text editor, modify as you wish and save the file.
 
