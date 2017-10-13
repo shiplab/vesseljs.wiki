@@ -38,7 +38,7 @@ DP system is the control of the surge, sway and yaw by the means of thruster. Th
 The Library requires that the vessel.js has some elements in it to proper work, they are:
 * An vessel dynamic behavior, where given the thrust forces, it will return the Yaw, Surge and Sway of it.
 * An Path in terms of desired Yaw,Surge and Sway values.
-* Thrusters parameters.The parameters necessary are the efficiency coefficient, the thruster position,maximum rotation and maximum energy supplied and it.
+* Thrusters parameters.The parameters necessary are the efficiency coefficient, the thruster position,maximum rotation and maximum energy supplied to it.
 
 ### Output
 3D Forces Vectors and their respective position in the vessel. So with a N thrusters in (x,y,z) position the return values will be N 3D Forces vector in the (x,y,z) position.
