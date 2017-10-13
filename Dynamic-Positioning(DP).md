@@ -4,8 +4,10 @@ The Norwegian classification society(DnV) defines DP as a free-floating vessel w
 > the great success with PID-based autopilot systems in the 70s and the development of local area positioning systems suggest that 3 decoupled PID controllers could be used to control the horizontal motion of a ship in surge,sway and yaw exclusively by means of thruster and propellers[FOSSEN,2014 p. 231]
 
 The concept was called Dynamic Positioning(DP) system and it is ones of main applications for the Guidance,Navigation and Control (GNC) system in marine craft. 
-
-
+# Table of Content
+* Main Components
+* Case Study
+* The DP library
 
 ## Main Components
 
@@ -28,3 +30,11 @@ If Guidance is where we should go, and control is how should we do it, Navigatio
 
 DP system is the control of the surge, sway and yaw by the means of thruster. Therefore the simplest case for it would be:
 ![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
+
+## The DP Library
+![DPDiagram](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/DPLibrary01.png)
+### Input
+The Library requires that the vessel.js has some elements in it to proper work, they are:
+* An vessel dynamic behavior, where given a thrust forces, it will return the Yaw, Surge and Sway of it.
+* An Path in terms of desired Yaw,Surge and Sway values.
+* Thrusters parameters.The parameters necessary are a efficiency coefficient   
