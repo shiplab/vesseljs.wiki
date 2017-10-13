@@ -1,5 +1,5 @@
 # What is Dynamic Positioning Systems?
-The Norwegian classification society(DnV) defines DP as a free-floating vessel which maintains its position( fixed location or predetermined track) exclusively by means of thrusters. 
+The Norwegian classification society(DnV) defines it as a free-floating vessel which maintains its position( fixed location or predetermined track) exclusively by means of thrusters. 
 
 > the great success with PID-based autopilot systems in the 70s and the development of local area positioning systems suggest that 3 decoupled PID controllers could be used to control the horizontal motion of a ship in surge,sway and yaw exclusively by means of thruster and propellers[FOSSEN,2014 p. 231]
 
