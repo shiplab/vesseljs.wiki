@@ -1,13 +1,13 @@
-# Dynamic Positioning Systems
+# What is Dynamic Positioning Systems?
 The Norwegian classification society(DnV) defines DP as a free-floating vessel which maintains its position( fixed location or predetermined track) exclusively by means of thrusters. 
 
 > the great success with PID-based autopilot systems in the 70s and the development of local area positioning systems suggest that 3 decoupled PID controllers could be used to control the horizontal motion of a ship in surge,sway and yaw exclusively by means of thruster and propellers[FOSSEN,2014 p. 231]
 
 The concept was called Dynamic Positioning(DP) system and it is ones of main applications for the Guidance,Navigation and Control (GNC) system in marine craft. 
 # Table of Content
-* Main Components
-* Case Study
-* The DP library
+* [Main Components](#main-components)
+* [Case Study](#case-study)
+* [The DP library](#the-dp-library)
 
 ## Main Components
 
@@ -26,15 +26,21 @@ Model is the dynamic of the marine craft due the environment and the actuators. 
 ### Navigation
 If Guidance is where we should go, and control is how should we do it, Navigation  tries to answer where are we in terms of the path. More specific is the science of directing a craft by determined its position(velocity and acceleration as well),course and distance traveled [FOSSEN, 2014]. This usually done by the Global Navigation Satellite System (GNSS) combined with motion sensors.The system also feature observers that filter and estimate all variables necessary for the guidance system. The advances ones uses observers like Kalman filter and inertial navigation system (INS).
 
-## Case Study 1
+## Case Study
 
 DP system is the control of the surge, sway and yaw by the means of thruster. Therefore the simplest case for it would be:
 ![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
 
 ## The DP Library
 ![DPDiagram](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/DPLibrary01.png)
+
 ### Input
 The Library requires that the vessel.js has some elements in it to proper work, they are:
-* An vessel dynamic behavior, where given a thrust forces, it will return the Yaw, Surge and Sway of it.
+* An vessel dynamic behavior, where given the thrust forces, it will return the Yaw, Surge and Sway of it.
 * An Path in terms of desired Yaw,Surge and Sway values.
-* Thrusters parameters.The parameters necessary are a efficiency coefficient   
+* Thrusters parameters.The parameters necessary are the efficiency coefficient, the thruster position,maximum rotation and maximum energy supplied and it.
+
+### Output
+3D Forces Vectors and their respective position in the vessel. So with a N thrusters in (x,y,z) position the return values will be N 3D Forces vector in the (x,y,z) position.
+### Variables
+control error: the difference between the desired path and the current values of the Yaw,Surge,Sway.
