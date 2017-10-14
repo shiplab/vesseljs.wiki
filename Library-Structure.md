@@ -60,7 +60,7 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/Structure.js "Open file") **Structure.js**: defines structure characteristics such as decks and bulkheads.
 
-* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/Vessel.js "Open file") **Vessel.js**: this is the vessel defined by the other classes. The `Vessel` class will also collect the analysis performed by the library as they are implemented.
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/Vessel.js "Open file") **Vessel.js**: this is the vessel defined by the other classes. The `Vessel` class will collect the analysis performed by the library as they are implemented.
 
 * [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/VesselState.js "Open file") **VesselState.js**: stores vessel states for simulation calculations. `VesselState` now mainly accounts for load state, or the states of objects in the ship.
 
