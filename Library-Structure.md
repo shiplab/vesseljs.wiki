@@ -4,7 +4,7 @@ This page gives a brief outline of the main repository files and its functions. 
 
 * [build](#-build)
 * [examples](#-examples)
-* [source](#-source)
+* [source](#-source-)
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/build "Open directory") build [..](#top "Go to parent directory header")
 
@@ -46,7 +46,7 @@ Contains the sub-folders:
 * [ImportExport](#-ImportExport)
 * [functions](#-functions)
 
-### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/CoreClasses "Open directory") CoreClasses [..](#-source "Go to parent directory header")
+### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/CoreClasses "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
 
 Classes for different ship aspects handled by the library.
 
@@ -76,7 +76,7 @@ The object state assignments also have a `baseByGroup`. A group of `baseObjects`
 
 Where assignments of subsequent types override assignments of previous types. The caching and version control of vessel states is incomplete at this stage.
 
-### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/ImportExport "Open directory") ImportExport [..](#-source "Go to parent directory header")
+### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/ImportExport "Open directory") ImportExport [..](#-source- "Go to parent directory header")
 
 Functions for file exchange.
 
@@ -106,4 +106,4 @@ loadVessel(filePath, function(vessel) {
 
 
 
-### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/functions "Open directory") functions [..](#-source "Go to parent directory header")  [..](#top "Go to parent directory header")
+### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/functions "Open directory") functions [..](#-source- "Go to parent directory header")
