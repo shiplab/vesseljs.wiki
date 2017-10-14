@@ -8,7 +8,7 @@ The current version is [v.0.1](https://github.com/hmgaspar/vesseljs/releases/v0.
 ## Resources
 * [[Demo]]
 * [[Library Structure]]
-* [[Dynamic Positioning(DP)]]
+* [[Dynamic Positioning (DP)]]
 * [[Lab Projects]]
 
 ## Credited Libraries
