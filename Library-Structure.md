@@ -2,8 +2,8 @@
 
 This page gives a brief outline of the main repository files and its functions. The repository root contains the folders:
 
-* [build](#-build)
-* [examples](#-examples)
+* [build](#-build-)
+* [examples](#-examples-)
 * [source](#-source-)
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/build "Open directory") build [..](#top "Go to parent directory header")
@@ -42,9 +42,9 @@ let vessel = new ShipDesign.Vessel(someSpecification);
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
 
 Contains the sub-folders:
-* [CoreClasses](#-CoreClasses)
-* [ImportExport](#-ImportExport)
-* [functions](#-functions)
+* [CoreClasses](#-CoreClasses-)
+* [ImportExport](#-ImportExport-)
+* [functions](#-functions-)
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/CoreClasses "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
 
