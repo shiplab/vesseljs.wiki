@@ -62,9 +62,7 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/Vessel.js "Open file") **Vessel.js**: this is the vessel defined by the other classes. The `Vessel` class will also collect the analysis performed by the library as they are implemented.
 
-* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/VesselState.js "Open file") **VesselState.js**:
-
-stores vessel states for simulation calculations. `VesselState` now mainly accounts for load state, or the states of objects in the ship.
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/CoreClasses/VesselState.js "Open file") **VesselState.js**: stores vessel states for simulation calculations. `VesselState` now mainly accounts for load state, or the states of objects in the ship.
 
 The object state assignments also have a `baseByGroup`. A group of `baseObjects` could for instance be a category including all tanks that carry a given compound, regardless of their size and shape. The same goes for `derivedByGroup`. With this, there would be five types of assignments:
 
