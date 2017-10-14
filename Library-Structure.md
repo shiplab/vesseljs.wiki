@@ -42,8 +42,8 @@ let vessel = new ShipDesign.Vessel(someSpecification);
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
 
 Contains the sub-folders:
-* [CoreClasses](#-CoreClasses-)
-* [ImportExport](#-ImportExport-)
+* [CoreClasses](#-coreclasses-)
+* [ImportExport](#-importexport-)
 * [functions](#-functions-)
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/CoreClasses "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
