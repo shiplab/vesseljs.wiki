@@ -6,8 +6,8 @@ The Norwegian classification society(DnV) defines it as a free-floating vessel w
 The concept was called Dynamic Positioning(DP) system and it is ones of main applications for the Guidance,Navigation and Control (GNC) system in marine craft. 
 # Table of Content
 * [Main Components](#main-components)
-* [Case Study](#case-study)
 * [The DP library](#the-dp-library)
+* [Case Study](#case-study)
 
 ## Main Components
 
@@ -26,11 +26,6 @@ Model is the dynamic of the marine craft due the environment and the actuators. 
 ### Navigation
 If Guidance is where we should go, and control is how should we do it, Navigation  tries to answer where are we in terms of the path. More specific is the science of directing a craft by determined its position(velocity and acceleration as well),course and distance traveled [FOSSEN, 2014]. This usually done by the Global Navigation Satellite System (GNSS) combined with motion sensors.The system also feature observers that filter and estimate all variables necessary for the guidance system. The advances ones uses observers like Kalman filter and inertial navigation system (INS).
 
-## Case Study
-
-DP system is the control of the surge, sway and yaw by the means of thruster. Therefore the simplest case for it would be:
-![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
-
 ## The DP Library
 ![DPDiagram](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/DPLibrary01.png)
 
@@ -44,3 +39,21 @@ The Library requires that the vessel.js has some elements in it to proper work, 
 3D Forces Vectors and their respective position in the vessel. So with a N thrusters in (x,y,z) position the return values will be N 3D Forces vector in the (x,y,z) position.
 ### Variables
 control error: the difference between the desired path and the current values of the Yaw,Surge,Sway.
+### Parameters
+The parameters will depend on the control law chosen by the designer. For the classic model, 3 PID decoupled it require at least 13 parameters:
+* proportional gain (one for each PID. Total 3)
+* integral gain (one for each PID. Total 3)
+* derivative gain (one for each PID. Total 3)
+* derivative filter (one for each PID. Total 3)
+* sample time.
+
+the numbers of  parameters will scale if the DP also require filters,observers or decoupled filters. 
+
+## Case Study
+
+DP system is the control of the surge, sway and yaw by the means of thruster. An simple case for it would be:
+![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
+
+An example of the diagram application can be seen in [here](https://hmgaspar.github.io/vesseljs/examples/DP/API03.html). The example simulate a "block" vessel under the influence of drag forces, once the DP is turn on the block is able to go to the desired position. The Control law is 3 PID with feedback linearization, allowing that the block parameters to not interfere with the dynamic nor the non-linear dynamic of the drag and thruster.  
+
+
