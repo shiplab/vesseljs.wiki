@@ -99,9 +99,20 @@ loadVessel(filePath, function(vessel) {
 });
 ```
 
-
-
-
-
-
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source/functions "Open directory") functions [..](#-source- "Go to parent directory header")
+
+Common functions for library calculations.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/areaCalculations.js "Open file") **areaCalculations.js**: calculation of sectional areas and moments of inertia.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/bisectionSearch.js "Open file") **bisectionSearch.js**: function that takes a sorted array as input, and finds the last index that holds a numerical value less than, or equal to, a given value. Returns an object with the index and an interpolation parameter `mu` that gives the position of value between `index` and `index+1`.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/combineWeights.js "Open file") **combineWeights.js**: returns mass and CG for a combination of weight arrays.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/interpolation.js "Open file") **interpolation.js**: linear and bilinear interpolation helpers.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/parametricWeightParsons.js "Open file") **parametricWeightParsons.js**: this function estimates the structural weight of the hull. This includes the weight of the basic hull to its depth amidships. It is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/vectorOperations.js "Open file") **vectorOperations.js**: some small helpers for operations on 3D vectors. A vector is defined as an object with properties `x`, `y` and `z`.
+
+* [📄](https://github.com/hmgaspar/vesseljs/blob/master/source/functions/volumeCalculations.js "Open file") **volumeCalculations.js**: volume calculation for vessel displacement based on numerical integration of sectional areas.
