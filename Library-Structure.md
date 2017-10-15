@@ -1,7 +1,6 @@
 > [Wiki](Home) ▸ **Library Structure**
 
 This page gives a brief outline of the main repository files and its functions. The repository root contains the folders:
-
 * [build](#-build-)
 * [examples](#-examples-)
 * [source](#-source-)
@@ -24,20 +23,9 @@ let vessel = new ShipDesign.Vessel(someSpecification);
 
 * [📄](https://github.com/hmgaspar/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the ShipDesign.js file.
 
-
-
-
-
-
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/examples "Open directory") examples [..](#top "Go to parent directory header")
 
-
-* [📄](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json "Open file") **PX121.json**: JSON file containing information about the ship and its component blocks.
-
-
-
-
-
+Folder with some examples of library applications. It includes a sample vessel specification in the [PX121.json file](https://github.com/hmgaspar/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json), which can be consulted for reference.
 
 ### [📁](https://github.com/hmgaspar/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
 
