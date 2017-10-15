@@ -27,7 +27,7 @@ Model is the dynamic of the marine craft due the environment and the actuators. 
 If Guidance is where we should go, and control is how should we do it, Navigation  tries to answer where are we in terms of the path. More specific is the science of directing a craft by determined its position(velocity and acceleration as well),course and distance traveled [FOSSEN, 2014]. This usually done by the Global Navigation Satellite System (GNSS) combined with motion sensors.The system also feature observers that filter and estimate all variables necessary for the guidance system. The advances ones uses observers like Kalman filter and inertial navigation system (INS).
 
 ## The DP Library
-![DPDiagram](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/DPLibrary01.png)
+![DPDiagram](https://github.com/hmgaspar/vesseljs/blob/master/examples/images/DPLibrary01.png)
 
 ### Input
 The Library requires that the vessel.js has some elements in it to proper work, they are:
@@ -52,7 +52,7 @@ the numbers of  parameters will scale if the DP also require filters,observers o
 ## Case Study
 
 DP system is the control of the surge, sway and yaw by the means of thruster. An simple case for it would be:
-![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/WikiFigures/SimpleCaseStudy.png)
+![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/examples/images/SimpleCaseStudy.png )
 
 An example of the diagram application can be seen in [here](https://hmgaspar.github.io/vesseljs/examples/DP/API03.html). The example simulate a "block" vessel under the influence of drag forces, once the DP is turn on the block is able to go to the desired position. The Control law is 3 PID with feedback linearization, allowing that the block parameters to not interfere with the dynamic nor the non-linear dynamic of the drag and thruster.  
 
