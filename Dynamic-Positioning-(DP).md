@@ -51,7 +51,7 @@ the numbers of  parameters will scale if the DP also require filters,observers o
 
 ## Case Study
 
-DP system is the control of the surge, sway and yaw by the means of thruster. An simple case for it would be:
+DP system is the control of the surge, sway and yaw by the means of thruster. A simple case for it would be:
 ![Simple Case](https://github.com/hmgaspar/vesseljs/blob/master/examples/images/SimpleCaseStudy.png )
 
 An example of the diagram application can be seen in [here](https://hmgaspar.github.io/vesseljs/examples/DP/API03.html). The example simulate a "block" vessel under the influence of drag forces, once the DP is turn on the block is able to go to the desired position. The Control law is 3 PID with feedback linearization, allowing that the block parameters to not interfere with the dynamic nor the non-linear dynamic of the drag and thruster.  
