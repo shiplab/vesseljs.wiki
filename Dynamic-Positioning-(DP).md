@@ -31,7 +31,7 @@ If Guidance is where we should go, and control is how should we do it, Navigatio
 
 ### Input
 The Library requires that the vessel.js has some elements in it to proper work, they are:
-* An vessel dynamic behavior, where given the thrust forces, it will return the Yaw, Surge and Sway of it.
+* An vessel dynamic behavior, where given the thrust forces, it will return the vessel Yaw, Surge and Sway values of it.
 * An Path in terms of desired Yaw,Surge and Sway values.
 * Thrusters parameters.The parameters necessary are the efficiency coefficient, the thruster position,maximum rotation and maximum energy supplied to it.
 
