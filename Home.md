@@ -13,10 +13,12 @@ The current version is [v.0.1](https://github.com/hmgaspar/vesseljs/releases/v0.
 
 ## Credited Libraries (used in examples only)
 
-Bootstrap: http://getbootstrap.com/.
+Bootstrap: http://getbootstrap.com/
 
-jQuery: https://jquery.com/.
+jQuery: https://jquery.com/
 
-three.js: https://threejs.org/.
+three.js: https://threejs.org/
 
-dat.gui: https://github.com/dataarts/dat.gui/.
+dat.gui: https://github.com/dataarts/dat.gui/
+
+renderjson: https://github.com/caldwell/renderjson
