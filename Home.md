@@ -11,10 +11,12 @@ The current version is [v.0.1](https://github.com/hmgaspar/vesseljs/releases/v0.
 * [[Dynamic Positioning (DP)]]
 * [[Lab Projects]]
 
-## Credited Libraries
+## Credited Libraries (used in examples only)
 
 Bootstrap: http://getbootstrap.com/.
 
 jQuery: https://jquery.com/.
 
 three.js: https://threejs.org/.
+
+dat.gui: https://github.com/dataarts/dat.gui/.
