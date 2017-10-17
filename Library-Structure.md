@@ -9,23 +9,23 @@ This page gives a brief outline of the main repository files and its functions. 
 
 Contains a compact version of the library for easier inclusion in external projects.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/build/ShipDesign.js "Open file") **ShipDesign.js**: compact version of the library including all classes, objects and functions. You can import it like this in HTML:
+* [📄](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js "Open file") **Vessel.js**: compact version of the library including all classes, objects and functions. You can import it like this in HTML:
 
 ```html
-<script src="ShipDesign.js"></script>
+<script src="Vessel.js"></script>
 ```
 
-Then, in JavaScript, use classes and functions with a `ShipDesign` prefix, like this:
+Then, in JavaScript, use classes and functions with a `Vessel` prefix, like this:
 
 ```js
-let vessel = new ShipDesign.Vessel(someSpecification);
+let ship= new Vessel.Ship(someSpecification);
 ```
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the ShipDesign.js file.
+* [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#top "Go to parent directory header")
 
-Folder with some examples of library applications. It includes a sample vessel specification in the [PX121.json file](https://github.com/shiplab/vesseljs/blob/master/examples/data/vessel_specifications/PX121.json), which can be consulted for reference.
+Folder with some examples of library applications. It includes a sample vessel specification in the [PX121.json file](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json), which can be consulted for reference.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
 
@@ -48,9 +48,9 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js "Open file") **Structure.js**: defines structure characteristics such as decks and bulkheads.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Vessel.js "Open file") **Vessel.js**: this is the vessel defined by the other classes. The `Vessel` class will collect the analysis performed by the library as they are implemented.
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js "Open file") **Ship.js**: this is the ship defined by the other classes. The `Ship` class will collect the analysis performed by the library as they are implemented.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/VesselState.js "Open file") **VesselState.js**: stores vessel states for simulation calculations. `VesselState` now mainly accounts for load state, or the states of objects in the ship.
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js "Open file") **ShipState.js**: stores ship states for simulation calculations. `ShipState` now mainly accounts for load state, or the states of objects in the ship.
 
 The object state assignments also have a `baseByGroup`. A group of `baseObjects` could for instance be a category including all tanks that carry a given compound, regardless of their size and shape. The same goes for `derivedByGroup`. With this, there would be five types of assignments:
 1. `common`: All objects.
@@ -59,29 +59,29 @@ The object state assignments also have a `baseByGroup`. A group of `baseObjects`
 4. `derivedByGroup`: Applies to every object that has its property "group" set to the given name.
 5. `derivedByID`: Applies only to the object with given ID.
 
-Where assignments of subsequent types override assignments of previous types. The caching and version control of vessel states is incomplete at this stage.
+Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/ImportExport "Open directory") ImportExport [..](#-source- "Go to parent directory header")
 
 Functions for file exchange.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseVessel.js "Open file") **browseVessel.js**: handy function for letting the user load a ship design from a local file (based on Elias Hasle's browseFile function). Typical usage:
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js "Open file") **browseShip.js**: handy function for letting the user load a ship design from a local file. Typical usage:
 
 ```html
-<a onclick="browseVessel(useVessel)">Click here</a>
+<a onclick="browseShip(useShip)">Click here</a>
 ```
 
-Where `useVessel` takes the loaded ship design as a parameter and does something with it. According to the ECMAScript standard, it is required that the file browsing is initiated by the user. Google Chrome seems to handle indirect initiation very well, such as having this function in a click handler.
+Where `useShip` points to a function that takes the loaded ship design as a parameter and does something with it. According to the ECMAScript standard, it is required that the file browsing is initiated by the user. Google Chrome seems to handle indirect initiation very well, such as having this function in a click handler.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadVessel.js "Open file") **downloadVessel.js**: very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js "Open file") **downloadShip.js**: very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadVessel.js "Open file") **loadVessel.js**: handy function for loading a ship design from file. Depends on `Vessel` and the other core classes. Typical usage:
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js "Open file") **loadShip.js**: handy function for loading a ship design from file. Typical usage:
 
 ```js
-var myVessel;
-var filePath = "vessels/myVessel.json";
-loadVessel(filePath, function(vessel) {
-	myVessel = vessel;
+var myShip;
+var filePath = "ships/myShip.json";
+loadShip(filePath, function(ship) {
+	myShip = ship;
 	doSomething();
 });
 ```
@@ -92,11 +92,9 @@ Common functions for library calculations.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/areaCalculations.js "Open file") **areaCalculations.js**: calculation of sectional areas and moments of inertia.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/bisectionSearch.js "Open file") **bisectionSearch.js**: function that takes a sorted array as input, and finds the last index that holds a numerical value less than, or equal to, a given value. Returns an object with the index and an interpolation parameter `mu` that gives the position of value between `index` and `index+1`.
-
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/combineWeights.js "Open file") **combineWeights.js**: returns mass and CG for a combination of weight arrays.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/interpolation.js "Open file") **interpolation.js**: linear and bilinear interpolation helpers.
+* [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/interpolation.js "Open file") **interpolation.js**: linear and bilinear interpolation helpers. Also includes **bisectionSearch**, a function that takes a sorted array as input, and finds the last index that holds a numerical value less than, or equal to, a given value. Returns an object with the index and an interpolation parameter `mu` that gives the position of value between `index` and `index+1`.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/functions/parametricWeightParsons.js "Open file") **parametricWeightParsons.js**: this function estimates the structural weight of the hull. This includes the weight of the basic hull to its depth amidships. It is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
 
