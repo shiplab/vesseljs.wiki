@@ -3,7 +3,7 @@
 The library is developed by the **Ship Design and Operation Lab** at the Norwegian University of Science and Technology (**NTNU**) in Ålesund.
 
 ## Version
-The current version is [v.0.1](https://github.com/hmgaspar/vesseljs/releases/v0.1), on pre-release status.
+The current version is [v.0.11-alpha](https://github.com/shiplab/vesseljs/releases/tag/v0.11-alpha), on pre-release status.
 
 ## Resources
 * [[Demo]]
