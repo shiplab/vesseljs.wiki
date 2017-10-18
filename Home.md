@@ -7,6 +7,7 @@ The current version is [v.0.11-alpha](https://github.com/shiplab/vesseljs/releas
 
 ## Resources
 * [[Demo]]
+* [[API Reference]]
 * [[Library Structure]]
 * [[Dynamic Positioning (DP)]]
 * [[Lab Projects]]
