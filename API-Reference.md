@@ -11,19 +11,19 @@
 * [f](#f)
 * [loadShip](#loadship)
 
-## BaseObject
+## [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [..](#top "Go to top")
 
 * Vessel.BaseObject.getSpecification
 * Vessel.BaseObject.getWeight
 * Vessel.BaseObject.setFromSpecification
 
-## DerivedObject
+## DerivedObject [..](#top "Go to top")
 
 * Vessel.DerivedObject.getSpecification
 * Vessel.DerivedObject.getWeight
 * Vessel.DerivedObject.setFromSpecification
 
-## Hull
+## Hull [..](#top "Go to top")
 
 Hull object.
 
@@ -36,7 +36,7 @@ Hull object.
 * Vessel.Hull.stationCalculation
 * Vessel.Hull.waterlineCalculation
 
-## Ship
+## Ship [..](#top "Go to top")
 
 Ship object.
 
@@ -46,7 +46,7 @@ Ship object.
 * Vessel.Ship.getWeight
 * Vessel.Ship.setFromSpecification
 
-## ShipState
+## ShipState [..](#top "Go to top")
 
 * Vessel.ShipState.extend
 * Vessel.ShipState.getObjectState
@@ -55,24 +55,24 @@ Ship object.
 * Vessel.ShipState.override
 * Vessel.ShipState.setFromSpecification
 
-## Structure
+## Structure [..](#top "Go to top")
 
 * Vessel.Structure.getSpecification
 * Vessel.Structure.getWeight
 * Vessel.Structure.setFromSpecification
 
-## browseShip
+## browseShip [..](#top "Go to top")
 
 * Vessel.browseShip
 
-## downloadShip
+## downloadShip [..](#top "Go to top")
 
 * Vessel.downloadShip
 
-## f
+## f [..](#top "Go to top")
 
 * Vessel.f.linearFromArrays
 
-## loadShip
+## loadShip [..](#top "Go to top")
 
 * Vessel.loadShip
