@@ -11,19 +11,19 @@
 * [f](#f)
 * [loadShip](#loadship)
 
-## [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [..](#top "Go to top")
+## [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Go to top")
 
 * Vessel.BaseObject.getSpecification
 * Vessel.BaseObject.getWeight
 * Vessel.BaseObject.setFromSpecification
 
-## DerivedObject [..](#top "Go to top")
+## [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js) [&uarr;](#top "Go to top")
 
 * Vessel.DerivedObject.getSpecification
 * Vessel.DerivedObject.getWeight
 * Vessel.DerivedObject.setFromSpecification
 
-## Hull [..](#top "Go to top")
+## [Hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js) [&uarr;](#top "Go to top")
 
 Hull object.
 
@@ -36,7 +36,7 @@ Hull object.
 * Vessel.Hull.stationCalculation
 * Vessel.Hull.waterlineCalculation
 
-## Ship [..](#top "Go to top")
+## [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Go to top")
 
 Ship object.
 
@@ -46,7 +46,7 @@ Ship object.
 * Vessel.Ship.getWeight
 * Vessel.Ship.setFromSpecification
 
-## ShipState [..](#top "Go to top")
+## [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Go to top")
 
 * Vessel.ShipState.extend
 * Vessel.ShipState.getObjectState
@@ -55,24 +55,24 @@ Ship object.
 * Vessel.ShipState.override
 * Vessel.ShipState.setFromSpecification
 
-## Structure [..](#top "Go to top")
+## [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#top "Go to top")
 
 * Vessel.Structure.getSpecification
 * Vessel.Structure.getWeight
 * Vessel.Structure.setFromSpecification
 
-## browseShip [..](#top "Go to top")
+## [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js) [&uarr;](#top "Go to top")
 
 * Vessel.browseShip
 
-## downloadShip [..](#top "Go to top")
+## [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js) [&uarr;](#top "Go to top")
 
 * Vessel.downloadShip
 
-## f [..](#top "Go to top")
+## f [&uarr;](#top "Go to top")
 
 * Vessel.f.linearFromArrays
 
-## loadShip [..](#top "Go to top")
+## [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js) [&uarr;](#top "Go to top")
 
 * Vessel.loadShip
