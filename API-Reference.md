@@ -28,14 +28,14 @@ The `Vessel` methods are:
 
 Hull object.
 
-* Vessel.Hull.calculateAttributesAtDraft
-* Vessel.Hull.getSpecification
-* Vessel.Hull.getStation
-* Vessel.Hull.getWaterline
-* Vessel.Hull.getWeight
-* Vessel.Hull.setFromSpecification
-* Vessel.Hull.stationCalculation
-* Vessel.Hull.waterlineCalculation
+* [Vessel.Hull.calculateAttributesAtDraft](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312)
+* [Vessel.Hull.getSpecification](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23)
+* [Vessel.Hull.getStation](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154)
+* [Vessel.Hull.getWaterline](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56)
+* [Vessel.Hull.getWeight](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31)
+* [Vessel.Hull.setFromSpecification](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17)
+* [Vessel.Hull.stationCalculation](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292)
+* [Vessel.Hull.waterlineCalculation](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188)
 
 ## [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Go to top")
 
