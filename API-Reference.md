@@ -1,5 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
+The `Vessel` methods are:
 * [BaseObject](#baseobject)
 * [DerivedObject](#derivedobject)
 * [Hull](#hull)
