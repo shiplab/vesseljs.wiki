@@ -38,7 +38,7 @@ The `Vessel` methods are:
 ## [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Go to top")
 
 * Vessel.Ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68)
-* Vessel.Ship.**calculateStability**(shipState) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86)
+* Vessel.Ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86)
 * Vessel.Ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36)
 * Vessel.Ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48)
 * Vessel.Ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18)
