@@ -1,16 +1,16 @@
 > [Wiki](Home) ▸ **API Reference**
 
 The `Vessel` methods are:
-* [BaseObject](#baseobject)
-* [DerivedObject](#derivedobject)
-* [Hull](#hull)
-* [Ship](#ship)
-* [ShipState](#shipstate)
-* [Structure](#structure)
-* [browseShip](#browseship)
-* [downloadShip](#downloadship)
-* [f](#f)
-* [loadShip](#loadship)
+* [BaseObject](#baseobject-)
+* [DerivedObject](#derivedobject-)
+* [Hull](#hull-)
+* [Ship](#ship-)
+* [ShipState](#shipstate-)
+* [Structure](#structure-)
+* [browseShip](#browseship-)
+* [downloadShip](#downloadship-)
+* [f](#f-)
+* [loadShip](#loadship-)
 
 ## [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Go to top")
 
