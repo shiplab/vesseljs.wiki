@@ -8,11 +8,11 @@ let ship = new Vessel.Ship(someSpecification);
 
 Where `someSpecification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following properties:
 
-* [attributes](#attributes-)
-* [baseObjects](#baseObjects-)
-* [derivedObjects](#derivedObjects-)
-* [designState](#designState-)
-
+* [attributes](#attributes)
+* [baseObjects](#baseobjects-)
+* [derivedObjects](#derivedobjects-)
+* [designState](#designstate-)
+* [structure](#structure-)
 
 ## attributes
 
