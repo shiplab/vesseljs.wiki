@@ -18,7 +18,7 @@ Contains a compact version of the library for easier inclusion in external proje
 Then, in JavaScript, use classes and functions with a `Vessel` prefix, like this:
 
 ```js
-let ship= new Vessel.Ship(someSpecification);
+let ship = new Vessel.Ship(someSpecification);
 ```
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
