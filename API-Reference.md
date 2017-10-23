@@ -14,13 +14,17 @@ Where `someSpecification` is an input specification such [as this one](https://g
 * [designState](#designState-)
 
 
-## [attributes](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) [&uarr;](#top "Go to top")
+## attributes
 
-Fetches attributes from the provided JSON specification, if available.
+* ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) [&uarr;](#top "Go to top") - shows attributes from the provided JSON specification, if available.
+
+
+
+
 
 ## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Go to top")
 
-A base object is a ship physical component as it is read from the specification. Here, `tankX2S3` is used as a placeholder for the base object's name.
+A base object is a ship physical component as it is read from the specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
 * ship.baseObject.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16)
 * ship.baseObject.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22)
@@ -34,108 +38,80 @@ A base object is a ship physical component as it is read from the specification.
 
 ## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Go to top")
 
-A derived object is a base object with information added on top of it. Here, `tank1` is used as a placeholder for the derived object's name.
+A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
-* ship.derivedObjects.tank1.**affiliations**[<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16)
-* ship.derivedObjects.tank1.**baseObject**[<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17)
-* ship.derivedObjects.tank1.**baseObjects**[<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8)
-* ship.derivedObjects.tank1.**id**[<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15)
-* ship.derivedObjects.tank1.**referenceState**[<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22)
+* ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16)
+* ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17)
+* ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8)
+* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15)
+* ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22)
 
 ## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) [&uarr;](#top "Go to top")
 
-### calculationParameters
+### [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35)
 
-* ship.designState.calculationParameters.**Cb_design**
-* ship.designState.calculationParameters.**Co**
-* ship.designState.calculationParameters.**Draft_design**
-* ship.designState.calculationParameters.**K**
-* ship.designState.calculationParameters.**LWL_design**
-* ship.designState.calculationParameters.**MCR**
-* ship.designState.calculationParameters.**SFR**
-* ship.designState.calculationParameters.**crew**
-* ship.designState.calculationParameters.**speed**
-* ship.designState.calculationParameters.**tripDuration**
+* ship.designState.calculationParameters.**Cb_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L8) -
+* ship.designState.calculationParameters.**Co** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L14) -
+* ship.designState.calculationParameters.**Draft_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L7) -
+* ship.designState.calculationParameters.**K** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L11) -
+* ship.designState.calculationParameters.**LWL_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L6) -
+* ship.designState.calculationParameters.**MCR** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L12) -
+* ship.designState.calculationParameters.**SFR** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L13) -
+* ship.designState.calculationParameters.**crew** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L10) -
+* ship.designState.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) -
+* ship.designState.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) -
 
-### objectCache
+### [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26)
 
-* ship.designState.objectCache.tank1.**state**
-* ship.designState.objectCache.tank1.**thisStateVer**
+* ship.designState.objectCache.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) -
+* ship.designState.objectCache.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) -
 
-### objectOverrides
+### [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36)
 
-* ship.designState.objectOverrides.**baseByID**
-* ship.designState.objectOverrides.**common**
-* ship.designState.objectOverrides.**deviredByGroup**
-* ship.designState.objectOverrides.**derivedByID**
-* ship.designState.objectOverrides.**versions**
+* ship.designState.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) -
+* ship.designState.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) -
+* ship.designState.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) -
+* ship.designState.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) -
+
+### versions
+
+* ship.designState.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) -
 
 ## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#top "Go to top")
 
-* ship.structure.**bulkheads**
-* ship.structure.**decks**
-* ship.structure.**hull**
-* ship.structure.**ship**
+### [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20)
+
+Here, `bulk1` is used as placeholder for the bulkheads's name.
+
+* ship.structure.bulkheads.AB.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) -
+* ship.structure.bulkheads.AB.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) -
+* ship.structure.bulkheads.AB.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) -
+
+### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11)
+
+Here, `deck1` is used as placeholder for the deck's name.
+
+* ship.structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) -
+* ship.structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) -
+* ship.structure.deck1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L41) -
+* ship.structure.deck1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L42) -
+* ship.structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) -
+* ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) -
+* ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) -
+
+### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10)
+
+<---!unfinished-->
+
+* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) -
+* ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) -
+* ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) -
 
 
 
 
+* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate deck level info.
 
+### ship
 
-
-
-
-<!---
-* [Hull](#hull-)
-* [Ship](#ship-)
-* [ShipState](#shipstate-)
-* [Structure](#structure-)
-* [browseShip](#browseship-)
-* [downloadShip](#downloadship-)
-* [f](#f-)
-* [loadShip](#loadship-)
-
-## [Hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js) [&uarr;](#top "Go to top")
-
-* Vessel.Hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312)
-* Vessel.Hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23)
-* Vessel.Hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154)
-* Vessel.Hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56)
-* Vessel.Hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31)
-* Vessel.Hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17)
-* Vessel.Hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292)
-* Vessel.Hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188)
-
-## [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Go to top")
-
-* Vessel.Ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68)
-* Vessel.Ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86)
-* Vessel.Ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36)
-* Vessel.Ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48)
-* Vessel.Ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18)
-
-## [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Go to top")
-
-* Vessel.ShipState.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126)
-* Vessel.ShipState.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47)
-* Vessel.ShipState.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86)
-* Vessel.ShipState.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32)
-* Vessel.ShipState.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149)
-* Vessel.ShipState.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97)
-
-## [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js) [&uarr;](#top "Go to top")
-
-* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16)
-
-## [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js) [&uarr;](#top "Go to top")
-
-* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js#L5)
-
-## f [&uarr;](#top "Go to top")
-
-* Vessel.f.**linearFromArrays**(*xx, yy, x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/functions/interpolation.js#L15)
-
-## [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js) [&uarr;](#top "Go to top")
-
-* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js#L18)
--->
+* ship.structure.**ship** [ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L4) - copy of the entire ship object.
