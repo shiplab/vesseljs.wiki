@@ -20,17 +20,17 @@ Where `someSpecification` is an input specification such [as this one](https://g
 
 ## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Go to top")
 
-A base object is a ship physical component as it is read from the specification. Here, `tankX2S3` is used as placeholder for the base object's name.
+A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
-* ship.baseObject.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16) -
-* ship.baseObject.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22) -
-* ship.baseObject.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L17) -
-* ship.baseObject.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L20) -
-* ship.baseObject.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) -
-* ship.baseObject.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) -
-* ship.baseObject.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) -
-* ship.baseObject.tankX2S3.**weightCache** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L8) -
-* ship.baseObject.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) -
+* ship.baseObjects.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16) -
+* ship.baseObjects.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22) - default filling state for tanks.
+* ship.baseObjects.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L17) - dimensions of box representation of component.
+* ship.baseObjects.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L20) -
+* ship.baseObjects.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) - cost currency and value.
+* ship.baseObjects.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) - name of .stl file for 3D visualization.
+* ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
+* ship.baseObjects.tankX2S3.**weightCache** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L8) -
+* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains an array with center of gravity position (CG) and the component's lightweight in tons.
 
 ## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Go to top")
 
@@ -98,10 +98,6 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) -
 
 ### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10)
-
-<!---
-unfinished
--->
 
 * ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) -
 * ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) -
