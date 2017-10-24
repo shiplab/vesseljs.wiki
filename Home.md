@@ -6,10 +6,9 @@ The library is developed by the **Ship Design and Operation Lab** at the Norwegi
 The current version is [v.0.11-alpha](https://github.com/shiplab/vesseljs/releases/tag/v0.11-alpha), on pre-release status.
 
 ## Resources
-* [[Demo]]
 * [[API Reference]]
+* [[Examples]]
 * [[Library Structure]]
-* [[Dynamic Positioning (DP)]]
 * [[Lab Projects]]
 
 ## Credited Libraries (used in examples only)
