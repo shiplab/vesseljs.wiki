@@ -4,7 +4,7 @@ Ship Design and Operation Lab
 ======
 
 * [[Home]]
-* [[Demo]]
+* [[Demos]]
 * [[API Reference]]
 * [[Library Structure]]
 * [[Dynamic Positioning (DP)]]
