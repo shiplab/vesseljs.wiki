@@ -7,5 +7,4 @@ Ship Design and Operation Lab
 * [[API Reference]]
 * [[Examples]]
 * [[Library Structure]]
-* [[Dynamic Positioning (DP)]]
 * [[Lab Projects]]
