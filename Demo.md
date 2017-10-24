@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Demo**
+> [Wiki](Home) ▸ **Examples**
 
 To follow this demo, open the following page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
