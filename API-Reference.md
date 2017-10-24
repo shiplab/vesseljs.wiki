@@ -39,7 +39,7 @@ A derived object is a base object with information added on top of it. Here, `ta
 * ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16) - includes name of the deck where the component is physically located and the component's corresponding SFI code.
 * ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17) - points to the original base object used to obtain the derived object.
 * ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8) - points to the entire specification database from which the base object comes from.
-* ship.derivedObjects.tank1.**id** [<>] (https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) -
+* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) -
 
 ## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) [&uarr;](#top "Go to top")
