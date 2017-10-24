@@ -55,7 +55,7 @@ Classes for different ship aspects handled by the library.
 The object state assignments also have a `baseByGroup`. A group of `baseObjects` could for instance be a category including all tanks that carry a given compound, regardless of their size and shape. The same goes for `derivedByGroup`. With this, there would be five types of assignments:
 1. `common`: All objects.
 2. `baseByGroup`: Applies to every object that has its base object's property "group" set to the given name.
-3. `baseByID`: Applies to all objects that have base object consistent with the given ID:
+3. `baseByID`: Applies to all objects that have base object consistent with the given ID.
 4. `derivedByGroup`: Applies to every object that has its property "group" set to the given name.
 5. `derivedByID`: Applies only to the object with given ID.
 

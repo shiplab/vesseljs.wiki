@@ -9,38 +9,38 @@ let ship = new Vessel.Ship(someSpecification);
 Where `someSpecification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following properties:
 
 * [attributes](#attributes-)
-* [baseObjects](#baseObjects-)
-* [derivedObjects](#derivedObjects-)
-* [designState](#designState-)
+* [baseObjects](#baseobjects-)
+* [derivedObjects](#derivedobjects-)
+* [designState](#designstate-)
+* [structure](#structure-)
 
-
-## attributes
+## attributes [&uarr;](#top "Go to top")
 
 * ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
 
 ## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Go to top")
 
-A base object is a ship physical component as it is read from the specification. Here, `tankX2S3` is used as placeholder for the base object's name.
+A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
-* ship.baseObject.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16) -
-* ship.baseObject.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22) -
-* ship.baseObject.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L17) -
-* ship.baseObject.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L20) -
-* ship.baseObject.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) -
-* ship.baseObject.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) -
-* ship.baseObject.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) -
-* ship.baseObject.tankX2S3.**weightCache** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L8) -
-* ship.baseObject.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) -
+* ship.baseObjects.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
+* ship.baseObjects.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22) - default filling state for tanks.
+* ship.baseObjects.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L17) - dimensions of box representation of component.
+* ship.baseObjects.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L20) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
+* ship.baseObjects.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) - cost currency and value.
+* ship.baseObjects.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) - name of .stl file for 3D visualization.
+* ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
+* ship.baseObjects.tankX2S3.**weightCache** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L8) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
+* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains an array with center of gravity position (CG) and the component's lightweight in tons.
 
 ## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Go to top")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
-* ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16) -
-* ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17) -
-* ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8) -
-* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) -
-* ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) -
+* ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16) - includes name of the deck where the component is physically located and the component's corresponding SFI code.
+* ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17) - points to the original base object used to obtain the derived object.
+* ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8) - points to the entire specification database from which the base object comes from.
+* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
+* ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
 ## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) [&uarr;](#top "Go to top")
 
@@ -61,15 +61,15 @@ Vessel parameters fetched from the provided specification.
 
 ### [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26)
 
-* ship.designState.objectCache.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) -
-* ship.designState.objectCache.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) -
+* ship.designState.objectCache.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
+* ship.designState.objectCache.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
 
 ### [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36)
 
-* ship.designState.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) -
-* ship.designState.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) -
-* ship.designState.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) -
-* ship.designState.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) -
+* ship.designState.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
+* ship.designState.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
+* ship.designState.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
+* ship.designState.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
 
 ### version
 
@@ -81,33 +81,29 @@ Vessel parameters fetched from the provided specification.
 
 Here, `bulk1` is used as placeholder for the bulkheads's name.
 
-* ship.structure.bulkheads.AB.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) -
-* ship.structure.bulkheads.AB.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) -
-* ship.structure.bulkheads.AB.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) -
+* ship.structure.bulkheads.AB.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) - density of the bulkhead's steel.
+* ship.structure.bulkheads.AB.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
+* ship.structure.bulkheads.AB.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
 
 ### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11)
 
 Here, `deck1` is used as placeholder for the deck's name.
 
-* ship.structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) -
-* ship.structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) -
-* ship.structure.deck1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L41) -
-* ship.structure.deck1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L42) -
-* ship.structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) -
-* ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) -
-* ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) -
+* ship.structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) - deck's breadth.
+* ship.structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) - density of the deck's steel.
+* ship.structure.deck1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L41) - thickness of the deck.
+* ship.structure.deck1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L42) - maximum aft reach of the deck.
+* ship.structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) - maximum forward reach of the deck.
+* ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
+* ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
 
 ### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10)
 
-<!---
-unfinished
--->
-
-* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) -
+* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - attributes of the hull.
 * ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) -
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) -
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate deck level info.
 
 ### ship
 
-* ship.structure.**ship** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L4) - copy of the entire ship object.
+* ship.structure.**ship** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L4) - points to the the entire ship object.
