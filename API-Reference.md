@@ -22,11 +22,11 @@ And properties (including also objects, arrays, variables):
 * [designState](#designstate-)
 * [structure](#structure-)
 
-## attributes [&uarr;](#top "Back to top")
+## attributes [&uarr;](#top "Back to parent object")
 
 * ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
 
-## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Back to top")
+## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Back to parent object")
 
 A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
@@ -48,7 +48,7 @@ Properties:
 * ship.baseObjects.tankX2S3.**weightCache** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L8) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
 * ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains an array with center of gravity position (CG) and the component's lightweight in tons.
 
-## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Back to top")
+## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Back to parent object")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
@@ -66,7 +66,7 @@ Properties:
 * ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
-## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) [&uarr;](#top "Back to top")
+## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) [&uarr;](#top "Back to parent object")
 
 Methods:
 
@@ -79,10 +79,10 @@ Methods:
 
 Properties:
 
-* calculationParameters (#calculationparameters-)
-* objectCache (#objectcache-)
-* objectOverrides(#objectoverrides-)
-* version (#version-)
+* [calculationParameters](#calculationparameters-)
+* [objectCache](#objectcache-)
+* [objectOverrides](#objectoverrides-)
+* [version](#version-)
 
 ### [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#designstate- "Back to parent object")
 
@@ -115,7 +115,7 @@ Vessel parameters fetched from the provided specification.
 
 * ship.designState.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for design state updates.
 
-## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#top "Back to top")
+## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#top "Back to parent object")
 
 Methods:
 
@@ -125,7 +125,12 @@ Methods:
 
 Properties:
 
-### [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20)
+* [bulkheads](#bulkheads-)
+* [decks](#decks-)
+* [hull](#hull-)
+* [ship](#ship-)
+
+### [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
 
 Here, `bulk1` is used as placeholder for the bulkheads's name.
 
@@ -133,7 +138,7 @@ Here, `bulk1` is used as placeholder for the bulkheads's name.
 * ship.structure.bulkheads.AB.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
 * ship.structure.bulkheads.AB.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
 
-### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11)
+### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
 
 Here, `deck1` is used as placeholder for the deck's name.
 
@@ -145,7 +150,7 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
 
-### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10)
+### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10) [&uarr;](#structure- "Back to parent object")
 
 Methods:
 
@@ -165,6 +170,6 @@ Properties:
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) -
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate deck level info.
 
-### ship
+### ship [&uarr;](#structure- "Back to parent object")
 
 * ship.structure.**ship** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L4) - points to the the entire ship object.
