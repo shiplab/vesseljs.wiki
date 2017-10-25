@@ -70,14 +70,21 @@ Properties:
 
 Methods:
 
-* ship.designState.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126)
-* ship.designState.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47)
-* ship.designState.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86)
-* ship.designState.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32)
-* ship.designState.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149)
-* ship.designState.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97)
+* ship.designState.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126) -
+* ship.designState.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47) -
+* ship.designState.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86) -
+* ship.designState.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32) -
+* ship.designState.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149) -
+* ship.designState.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97) -
 
-### [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35)
+Properties:
+
+* calculationParameters (#calculationparameters-)
+* objectCache (#objectcache-)
+* objectOverrides(#objectoverrides-)
+* version (#version-)
+
+### [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#designstate- "Back to parent object")
 
 Vessel parameters fetched from the provided specification.
 
@@ -92,19 +99,19 @@ Vessel parameters fetched from the provided specification.
 * ship.designState.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
 * ship.designState.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
 
-### [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26)
+### [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26) [&uarr;](#designstate- "Back to parent object")
 
 * ship.designState.objectCache.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
 * ship.designState.objectCache.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
 
-### [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36)
+### [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#designstate- "Back to parent object")
 
 * ship.designState.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
 * ship.designState.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
 * ship.designState.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
 * ship.designState.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
 
-### version
+### version [&uarr;](#designstate- "Back to parent object")
 
 * ship.designState.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for design state updates.
 
@@ -112,9 +119,9 @@ Vessel parameters fetched from the provided specification.
 
 Methods:
 
-* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L30)
-* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L54)
-* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L9)
+* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L30) -
+* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L54) -
+* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L9) -
 
 Properties:
 
@@ -142,14 +149,14 @@ Here, `deck1` is used as placeholder for the deck's name.
 
 Methods:
 
-* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312)
-* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23)
-* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154)
-* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56)
-* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31)
-* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17)
-* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292)
-* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188)
+* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312) -
+* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23) -
+* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154) -
+* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56) -
+* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31) -
+* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17) -
+* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292) -
+* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188) -
 
 Properties:
 
