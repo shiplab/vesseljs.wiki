@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ **API Reference**
 
+# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Back to parent object")
+
 A `Ship` object can be created as:
 
 ```js
@@ -124,11 +126,7 @@ Properties:
 * ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - attributes of the hull.
 * ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) -
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) -
-* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate deck level info.
-
-### ship [&uarr;](#structure- "Back to parent object")
-
-* ship.structure.**ship** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L4) - points to the the entire ship object.
+* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
 
 # [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to parent object")
 
