@@ -69,7 +69,7 @@ Properties:
 
 ## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
 
-This is a [`ShipState`](#shipstate) object that determines default values for various state parameters, such as tank fullnesses.
+This is a [`ShipState`](#shipstate-) object that determines default values for various state parameters, such as tank fullnesses.
 
 ## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#ship "Back to parent object")
 
@@ -128,7 +128,7 @@ Properties:
 
 # [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
 
-A ShipState object holds several parameters that affect calculations. A Ship object is required to have a designState, which is an instance of ShipState. Some calculations, like ship.getWeight, can be done with an external shipState parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
+A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
 
 Methods:
 
