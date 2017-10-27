@@ -90,9 +90,9 @@ Properties:
 
 Here, `bulk1` is used as placeholder for the bulkheads's name.
 
-* ship.structure.bulkheads.AB.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) - density of the bulkhead's steel.
-* ship.structure.bulkheads.AB.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
-* ship.structure.bulkheads.AB.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
+* ship.structure.bulkheads.bulk1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) - density of the bulkhead's steel.
+* ship.structure.bulkheads.bulk1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
+* ship.structure.bulkheads.bulk1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
 
 ### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
 
