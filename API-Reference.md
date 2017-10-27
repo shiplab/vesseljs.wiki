@@ -146,7 +146,7 @@ Properties:
 * [objectOverrides](#objectoverrides-)
 * [version](#version-)
 
-## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate- "Back to parent object")
+## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate "Back to parent object")
 
 An arbitrary collection of specified calculation parameters (or just properties of the ship, if they are not being used for calculations). The practice of having some calculation parameters in the ShipState will have to be refined in the future. Some parameters, such as LWL and Cb, can be calculated from load and hull geometry. Other parameters are uncertain, or otherwise not covered by the existing calculations. Having them in the ShipState can be useful.
 
@@ -161,13 +161,13 @@ An arbitrary collection of specified calculation parameters (or just properties 
 * ShipState.prototype.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
 * ShipState.prototype.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
 
-## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate- "Back to parent object")
+## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate "Back to parent object")
 
 * ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
 * ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
 * ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
 * ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
 
-## version [&uarr;](#shipstate- "Back to parent object")
+## version [&uarr;](#shipstate "Back to parent object")
 
 * ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
