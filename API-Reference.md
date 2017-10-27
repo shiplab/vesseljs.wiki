@@ -69,9 +69,7 @@ Properties:
 
 ## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
 
-A ShipState object that determines default values for various state parameters, such as tank fullnesses.
-
-
+This is a [`ShipState`](#shipstate) object that determines default values for various state parameters, such as tank fullnesses.
 
 ## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#ship "Back to parent object")
 
