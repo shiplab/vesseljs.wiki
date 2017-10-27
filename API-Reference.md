@@ -8,7 +8,7 @@ A `Ship` object can be created as:
 let ship = new Vessel.Ship(someSpecification);
 ```
 
-Where `someSpecification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
+Where `someSpecification` is an input specification such as [this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
 
 * ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86) -
 * ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36) -
