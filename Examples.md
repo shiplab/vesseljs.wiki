@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Examples**
 
-## Vessel Specification Edition and Visualization
+## Edition and Visualization of Vessel Specification
 
 To follow this demo, open the following page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
