@@ -161,6 +161,11 @@ An arbitrary collection of specified calculation parameters (or just properties 
 * ShipState.prototype.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
 * ShipState.prototype.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
 
+### [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26) [&uarr;](#shipstate "Back to parent object")
+
+* ShipState.prototype.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
+* ShipState.prototype.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
+
 ## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate "Back to parent object")
 
 * ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
