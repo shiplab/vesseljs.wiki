@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Back to parent object")
+# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js)
 
 A `Ship` object can be created as:
 
@@ -24,11 +24,11 @@ And properties (including also objects, arrays, variables):
 * [designState](#designstate-)
 * [structure](#structure-)
 
-## attributes [&uarr;](#top "Back to parent object")
+## attributes [&uarr;](#ship "Back to parent object")
 
 * ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
 
-## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#top "Back to parent object")
+## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#ship "Back to parent object")
 
 A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
@@ -49,7 +49,7 @@ Properties:
 * ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
 * ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m^3) and volumeCapacity (in m^3), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
 
-## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#top "Back to parent object")
+## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#ship "Back to parent object")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
@@ -67,13 +67,13 @@ Properties:
 * ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
-## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to parent object")
+## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
 
 A ShipState object that determines default values for various state parameters, such as tank fullnesses.
 
 
 
-## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#top "Back to parent object")
+## [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) [&uarr;](#ship "Back to parent object")
 
 Methods:
 
@@ -128,7 +128,7 @@ Properties:
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) -
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
 
-# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to parent object")
+# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
 
 A ShipState object holds several parameters that affect calculations. A Ship object is required to have a designState, which is an instance of ShipState. Some calculations, like ship.getWeight, can be done with an external shipState parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
 
