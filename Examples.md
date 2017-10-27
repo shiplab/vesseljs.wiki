@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ **Examples**
 
+## Vessel Specification Edition and Visualization
+
 To follow this demo, open the following page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
 The app receives a JSON file with ship model data as input. A preloaded input file is included. The app returns an expandable tree representation of the JSON object and a 3D scene generated from the model in the file.
