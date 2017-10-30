@@ -55,9 +55,9 @@ A derived object is a base object with information added on top of it. Here, `ta
 
 Methods:
 
-* ship.derivedObjects.tank1.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L25) -
-* ship.derivedObjects.tank1.**getWeight**(*state*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L39) -
-* ship.derivedObjects.tank1.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L14) -
+* ship.derivedObjects.tank1.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L25) - returns an object with all specification data pertaining to this derived object.
+* ship.derivedObjects.tank1.**getWeight**(*state*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L39) - returns component weight based on its state.
+* ship.derivedObjects.tank1.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L14) - fills the derived object with data from specification.
 
 Properties:
 
@@ -75,9 +75,9 @@ This is a [`ShipState`](#shipstate) object that determines default values for va
 
 Methods:
 
-* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L30) -
-* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L54) -
-* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L9) -
+* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L30) - returns an object with all specification data pertaining to this structure object.
+* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L54) - returns structure weight based on its state.
+* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L9) - fills the structure object with data from specification.
 
 Properties:
 
