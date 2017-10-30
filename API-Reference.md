@@ -8,13 +8,13 @@ A `Ship` object can be created as:
 let ship = new Vessel.Ship(someSpecification);
 ```
 
-Where `someSpecification` is an input specification such as [this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
+Where `someSpecification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
 
-* ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86) -
-* ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36) -
-* ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48) -
-* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18) -
-* ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68) -
+* ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
+* ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36) - returns an object with all specification data.
+* ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48) - returns the ship weight based on its component weights and states.
+* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18) - fill `ship` properties with data from the specification.
+* ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68) - returns the ship draft based on the current ship state.
 
 And properties (including also objects, arrays, variables):
 
@@ -34,9 +34,9 @@ A base object is a ship physical component as it is fetched from the provided sp
 
 Methods:
 
-* ship.baseObjects.tankX2S3.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L24) -
-* ship.baseObjects.tankX2S3.**getWeight**(*fullness*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L37) -
-* ship.baseObjects.tankX2S3.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L14) -
+* ship.baseObjects.tankX2S3.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L24) - returns an object with all specification data pertaining to this base object.
+* ship.baseObjects.tankX2S3.**getWeight**(*fullness*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L37) - returns component weight based on its fullness state.
+* ship.baseObjects.tankX2S3.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L14) - fills the base object with data from specification.
 
 Properties:
 
@@ -47,7 +47,7 @@ Properties:
 * ship.baseObjects.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) - cost currency and value.
 * ship.baseObjects.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) - name of .stl file for 3D visualization.
 * ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
-* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m^3) and volumeCapacity (in m^3), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
+* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m³) and volumeCapacity (in m³), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
 
 ## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#ship "Back to parent object")
 
