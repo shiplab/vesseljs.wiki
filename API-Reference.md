@@ -13,7 +13,7 @@ Where `someSpecification` is an input specification such [as this one](https://g
 * ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
 * ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36) - returns an object with all specification data.
 * ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48) - returns the ship weight based on its component weights and states.
-* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18) - fill `ship` properties with data from the specification.
+* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18) - fills `ship` properties with data from the specification.
 * ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68) - returns the ship draft based on the current ship state.
 
 And properties (including also objects, arrays, variables):
