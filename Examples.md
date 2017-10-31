@@ -1,6 +1,11 @@
 > [Wiki](Home) ▸ **Examples**
 
-## Edition and Visualization of Ship Specification
+Demonstrations of library applications.
+
+* [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
+* [Ship Stability Calculation](#ship-stability-calculation)
+
+## Visualization and Edition of Ship Specification
 
 To follow this demo, open the following page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
@@ -15,3 +20,7 @@ The outputs can be updated with new model data. To do that:
 3. On the web page, click on the `Choose File` button, locate and open the modified file.
 
 The tree and 3D scene will be updated with the new model data.
+
+# Ship Stability Calculation
+
+Load the dev branch to your local server. The page /vesseljs/examples/blockCase_compare.html calculates geometric and stability coefficients of a ship, including its GM.
