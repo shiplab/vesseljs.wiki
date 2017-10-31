@@ -21,6 +21,6 @@ The outputs can be updated with new model data. To do that:
 
 The tree and 3D scene will be updated with the new model data.
 
-# Ship Stability Calculation
+## Ship Stability Calculation
 
 Load the dev branch to your local server. The page /vesseljs/examples/blockCase_compare.html calculates geometric and stability coefficients of a ship, including its GM.
