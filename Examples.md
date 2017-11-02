@@ -23,4 +23,37 @@ The tree and 3D scene will be updated with the new model data.
 
 ## Ship Stability Calculation
 
-Load the dev branch to your local server. The page /vesseljs/examples/blockCase_compare.html calculates geometric and stability coefficients of a ship, including its GM.
+Load the dev branch to your local host. The page /vesseljs/examples/blockCase_compare.html calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
+
+Inside the h
+
+var shipspec = JSON.parse(contents);
+
+var ship = new Vessel.Ship(shipspec);
+
+The estimated values are calculated with the methods embedded in the library. 
+
+
+```html
+//calculate stability
+let a = ship.calculateStability();
+let GMc = a.GM.toFixed(3);
+document.getElementById("GMc").innerHTML = GMc;
+document.getElementById("GM2").innerHTML = GMc;
+```
+
+
+
+
+```html
+//calculated values
+let KBc = a.KB.toFixed(3);
+let KGc = a.KG.toFixed(3);
+let BMc = a.BM.toFixed(3);
+let draftc = ship.calculateDraft().toFixed(3);
+let lwlc = ship.structure.hull.calculateAttributesAtDraft().LWL;
+let bwlc = ship.structure.hull.calculateAttributesAtDraft().BWL;
+let Awpc = ship.structure.hull.calculateAttributesAtDraft().Awp;
+let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
+```
+
