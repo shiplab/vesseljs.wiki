@@ -35,7 +35,7 @@ Then, a ship object is created from the specification:
 var ship = new Vessel.Ship(shipspec);
 ```
 
-The estimated values are calculated with the methods embedded in the library. Stability results are saved from the `ship.calculateStability()` method to an object `a` and then written to the HTML document. For example, for the GM:
+Estimated values are calculated with methods embedded in the library. Stability results are saved from method `ship.calculateStability()` to an object `a` and then written to the HTML document. For example, for the ship GM:
 ```js
 //calculate stability
 let a = ship.calculateStability();
@@ -43,7 +43,7 @@ let GMc = a.GM.toFixed(3);
 document.getElementById("GM2").innerHTML = GMc;
 ```
 
-Similarly, KB, KG and BM are obtained from the same object. Draft values are calculated from method `ship.calculateDraft()` and LWL, BWL, Awp and Cb from method `ship.structure.hull.calculateAttributesAtDraft()`.
+Similarly, KB, KG and BM are obtained from the same object. Draft values are calculated from method `ship.calculateDraft()` and LWL, BWL, Awp and Cb from method `ship.structure.hull.calculateAttributesAtDraft()`:
 
 ```js
 //calculated values
