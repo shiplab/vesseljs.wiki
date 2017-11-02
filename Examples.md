@@ -25,27 +25,27 @@ The tree and 3D scene will be updated with the new model data.
 
 Load the dev branch to your local host. The page /vesseljs/examples/blockCase_compare.html calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
 
-Inside the h
-
+Inside the HTML file, the ship specification is parsed from the content of an input file uploaded by the user:
+```js
 var shipspec = JSON.parse(contents);
+```
 
+Then, a ship object is created from the specification:
+```js
 var ship = new Vessel.Ship(shipspec);
+```
 
-The estimated values are calculated with the methods embedded in the library. 
-
-
-```html
+The estimated values are calculated with the methods embedded in the library. Stability results are saved from the `ship.calculateStability()` method to an object `a` and then written to the HTML document. For example, for the GM:
+```js
 //calculate stability
 let a = ship.calculateStability();
 let GMc = a.GM.toFixed(3);
-document.getElementById("GMc").innerHTML = GMc;
 document.getElementById("GM2").innerHTML = GMc;
 ```
 
+Similarly, KB, KG and BM are obtained from the same object. Draft values are calculated from method `ship.calculateDraft()` and LWL, BWL, Awp and Cb from method `ship.structure.hull.calculateAttributesAtDraft()`.
 
-
-
-```html
+```js
 //calculated values
 let KBc = a.KB.toFixed(3);
 let KGc = a.KG.toFixed(3);
@@ -56,4 +56,3 @@ let bwlc = ship.structure.hull.calculateAttributesAtDraft().BWL;
 let Awpc = ship.structure.hull.calculateAttributesAtDraft().Awp;
 let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
 ```
-
