@@ -22,7 +22,7 @@ And properties (including also objects, arrays, variables):
 * [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
 * [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
 * [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
-* [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20): a [`Structure`](#structure-) object instance with information such as decks and bulkheads definitions.
+* [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20): a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
 
 ## attributes [&uarr;](#ship- "Back to parent object")
 
