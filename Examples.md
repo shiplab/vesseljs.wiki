@@ -3,6 +3,7 @@
 Demonstrations of library applications.
 
 * [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
+* [Hull Hydrostatics](#hull-hydrostatics)
 * [Ship Stability Calculation](#ship-stability-calculation)
 
 ## Visualization and Edition of Ship Specification
@@ -20,6 +21,10 @@ The outputs can be updated with new model data. To do that:
 3. On the web page, click on the `Choose File` button, locate and open the modified file.
 
 The tree and 3D scene will be updated with the new model data.
+
+## Hull Hydrostatics
+
+Load the dev branch to your local host. The page /vesseljs/examples/Prismatic_hull_hydrostatics.html calculates hydrostatic properties of a hull.
 
 ## Ship Stability Calculation
 
