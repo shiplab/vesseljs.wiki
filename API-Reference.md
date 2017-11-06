@@ -63,6 +63,26 @@ Properties:
 * ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
+## [Hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js) [&uarr;](#top "Back to top")
+
+Methods:
+
+* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312) - returns an object with hull geometric coefficients at the current draft.
+* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23) - returns an object with all specification data pertaining to this hull object.
+* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154) - returns the station data related to the given input `x`.
+* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56) - returns the waterline data related to the given input. `z`: level from bottom of ship (absolute value in meters). `nanCorrectionMode`: 0 to set all NaNs to zero, 1 to output NaNs, set all NaNs to zero, 2 to replace NaNs with interpolated or extrapolated values.
+* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31) - returns estimate of hull weight. The estimation method is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
+* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17) - fills the hull object with data from the specification.
+* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292) - calculates geometric coefficients for a given hull station.
+* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188) - calculates geometric coefficients for a given hull waterline.
+
+Properties:
+
+* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - collection of hull attributes.
+* ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) - object with hull offset table data, fetched from the specification.
+* ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
+* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
+
 # [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to top")
 
 A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
@@ -124,7 +144,7 @@ Properties:
 
 * [bulkheads](#bulkheads-)
 * [decks](#decks-)
-* [hull](#hull-)
+* hull [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10) - a [`Hull`](#hull-) object instance.
 * [ship](#ship-)
 
 ### [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
@@ -146,23 +166,3 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) - maximum forward reach of the deck.
 * ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
-
-### [hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10) [&uarr;](#structure- "Back to parent object")
-
-Methods:
-
-* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312) - returns an object with hull geometric coefficients at the current draft.
-* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23) - returns an object with all specification data pertaining to this hull object.
-* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154) - returns the station data related to the given input `x`.
-* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56) - returns the waterline data related to the given input. `z`: level from bottom of ship (absolute value in meters). `nanCorrectionMode`: 0 to set all NaNs to zero, 1 to output NaNs, set all NaNs to zero, 2 to replace NaNs with interpolated or extrapolated values.
-* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31) - returns estimate of hull weight. The estimation method is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
-* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17) - fills the hull object with data from the specification.
-* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292) - calculates geometric coefficients for a given hull station.
-* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188) - calculates geometric coefficients for a given hull waterline.
-
-Properties:
-
-* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - collection of hull attributes.
-* ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) - object with hull offset table data, fetched from the specification.
-* ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
-* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
