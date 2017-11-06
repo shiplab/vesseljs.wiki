@@ -19,8 +19,8 @@ Where `someSpecification` is an input specification such [as this one](https://g
 And properties (including also objects, arrays, variables):
 
 * [attributes](#attributes-)
-* [baseObjects](#baseobjects-)
-* [derivedObjects](#derivedobjects-)
+* [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
+* [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
 * [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
 * [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20): a [`Structure`](#structure-) object instance with information such as decks and bulkheads definitions.
 
@@ -28,7 +28,7 @@ And properties (including also objects, arrays, variables):
 
 * ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
 
-## [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) [&uarr;](#ship- "Back to parent object")
+## [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Back to top")
 
 A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
@@ -49,7 +49,7 @@ Properties:
 * ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
 * ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m³) and volumeCapacity (in m³), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
 
-## [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) [&uarr;](#ship- "Back to parent object")
+## [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js) [&uarr;](#top "Back to top")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
