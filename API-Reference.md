@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js)
+# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Back to top")
 
 A `Ship` object can be created as:
 
@@ -21,8 +21,8 @@ And properties (including also objects, arrays, variables):
 * [attributes](#attributes-)
 * [baseObjects](#baseobjects-)
 * [derivedObjects](#derivedobjects-)
-* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): this is a [`ShipState`](#shipstate-) instance object that determines default values for various state parameters, such as tank fillings.
-* [structure](#structure-)
+* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
+* [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20): a [`Structure`](#structure-) object instance with information such as decks and bulkheads definitions.
 
 ## attributes [&uarr;](#ship "Back to parent object")
 
