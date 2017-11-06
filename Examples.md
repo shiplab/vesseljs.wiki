@@ -24,7 +24,7 @@ The tree and 3D scene will be updated with the new model data.
 
 ## Hull Hydrostatics
 
-Load the dev branch to your local host. The page /vesseljs/examples/Prismatic_hull_hydrostatics.html calculates hydrostatic properties of a hull.
+Load the dev branch to your local host. The page /vesseljs/examples/Prismatic_hull_hydrostatics.html calculates hydrostatic properties of a hull. A simple prismatic hull is preloaded with the calculated results.
 
 ## Ship Stability Calculation
 
