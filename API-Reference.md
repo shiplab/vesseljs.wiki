@@ -21,7 +21,7 @@ And properties (including also objects, arrays, variables):
 * [attributes](#attributes-)
 * [baseObjects](#baseobjects-)
 * [derivedObjects](#derivedobjects-)
-* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js): this is a [`ShipState`](#shipstate) instance object that determines default values for various state parameters, such as tank fillings.
+* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): this is a [`ShipState`](#shipstate-) instance object that determines default values for various state parameters, such as tank fillings.
 * [structure](#structure-)
 
 ## attributes [&uarr;](#ship "Back to parent object")
