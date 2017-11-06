@@ -21,7 +21,7 @@ And properties (including also objects, arrays, variables):
 * [attributes](#attributes-)
 * [baseObjects](#baseobjects-)
 * [derivedObjects](#derivedobjects-)
-* [designState](#designstate-)
+* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js): this is a [`ShipState`](#shipstate) instance object that determines default values for various state parameters, such as tank fillings.
 * [structure](#structure-)
 
 ## attributes [&uarr;](#ship "Back to parent object")
@@ -67,11 +67,7 @@ Properties:
 * ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
-## [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#ship "Back to parent object")
-
-This is a [`ShipState`](#shipstate) object that determines default values for various state parameters, such as tank fullnesses.
-
-# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js)
+# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to top")
 
 A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
 
@@ -124,7 +120,7 @@ Those define how the object states are assigned. There are currently four types 
 
 * ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
 
-# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#ship "Back to parent object")
+# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#top "Back to top")
 
 Methods:
 
