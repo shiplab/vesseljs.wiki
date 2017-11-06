@@ -18,15 +18,11 @@ Where `someSpecification` is an input specification such [as this one](https://g
 
 And properties (including also objects, arrays, variables):
 
-* [attributes](#attributes-)
-* [baseObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
-* [derivedObjects](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
-* [designState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34): a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
-* [structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20): a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
-
-## attributes [&uarr;](#ship- "Back to parent object")
-
-* ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
+* attributes [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
+* baseObjects [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
+* derivedObjects [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
+* designState [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
+* structure [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
 
 # [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Back to top")
 
@@ -85,7 +81,7 @@ Properties:
 * [calculationParameters](#calculationparameters-)
 * [objectCache](#objectcache-)
 * [objectOverrides](#objectoverrides-)
-* [version](#version-)
+* version [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
 
 ## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate- "Back to parent object")
 
@@ -115,10 +111,6 @@ Those define how the object states are assigned. There are currently four types 
 * ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
 * ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
 * ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
-
-## version [&uarr;](#shipstate- "Back to parent object")
-
-* ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
 
 # [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#top "Back to top")
 
