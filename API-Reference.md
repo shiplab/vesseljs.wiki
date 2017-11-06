@@ -71,6 +71,59 @@ Properties:
 
 This is a [`ShipState`](#shipstate) object that determines default values for various state parameters, such as tank fullnesses.
 
+# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js)
+
+A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
+
+Methods:
+
+* ShipState.prototype.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126) - overrides existing directives and adds new ones.
+* ShipState.prototype.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47) - returns object `o` state.
+* ShipState.prototype.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86) - `o` is an object, `k` is a key to a single state property.
+* ShipState.prototype.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32) - returns an object with all specification data pertaining to this ship state object.
+* ShipState.prototype.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149) - only appllies directives of `spec` that have a corresponding directive in `this`.
+* ShipState.prototype.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97) - fills the ship state object with data from the specification.
+
+Properties:
+
+* [calculationParameters](#calculationparameters-)
+* [objectCache](#objectcache-)
+* [objectOverrides](#objectoverrides-)
+* [version](#version-)
+
+## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate "Back to parent object")
+
+An arbitrary collection of specified calculation parameters (or just properties of the ship, if they are not being used for calculations). The practice of having some calculation parameters in the ShipState will have to be refined in the future. Some parameters, such as LWL and Cb, can be calculated from load and hull geometry. Other parameters are uncertain, or otherwise not covered by the existing calculations. Having them in the ShipState can be useful.
+
+* ShipState.prototype.calculationParameters.**Cb_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L8) - block coefficient.
+* ShipState.prototype.calculationParameters.**Co** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L14) - 
+* ShipState.prototype.calculationParameters.**Draft_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L7) - design draft.
+* ShipState.prototype.calculationParameters.**K** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L11) -
+* ShipState.prototype.calculationParameters.**LWL_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L6) - waterline length.
+* ShipState.prototype.calculationParameters.**MCR** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L12) - engine's maximum continuous rating.
+* ShipState.prototype.calculationParameters.**SFC** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L13) - engine's specific fuel consumption (constant).
+* ShipState.prototype.calculationParameters.**crew** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L10) - number of crew.
+* ShipState.prototype.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
+* ShipState.prototype.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
+
+## [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26) [&uarr;](#shipstate "Back to parent object")
+
+* ShipState.prototype.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
+* ShipState.prototype.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
+
+## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate "Back to parent object")
+
+Those define how the object states are assigned. There are currently four types of state assignments, each related to one of the properties below. Assignments of subsequent types override assignments of previous types.
+
+* ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
+* ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
+* ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
+* ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
+
+## version [&uarr;](#shipstate "Back to parent object")
+
+* ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
+
 # [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#ship "Back to parent object")
 
 Methods:
@@ -125,56 +178,3 @@ Properties:
 * ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) - object with hull offset table data, fetched from the specification.
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
-
-# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js)
-
-A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
-
-Methods:
-
-* ShipState.prototype.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126) - overrides existing directives and adds new ones.
-* ShipState.prototype.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47) - returns object `o` state.
-* ShipState.prototype.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86) - `o` is an object, `k` is a key to a single state property.
-* ShipState.prototype.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32) - returns an object with all specification data pertaining to this ship state object.
-* ShipState.prototype.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149) - only appllies directives of `spec` that have a corresponding directive in `this`.
-* ShipState.prototype.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97) - fills the ship state object with data from the specification.
-
-Properties:
-
-* [calculationParameters](#calculationparameters-)
-* [objectCache](#objectcache-)
-* [objectOverrides](#objectoverrides-)
-* [version](#version-)
-
-## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate "Back to parent object")
-
-An arbitrary collection of specified calculation parameters (or just properties of the ship, if they are not being used for calculations). The practice of having some calculation parameters in the ShipState will have to be refined in the future. Some parameters, such as LWL and Cb, can be calculated from load and hull geometry. Other parameters are uncertain, or otherwise not covered by the existing calculations. Having them in the ShipState can be useful.
-
-* ShipState.prototype.calculationParameters.**Cb_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L8) - block coefficient.
-* ShipState.prototype.calculationParameters.**Co** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L14) - 
-* ShipState.prototype.calculationParameters.**Draft_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L7) - design draft.
-* ShipState.prototype.calculationParameters.**K** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L11) -
-* ShipState.prototype.calculationParameters.**LWL_design** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L6) - waterline length.
-* ShipState.prototype.calculationParameters.**MCR** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L12) - engine's maximum continuous rating.
-* ShipState.prototype.calculationParameters.**SFC** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L13) - engine's specific fuel consumption (constant).
-* ShipState.prototype.calculationParameters.**crew** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L10) - number of crew.
-* ShipState.prototype.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
-* ShipState.prototype.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
-
-## [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26) [&uarr;](#shipstate "Back to parent object")
-
-* ShipState.prototype.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
-* ShipState.prototype.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
-
-## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate "Back to parent object")
-
-Those define how the object states are assigned. There are currently four types of state assignments, each related to one of the properties below. Assignments of subsequent types override assignments of previous types.
-
-* ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
-* ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
-* ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
-* ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
-
-## version [&uarr;](#shipstate "Back to parent object")
-
-* ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
