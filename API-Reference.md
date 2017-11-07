@@ -18,11 +18,11 @@ Where `someSpecification` is an input specification such [as this one](https://g
 
 And properties (including also objects, arrays, variables):
 
-* attributes [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
-* baseObjects [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
-* derivedObjects [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
-* designState [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
-* structure [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
+* ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
+* ship.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
+* ship.**derivedObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
+* ship.**designState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
+* ship.**structure** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
 
 # [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Back to top")
 
@@ -78,7 +78,7 @@ Methods:
 
 Properties:
 
-* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - collection of hull attributes.
+* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - shows attributes from the provided JSON specification, if available.
 * ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) - object with hull offset table data, fetched from the specification.
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
