@@ -147,7 +147,7 @@ Properties:
 * hull [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10) - a [`Hull`](#hull-) object instance.
 * [ship](#ship-)
 
-### [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
+## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
 
 Here, `bulk1` is used as placeholder for the bulkheads's name.
 
@@ -155,7 +155,7 @@ Here, `bulk1` is used as placeholder for the bulkheads's name.
 * ship.structure.bulkheads.bulk1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
 * ship.structure.bulkheads.bulk1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
 
-### [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
+## [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
 
 Here, `deck1` is used as placeholder for the deck's name.
 
