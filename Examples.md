@@ -24,11 +24,11 @@ The tree and 3D scene will be updated with the new model data.
 
 ## Hull Hydrostatics
 
-Load the dev branch to your local host. The page /vesseljs/examples/Hull_hydrostatics.html calculates hydrostatic properties of a hull. A simple prismatic hull is preloaded with the calculated results.
+Open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html. The app calculates hydrostatic properties of a hull. A simple prismatic hull is preloaded with the calculated results.
 
 ## Ship Stability Calculation
 
-Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. It calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
+Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
 
 Inside the HTML file, the ship specification is parsed from the content of an input file uploaded by the user:
 ```js
