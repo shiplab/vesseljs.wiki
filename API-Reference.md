@@ -166,3 +166,15 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) - maximum forward reach of the deck.
 * ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
+
+## [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js) [&uarr;](#top "Back to top")
+
+* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) -
+
+## [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js) [&uarr;](#top "Back to top")
+
+* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js#L5) -
+
+## [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js) [&uarr;](#top "Back to top")
+
+* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js#L18) -
