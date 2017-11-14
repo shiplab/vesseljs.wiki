@@ -28,7 +28,7 @@ This app calculates hydrostatic properties of an input ship specification. To fo
 
 A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page, which updates the 3D visualization and the hydrostatic calculations.
 
-Inside the HTML file, we parse the ship specification from the contents of an input file uploaded by the user:
+Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Hull_hydrostatics.html), we parse the ship specification from the contents of an input file uploaded by the user:
 ```js
 var shipspec = JSON.parse(contents);
 ```
@@ -45,7 +45,7 @@ let Value = {
 };
 ```
 
-We create the function ```fillDocument()```, which should fill the HTML table with the calculated hydrostatic properties. We can get all the relevant parameters for the hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft()`. Those parameters are saved to local variables with the destructuring binding pattern in the following line:
+We create the function ```fillDocument()```, which should fill the HTML table with the hydrostatic results. We can get all the relevant parameters for the hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft()`. Those parameters are saved to local variables with the destructuring assignment syntax on the following line:
 ```js
 let {LWL: lwlc, Cb: cbc, Cp: cpc, Cwp: cwpc, BWL: bwlc, Awp: Awpc, Cv: {x: LCBc, z: KBc}, Ixwp: ixwpc, Iywp: iywpc, xcwp: LCFc} = ship.structure.hull.calculateAttributesAtDraft(Value.Draft);
 ```
@@ -57,7 +57,7 @@ let BMtc = ixwpc/voldc;
 let BMlc = iywpc/voldc;
 ```
 
-Now we can fill the HTML table with the results:
+We can now assign values to the HTML table:
 ```js
 document.getElementById("draftc").innerHTML = Value.Draft.toFixed(2);
 document.getElementById("lwlc").innerHTML = lwlc.toFixed(2);
@@ -74,12 +74,12 @@ document.getElementById("BMtc").innerHTML = BMtc.toFixed(2);
 document.getElementById("BMlc").innerHTML = BMlc.toFixed(2);
 ```
 
-And call the function to fill the document:
+And call the function to perform the calculations and fill the document:
 ```js
 fillDocument();
 ```
 
-The ```Value.Draft``` object that we created before can now be used to change the ship's draft using the gui slider. When the user slides the control, the HTML table is automatically updated with ```fillDocument()``` and the 3D ship model in the visualization is moved to the new position:
+The ```Value.Draft``` object that we created before can now be used to change the ship's draft using the gui slider. When the user slides the control, the HTML table is automatically updated with ```fillDocument()``` and the ship model in the 3D visualization is moved to the new position:
 ```js
 gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 	fillDocument();
