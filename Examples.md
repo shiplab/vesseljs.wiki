@@ -8,7 +8,7 @@ Demonstrations of library applications.
 
 ## Visualization and Edition of Ship Specification
 
-To follow this demo, open the following page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
+To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
 The app receives a JSON file with ship model data as input. A preloaded input file is included. The app returns an expandable tree representation of the JSON object and a 3D scene generated from the model in the file.
 
@@ -24,7 +24,9 @@ The tree and 3D scene will be updated with the new model data.
 
 ## Hull Hydrostatics
 
-Open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html. The app calculates hydrostatic properties of a hull. A simple prismatic hull is preloaded with the calculated results.
+This app calculates hydrostatic properties of an input ship specification. To follow a demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
+
+A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page.
 
 ## Ship Stability Calculation
 
