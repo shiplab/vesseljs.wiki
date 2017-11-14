@@ -24,9 +24,68 @@ The tree and 3D scene will be updated with the new model data.
 
 ## Hull Hydrostatics
 
-This app calculates hydrostatic properties of an input ship specification. To follow a demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
+This app calculates hydrostatic properties of an input ship specification. To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
 
-A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page.
+A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page, which updates the 3D visualization and the hydrostatic calculations.
+
+Inside the HTML file, we parse the ship specification from the contents of an input file uploaded by the user:
+```js
+var shipspec = JSON.parse(contents);
+```
+
+Then, we create a ship object from the parsed specification:
+```js
+var ship = new Vessel.Ship(shipspec);
+```
+
+We then save the ship's design draft to a second object, which will later be used to control the draft with the slider:
+```js
+let Value = {
+	Draft: ship.designState.calculationParameters.Draft_design
+};
+```
+
+We create the function ```fillDocument()```, which should fill the HTML table with the calculated hydrostatic properties. We can get all the relevant parameters for the hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft()`. Those parameters are saved to local variables with the destructuring binding pattern in the following line:
+```js
+let {LWL: lwlc, Cb: cbc, Cp: cpc, Cwp: cwpc, BWL: bwlc, Awp: Awpc, Cv: {x: LCBc, z: KBc}, Ixwp: ixwpc, Iywp: iywpc, xcwp: LCFc} = ship.structure.hull.calculateAttributesAtDraft(Value.Draft);
+```
+
+Some manipulation is necessary to obtain the volume of displacement, BMt and BMl from the method outputs and from the ship's draft:
+```js
+let voldc = cbc* lwlc * bwlc * Value.Draft;
+let BMtc = ixwpc/voldc;
+let BMlc = iywpc/voldc;
+```
+
+Now we can fill the HTML table with the results:
+```js
+document.getElementById("draftc").innerHTML = Value.Draft.toFixed(2);
+document.getElementById("lwlc").innerHTML = lwlc.toFixed(2);
+document.getElementById("bwlc").innerHTML = bwlc.toFixed(2);
+document.getElementById("Awpc").innerHTML = Awpc.toFixed(2);
+document.getElementById("cbc").innerHTML = cbc.toFixed(2);
+document.getElementById("cpc").innerHTML = cpc.toFixed(2);
+document.getElementById("cwpc").innerHTML = cwpc.toFixed(2);
+document.getElementById("voldc").innerHTML = voldc.toFixed(2);
+document.getElementById("KBc").innerHTML = KBc.toFixed(2);
+document.getElementById("LCBc").innerHTML = LCBc.toFixed(2);
+document.getElementById("LCFc").innerHTML = LCFc.toFixed(2);
+document.getElementById("BMtc").innerHTML = BMtc.toFixed(2);
+document.getElementById("BMlc").innerHTML = BMlc.toFixed(2);
+```
+
+And call the function to fill the document:
+```js
+fillDocument();
+```
+
+The ```Value.Draft``` object that we created before can now be used to change the ship's draft using the gui slider. When the user slides the control, the HTML table is automatically updated with ```fillDocument()``` and the 3D ship model in the visualization is moved to the new position:
+```js
+gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
+	fillDocument();
+	ship3D.position.z = -Value.Draft;
+});
+```
 
 ## Ship Stability Calculation
 
