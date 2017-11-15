@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Examples**
 
-Demonstrations of library applications. Access them on https://shiplab.github.io/vesseljs/examples/.
+Demonstrations of library applications. Access them on: https://shiplab.github.io/vesseljs/examples/.
 
 * [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
 * [Hull Hydrostatics](#hull-hydrostatics)
