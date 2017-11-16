@@ -1,9 +1,9 @@
-**Vessel.js** is a JavaScript library for conceptual ship design with an object-oriented paradigm. Vessel.js allows you to integrate several ship design processes by mirroring the whole vessel as a JavaScript object. Thus, all parameters, physical constraints and requirements necessary for each part of the design are unified by a single standard, allowing a distributed work structure without the rework that is usual in maritime design.
+**Vessel.js** is a JavaScript library for conceptual ship design with an object-oriented paradigm. Vessel.js represents the vessel as an object, which is used to simulate different functionalities and behaviors. Currently, the library includes methods for hydrostatic and stability calculations.
 
 The library is developed by the **Ship Design and Operation Lab** at the Norwegian University of Science and Technology (**NTNU**) in Ålesund.
 
 ## Version
-The current version is [v.0.11-alpha](https://github.com/shiplab/vesseljs/releases/tag/v0.11-alpha), on pre-release status.
+The current version is [v.0.12.1-alpha](https://github.com/shiplab/vesseljs/releases/tag/v0.12.1-alpha), on pre-release status.
 
 ## Resources
 * [[API Reference]]
