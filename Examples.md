@@ -45,16 +45,10 @@ let Value = {
 };
 ```
 
-We create the function ```fillDocument()```, which should fill the HTML table with the hydrostatic results. We can get all the relevant parameters for the hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft()`. Those parameters are saved to local variables with the destructuring assignment syntax on the following line:
+We create the function ```fillDocument()```, which should fill the HTML table with the hydrostatic results. We can get all hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft()`. Those parameters are saved to local variables with the destructuring assignment syntax on the following lines:
 ```js
-let {LWL: lwlc, Cb: cbc, Cp: cpc, Cwp: cwpc, BWL: bwlc, Awp: Awpc, Cv: {x: LCBc, z: KBc}, Ixwp: ixwpc, Iywp: iywpc, xcwp: LCFc} = ship.structure.hull.calculateAttributesAtDraft(Value.Draft);
-```
-
-Some manipulation is necessary to obtain the volume of displacement, BMt and BMl from the method outputs and from the ship's draft:
-```js
-let voldc = cbc* lwlc * bwlc * Value.Draft;
-let BMtc = ixwpc/voldc;
-let BMlc = iywpc/voldc;
+let {LWL: lwlc, Cb: cbc, Cp: cpc, Cwp: cwpc, BWL: bwlc, Awp: Awpc, LCB: LCBc, KB: KBc, Ixwp: ixwpc, Iywp: iywpc,
+	xcwp: LCFc, Vs: voldc, BMt: BMtc, BMl: BMlc} = ship.structure.hull.calculateAttributesAtDraft(Value.Draft);
 ```
 
 We can now assign values to the HTML table:
