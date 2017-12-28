@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js) [&uarr;](#top "Back to top")
+# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#top "Back to top")
 
 A `Ship` object can be created as:
 
@@ -10,100 +10,100 @@ let ship = new Vessel.Ship(someSpecification);
 
 Where `someSpecification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
 
-* ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
-* ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L36) - returns an object with all specification data.
-* ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L48) - returns the ship weight based on its component weights and states.
-* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L18) - fills `ship` properties with data from the specification.
-* ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L68) - returns the ship draft based on the current ship state.
+* ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
+* ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L36) - returns an object with all specification data.
+* ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L48) - returns the ship weight based on its component weights and states.
+* ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L18) - fills `ship` properties with data from the specification.
+* ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L68) - returns the ship draft based on the current ship state.
 
 And properties (including also objects, arrays, variables):
 
-* ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
-* ship.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
-* ship.**derivedObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
-* ship.**designState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
-* ship.**structure** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
+* ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
+* ship.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
+* ship.**derivedObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L28) - various [`DerivedObjects`](#derivedobject-) instances containing the components which define the vessel.
+* ship.**designState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
+* ship.**structure** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
 
-# [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js) [&uarr;](#top "Back to top")
+# [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js) [&uarr;](#top "Back to top")
 
 A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
 Methods:
 
-* ship.baseObjects.tankX2S3.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L24) - returns an object with all specification data pertaining to this base object.
-* ship.baseObjects.tankX2S3.**getWeight**(*fullness*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L37) - returns component weight based on its fullness state.
-* ship.baseObjects.tankX2S3.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L14) - fills the base object with data from the specification.
+* ship.baseObjects.tankX2S3.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L24) - returns an object with all specification data pertaining to this base object.
+* ship.baseObjects.tankX2S3.**getWeight**(*fullness*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L37) - returns component weight based on its fullness state.
+* ship.baseObjects.tankX2S3.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L14) - fills the base object with data from the specification.
 
 Properties:
 
-* ship.baseObjects.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L16) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
-* ship.baseObjects.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L22) - default filling state for tanks.
-* ship.baseObjects.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L17) - dimensions of box representation of component.
-* ship.baseObjects.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L20) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
-* ship.baseObjects.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L19) - cost currency and value.
-* ship.baseObjects.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L21) - name of .stl file for 3D visualization.
-* ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
-* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m³) and volumeCapacity (in m³), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
+* ship.baseObjects.tankX2S3.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L16) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
+* ship.baseObjects.tankX2S3.**baseState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L22) - default filling state for tanks.
+* ship.baseObjects.tankX2S3.**boxDimensions** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L17) - dimensions of box representation of component.
+* ship.baseObjects.tankX2S3.**capabilities** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L20) - property used in other objects constructed from the `baseObject` prototype. It is not assigned a value in this specific context.
+* ship.baseObjects.tankX2S3.**cost** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L19) - cost currency and value.
+* ship.baseObjects.tankX2S3.**file3D** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L21) - name of .stl file for 3D visualization.
+* ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
+* ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m³) and volumeCapacity (in m³), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
 
-# [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js) [&uarr;](#top "Back to top")
+# [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js) [&uarr;](#top "Back to top")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
 Methods:
 
-* ship.derivedObjects.tank1.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L25) - returns an object with all specification data pertaining to this derived object.
-* ship.derivedObjects.tank1.**getWeight**(*state*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L39) - returns component weight based on its state.
-* ship.derivedObjects.tank1.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L14) - fills the derived object with data from the specification.
+* ship.derivedObjects.tank1.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L25) - returns an object with all specification data pertaining to this derived object.
+* ship.derivedObjects.tank1.**getWeight**(*state*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L39) - returns component weight based on its state.
+* ship.derivedObjects.tank1.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L14) - fills the derived object with data from the specification.
 
 Properties:
 
-* ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L16) - includes name of the deck where the component is physically located and the component's corresponding SFI code.
-* ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L17) - points to the original base object used to obtain the derived object.
-* ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L8) - points to the entire specification database from which the base object comes from.
-* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L15) - identification tag composed by component type and number.
-* ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/DerivedObject.js#L22) - default location of 3D component inside the ship.
+* ship.derivedObjects.tank1.**affiliations** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L16) - includes name of the deck where the component is physically located and the component's corresponding SFI code.
+* ship.derivedObjects.tank1.**baseObject** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L17) - points to the original base object used to obtain the derived object.
+* ship.derivedObjects.tank1.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L8) - points to the entire specification database from which the base object comes from.
+* ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L15) - identification tag composed by component type and number.
+* ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
-# [Hull](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js) [&uarr;](#top "Back to top")
+# [Hull](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js) [&uarr;](#top "Back to top")
 
 Methods:
 
-* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L312) - returns an object with hull geometric coefficients at the current draft.
-* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L23) - returns an object with all specification data pertaining to this hull object.
-* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L154) - returns the station data related to the given input `x`.
-* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L56) - returns the waterline data related to the given input. `z`: level from bottom of ship (absolute value in meters). `nanCorrectionMode`: 0 to set all NaNs to zero, 1 to output NaNs, set all NaNs to zero, 2 to replace NaNs with interpolated or extrapolated values.
-* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L31) - returns estimate of hull weight. The estimation method is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
-* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L17) - fills the hull object with data from the specification.
-* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L292) - calculates geometric coefficients for a given hull station.
-* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L188) - calculates geometric coefficients for a given hull waterline.
+* ship.structure.hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L312) - returns an object with hull geometric coefficients at the current draft.
+* ship.structure.hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L23) - returns an object with all specification data pertaining to this hull object.
+* ship.structure.hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L154) - returns the station data related to the given input `x`.
+* ship.structure.hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L56) - returns the waterline data related to the given input. `z`: level from bottom of ship (absolute value in meters). `nanCorrectionMode`: 0 to set all NaNs to zero, 1 to output NaNs, set all NaNs to zero, 2 to replace NaNs with interpolated or extrapolated values.
+* ship.structure.hull.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L31) - returns estimate of hull weight. The estimation method is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
+* ship.structure.hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L17) - fills the hull object with data from the specification.
+* ship.structure.hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L292) - calculates geometric coefficients for a given hull station.
+* ship.structure.hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L188) - calculates geometric coefficients for a given hull waterline.
 
 Properties:
 
-* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L20) - shows attributes from the provided JSON specification, if available.
-* ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L18) - object with hull offset table data, fetched from the specification.
-* ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
-* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
+* ship.structure.hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L20) - shows attributes from the provided JSON specification, if available.
+* ship.structure.hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L18) - object with hull offset table data, fetched from the specification.
+* ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
+* ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
 
-# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js) [&uarr;](#top "Back to top")
+# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js) [&uarr;](#top "Back to top")
 
 A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
 
 Methods:
 
-* ShipState.prototype.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L126) - overrides existing directives and adds new ones.
-* ShipState.prototype.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L47) - returns object `o` state.
-* ShipState.prototype.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L86) - `o` is an object, `k` is a key to a single state property.
-* ShipState.prototype.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L32) - returns an object with all specification data pertaining to this ship state object.
-* ShipState.prototype.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L149) - only appllies directives of `spec` that have a corresponding directive in `this`.
-* ShipState.prototype.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L97) - fills the ship state object with data from the specification.
+* ShipState.prototype.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L126) - overrides existing directives and adds new ones.
+* ShipState.prototype.**getObjectState**(*o*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L47) - returns object `o` state.
+* ShipState.prototype.**getObjectStateProperty**(*o, k*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L86) - `o` is an object, `k` is a key to a single state property.
+* ShipState.prototype.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L32) - returns an object with all specification data pertaining to this ship state object.
+* ShipState.prototype.**override**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L149) - only appllies directives of `spec` that have a corresponding directive in `this`.
+* ShipState.prototype.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L97) - fills the ship state object with data from the specification.
 
 Properties:
 
 * [calculationParameters](#calculationparameters-)
 * [objectCache](#objectcache-)
 * [objectOverrides](#objectoverrides-)
-* version [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
+* version [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
 
-## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L35) [&uarr;](#shipstate- "Back to parent object")
+## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L35) [&uarr;](#shipstate- "Back to parent object")
 
 An arbitrary collection of specified calculation parameters (or just properties of the ship, if they are not being used for calculations). The practice of having some calculation parameters in the ShipState will have to be refined in the future. Some parameters, such as LWL and Cb, can be calculated from load and hull geometry. Other parameters are uncertain, or otherwise not covered by the existing calculations. Having them in the ShipState can be useful.
 
@@ -118,36 +118,36 @@ An arbitrary collection of specified calculation parameters (or just properties 
 * ShipState.prototype.calculationParameters.**speed** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L9) - design speed.
 * ShipState.prototype.calculationParameters.**tripDuration** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L15) - duration of a typical trip.
 
-## [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L26) [&uarr;](#shipstate- "Back to parent object")
+## [objectCache](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L26) [&uarr;](#shipstate- "Back to parent object")
 
-* ShipState.prototype.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L80) - includes current state's filling and position info.
-* ShipState.prototype.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L77) - flag for indicating state version.
+* ShipState.prototype.tank1.**state** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L80) - includes current state's filling and position info.
+* ShipState.prototype.tank1.**thisStateVer** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L77) - flag for indicating state version.
 
-## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L36) [&uarr;](#shipstate- "Back to parent object")
+## [objectOverrides](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L36) [&uarr;](#shipstate- "Back to parent object")
 
 Those define how the object states are assigned. There are currently four types of state assignments, each related to one of the properties below. Assignments of subsequent types override assignments of previous types.
 
-* ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
-* ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L104) - all objects.
-* ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
-* ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/ShipState.js#L108) - applies only to the object with given ID.
+* ShipState.prototype.objectOverrides.**baseByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L106) - applies to all objects that have base object consistent with the given ID.
+* ShipState.prototype.objectOverrides.**common** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L104) - all objects.
+* ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
+* ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L108) - applies only to the object with given ID.
 
-# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js) [&uarr;](#top "Back to top")
+# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js) [&uarr;](#top "Back to top")
 
 Methods:
 
-* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L30) - returns an object with all specification data pertaining to this structure object.
-* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L54) - returns structure weight based on its state.
-* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L9) - fills the structure object with data from the specification.
+* ship.structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L30) - returns an object with all specification data pertaining to this structure object.
+* ship.structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L54) - returns structure weight based on its state.
+* ship.structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L9) - fills the structure object with data from the specification.
 
 Properties:
 
 * [bulkheads](#bulkheads-)
 * [decks](#decks-)
-* hull [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L10) - a [`Hull`](#hull-) object instance.
+* hull [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L10) - a [`Hull`](#hull-) object instance.
 * [ship](#ship-)
 
-## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
+## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
 
 Here, `bulk1` is used as placeholder for the bulkheads's name.
 
@@ -155,11 +155,11 @@ Here, `bulk1` is used as placeholder for the bulkheads's name.
 * ship.structure.bulkheads.bulk1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
 * ship.structure.bulkheads.bulk1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
 
-## [decks](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
+## [decks](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11) [&uarr;](#structure- "Back to parent object")
 
 Here, `deck1` is used as placeholder for the deck's name.
 
-* ship.structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/CoreClasses/Structure.js#L11) - deck's breadth.
+* ship.structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11) - deck's breadth.
 * ship.structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) - density of the deck's steel.
 * ship.structure.deck1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L41) - thickness of the deck.
 * ship.structure.deck1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L42) - maximum aft reach of the deck.
