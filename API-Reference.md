@@ -1,5 +1,21 @@
 > [Wiki](Home) ▸ **API Reference**
 
+## Table of Contents
+* [Ship](#ship-)
+* [BaseObject](#baseobject-)
+* [DerivedObject](#derivedobject-)
+* [Hull](#hull-)
+* [ShipState](#shipstate-)
+  * [calculationParameters](#calculationparameters-)
+  * [objectCache](#objectcache-)
+  * [objectOverrides](#objectoverrides-)
+* [Structure](#structure-)
+  * [bulkheads](#bulkheads-)
+  * [decks](#decks-)
+* [browseShip](#browseship-)
+* [downloadShip](#downloadship-)
+* [loadShip](#loadship-)
+
 # [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#top "Back to top")
 
 A `Ship` object can be created as:
@@ -98,10 +114,10 @@ Methods:
 
 Properties:
 
-* [calculationParameters](#calculationparameters-)
-* [objectCache](#objectcache-)
-* [objectOverrides](#objectoverrides-)
-* version [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
+* [ShipState.prototype.**calculationParameters**](#calculationparameters-)
+* [ShipState.prototype.**objectCache**](#objectcache-)
+* [ShipState.prototype.**objectOverrides**](#objectoverrides-)
+* ShipState.prototype.**version** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L25) - version counter for ship state updates. This must be incremented manually whenever changes are made to the state, in order for new state-dependent calculations to be made. This is because the ShipState class uses calculation caching internally.
 
 ## [calculationParameters](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L35) [&uarr;](#shipstate- "Back to parent object")
 
@@ -142,10 +158,10 @@ Methods:
 
 Properties:
 
-* [bulkheads](#bulkheads-)
-* [decks](#decks-)
-* hull [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L10) - a [`Hull`](#hull-) object instance.
-* [ship](#ship-)
+* [ship.structure.**bulkheads**](#bulkheads-)
+* [ship.structure.**decks**](#decks-)
+* ship.structure.**hull** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L10) - a [`Hull`](#hull-) object instance.
+* [ship.structure.**ship**](#ship-)
 
 ## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L20) [&uarr;](#structure- "Back to parent object")
 
