@@ -167,14 +167,30 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
 
-# [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js) [&uarr;](#top "Back to top")
+# [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js) [&uarr;](#top "Back to top")
 
-* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) -
+Depends on `Ship` and the other core classes.
 
-# [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js) [&uarr;](#top "Back to top")
+* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) - Handy function for letting the user load a ship design from a local file. Typical usage:
+```html
+<a onclick="browseShip(useShip)">Click here</a>
+```
+Where `useShip` takes the loaded ship design as a parameter and does something with it. According to the ECMAScript standard, it is required that the file browsing is initiated by the user. Google Chrome seems to handle indirect initiation very well, such as having this function in a click handler.
 
-* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js#L5) -
+# [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js) [&uarr;](#top "Back to top")
 
-# [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js) [&uarr;](#top "Back to top")
+* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js#L5) - Very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
 
-* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js#L18) -
+# [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js) [&uarr;](#top "Back to top")
+
+Depends on `Ship` and the other core classes.
+
+* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js#L18) - Handy function for loading a ship design from file. Typical usage:
+```js
+var myShip;
+var filePath = "ships/myShip.json";
+loadShip(filePath, function(ship) {
+	myShip = ship;
+	doSomething();
+});
+```
