@@ -16,7 +16,7 @@
 * [downloadShip](#downloadship-)
 * [loadShip](#loadship-)
 
-# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#top "Back to top")
+# [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 A `Ship` object can be created as:
 
@@ -40,7 +40,7 @@ And properties (including also objects, arrays, variables):
 * ship.**designState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L34) - a [`ShipState`](#shipstate-) object instance that determines default values for various state parameters, such as tank fillings.
 * ship.**structure** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L20) - a [`Structure`](#structure-) object instance with information such as deck and bulkhead definitions.
 
-# [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js) [&uarr;](#top "Back to top")
+# [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 A base object is a ship physical component as it is fetched from the provided specification. Here, `tankX2S3` is used as placeholder for the base object's name.
 
@@ -61,7 +61,7 @@ Properties:
 * ship.baseObjects.tankX2S3.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L15) - string corresponding base object id on the ship specification. Same as the property's name (for this case, `tankX2S3`).
 * ship.baseObjects.tankX2S3.**weightInformation** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js#L18) - contains several properties for calculating mass and center of gravity of the object. For a tank, then cg will typically be defined by a fullnessCGMapping, which maps automatically to a CG for a given tank fullness state. This will typically also be accompanied by the properties contentDensity (in kg/m³) and volumeCapacity (in m³), for calculating the mass of the content. Alternatively, cg can be defined as a fixed position (relative to the center of the base of the specified box).
 
-# [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js) [&uarr;](#top "Back to top")
+# [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 A derived object is a base object with information added on top of it. Here, `tank1` is used as placeholder for the derived object's name.
 
@@ -79,7 +79,7 @@ Properties:
 * ship.derivedObjects.tank1.**id** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L15) - identification tag composed by component type and number.
 * ship.derivedObjects.tank1.**referenceState** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js#L22) - default location of 3D component inside the ship.
 
-# [Hull](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js) [&uarr;](#top "Back to top")
+# [Hull](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Methods:
 
@@ -99,7 +99,7 @@ Properties:
 * ship.structure.hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
 * ship.structure.hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
 
-# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js) [&uarr;](#top "Back to top")
+# [ShipState](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 A `ShipState` object holds several parameters that affect calculations. A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
 
@@ -148,7 +148,7 @@ Those define how the object states are assigned. There are currently four types 
 * ShipState.prototype.objectOverrides.**deviredByGroup** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L107) - applies to every object that has its property "group" set to the given name.
 * ShipState.prototype.objectOverrides.**derivedByID** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L108) - applies only to the object with given ID.
 
-# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js) [&uarr;](#top "Back to top")
+# [Structure](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Methods:
 
@@ -183,7 +183,7 @@ Here, `deck1` is used as placeholder for the deck's name.
 * ship.structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
 * ship.structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
 
-# [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js) [&uarr;](#top "Back to top")
+# [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Depends on `Ship` and the other core classes.
 
@@ -193,11 +193,11 @@ Depends on `Ship` and the other core classes.
 ```
 Where `useShip` takes the loaded ship design as a parameter and does something with it. According to the ECMAScript standard, it is required that the file browsing is initiated by the user. Google Chrome seems to handle indirect initiation very well, such as having this function in a click handler.
 
-# [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js) [&uarr;](#top "Back to top")
+# [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 * Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js#L5) - Very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
 
-# [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js) [&uarr;](#top "Back to top")
+# [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Depends on `Ship` and the other core classes.
 
