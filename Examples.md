@@ -24,15 +24,10 @@ The outputs can be updated with new model data. To do that:
 
 The tree and 3D scene will be updated with the new model data.
 
-## Hull Hydrostatics
-
-This app calculates hydrostatic properties of an input ship specification. To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
-
-A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page, which updates the 3D visualization and the hydrostatic calculations.
-
-Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Hull_hydrostatics.html), we parse the ship specification from the contents of an input file uploaded by the user:
+Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Ship3D_with_pretty_JSON.html), we parse and display the ship specification from the contents of an input file uploaded by the user:
 ```js
 var shipspec = JSON.parse(contents);
+displayContents(shipspec);
 ```
 
 Then, we create a ship object from the parsed specification:
@@ -40,7 +35,21 @@ Then, we create a ship object from the parsed specification:
 var ship = new Vessel.Ship(shipspec);
 ```
 
-We then save the ship's design draft to a second object, which will later be used to control the draft with the slider:
+And add it to the 3D scene:
+```js
+ship3D = new Ship3D(ship, "data/STL files");
+scene.add(ship3D);
+```
+
+Where [Ship3D](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js) is an interface layer which constructs a THREE.js Object3D from a Ship object.
+
+## Hull Hydrostatics
+
+This app calculates hydrostatic properties of an input ship specification. To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
+
+A simple [prismatic hull specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/prismaticHull.json) is preloaded on the app. A table under the 3D visualization shows the hull hydrostatic properties for the design draft. The draft can be controlled using a slider at the top of the page, which updates the 3D visualization and the hydrostatic calculations.
+
+Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Hull_hydrostatics.html), we save the ship's design draft to an object which will later be used to control the draft with the slider:
 ```js
 let Value = {
 	Draft: ship.designState.calculationParameters.Draft_design
