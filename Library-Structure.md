@@ -25,7 +25,7 @@ let ship = new Vessel.Ship(someSpecification);
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#top "Go to parent directory header")
 
-Folder with some examples of library applications. It includes a sample ship specification in the [PX121.json file](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json), which can be consulted for reference.
+Folder with some examples of library applications. It includes sample ship specifications in the [ship_specifications folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
 
