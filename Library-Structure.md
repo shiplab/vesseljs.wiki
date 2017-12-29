@@ -1,9 +1,14 @@
 > [Wiki](Home) ▸ **Library Structure**
 
-This page gives a brief outline of the main repository files and its functions. The repository root contains the folders:
+This page gives a brief outline of the main repository files and its functions.
+
+### Table of Contents
 * [build](#-build-)
 * [examples](#-examples-)
 * [source](#-source-)
+  * [CoreClasses](#-coreclasses-)
+  * [ImportExport](#-importexport-)
+  * [functions](#-functions-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#top "Go to parent directory header")
 
