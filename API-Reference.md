@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ **API Reference**
 
-## Table of Contents
+Preliminary version of the API documentation, to be updated as the library is developed.
+
+### Table of Contents
 * [Ship](#ship-)
 * [BaseObject](#baseobject-)
 * [DerivedObject](#derivedobject-)
