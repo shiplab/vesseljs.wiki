@@ -8,7 +8,7 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 * [Hull Hydrostatics](#hull-hydrostatics)
 * [Ship Stability Calculation](#ship-stability-calculation)
 
-## Visualization and Edition of Ship Specification
+## Visualization and Edition of Ship Specification [&uarr;](#table-of-contents "Back to Table of Contents")
 
 To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
@@ -43,7 +43,7 @@ scene.add(ship3D);
 
 Where [Ship3D](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js) is an interface layer which constructs a THREE.js Object3D from a Ship object.
 
-## Hull Hydrostatics
+## Hull Hydrostatics [&uarr;](#table-of-contents "Back to Table of Contents")
 
 This app calculates hydrostatic properties of an input ship specification. To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
 
@@ -92,7 +92,7 @@ gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 });
 ```
 
-## Ship Stability Calculation
+## Ship Stability Calculation [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
 
