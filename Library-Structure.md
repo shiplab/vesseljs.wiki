@@ -10,7 +10,7 @@ This page gives a brief outline of the main repository files and its functions.
   * [ImportExport](#-importexport-)
   * [functions](#-functions-)
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#top "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#table-of-contents "Go to parent directory header")
 
 Contains a compact version of the library for easier inclusion in external projects.
 
@@ -28,11 +28,11 @@ let ship = new Vessel.Ship(someSpecification);
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#top "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#table-of-contents "Go to parent directory header")
 
 Folder with some examples of library applications. It includes sample ship specifications in the [ship_specifications folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#top "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
 
 Contains the sub-folders:
 * [CoreClasses](#-coreclasses-)
