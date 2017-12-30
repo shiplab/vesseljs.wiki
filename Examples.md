@@ -4,9 +4,9 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 
 ### Table of Contents
 
-* [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
-* [Hull Hydrostatics](#hull-hydrostatics)
-* [Ship Stability Calculation](#ship-stability-calculation)
+* [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification-)
+* [Hull Hydrostatics](#hull-hydrostatics-)
+* [Ship Stability Calculation](#ship-stability-calculation-)
 
 ## Visualization and Edition of Ship Specification [&uarr;](#table-of-contents "Back to Table of Contents")
 
