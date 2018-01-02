@@ -20,11 +20,13 @@ Preliminary version of the API documentation, to be updated as the library is de
 
 # [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-A `Ship` object can be created as:
+A `Ship` object can be constructed as:
 ```js
 let ship = new Vessel.Ship(specification);
 ```
-Where `specification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once created, the `ship` object inherits the following methods:
+Where `specification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once constructed, the `ship` object inherits the following methods and properties (including also objects, arrays and variables).
+
+Methods:
 
 * ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
 * ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L36) - returns an object with all specification data.
@@ -32,7 +34,7 @@ Where `specification` is an input specification such [as this one](https://githu
 * ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L18) - fills `ship` properties with data from the specification.
 * ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L68) - returns the ship draft based on the current ship state.
 
-And properties (including also objects, arrays, variables):
+Properties:
 
 * ship.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L19) - shows attributes from the provided JSON specification, if available.
 * ship.**baseObjects** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L22) - various [`BaseObject`](#baseobject-) instances containing the components which define the vessel.
@@ -42,11 +44,11 @@ And properties (including also objects, arrays, variables):
 
 # [BaseObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/BaseObject.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-A base object is a ship physical component as it is fetched from the provided specification. It can be created as:
+A base object is a ship physical component as it is fetched from the provided specification. It can be constructed as:
 ```js
-let baseObject = new Vessel.BaseObject(specification);
+let tankX2S3 = new Vessel.BaseObject(specification);
 ```
-Here, `tankX2S3` is used as placeholder for the base object's name.
+Once constructed, the `tankX2S3` object inherits the following methods and properties.
 
 Methods:
 
@@ -67,11 +69,11 @@ Properties:
 
 # [DerivedObject](https://github.com/shiplab/vesseljs/blob/master/source/classes/DerivedObject.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-A derived object is a base object with information added on top of it. It can be created as:
+A derived object is a base object with information added on top of it. It can be constructed as:
 ```js
 let derivedObject = new Vessel.DerivedObject(specification, baseObjects);
 ```
-Here, `tank1` is used as placeholder for the derived object's name.
+Once constructed, the `tank1` object inherits the following methods and properties.
 
 Methods:
 
