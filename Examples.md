@@ -96,7 +96,7 @@ gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 
 Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
 
-Inside the HTML file, the ship specification is parsed from the content of an input file uploaded by the user:
+Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/blockCase_compare.html), the ship specification is parsed from the content of an input file uploaded by the user:
 ```js
 var shipspec = JSON.parse(contents);
 ```
