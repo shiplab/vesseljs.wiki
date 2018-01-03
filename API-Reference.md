@@ -7,6 +7,7 @@ This is a preliminary version of the API documentation, on constant update as th
 ```
 
 ### Table of Contents
+classes:
 * [Ship](#ship-)
 * [BaseObject](#baseobject-)
 * [DerivedObject](#derivedobject-)
@@ -18,6 +19,8 @@ This is a preliminary version of the API documentation, on constant update as th
 * [Structure](#structure-)
   * [bulkheads](#bulkheads-)
   * [decks](#decks-)
+
+fileIO:
 * [browseShip](#browseship-)
 * [downloadShip](#downloadship-)
 * [loadShip](#loadship-)
