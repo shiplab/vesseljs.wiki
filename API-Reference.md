@@ -101,7 +101,8 @@ When having a class for this, the specification can possibly be in one of severa
 
 Methods:
 
-* hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L312) - returns an object with hull geometric coefficients at the current draft.
+* hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L318) - returns an object with hull geometric coefficients at the current draft.
+* hull.**calculateDraftAtMass**(*M, epsilon=0.001, rho=1025*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L484) - returns draft corresponding to a given displacement `M`, where `epsilon` is the tolerance interval for estimation of the draft.
 * hull.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L23) - returns an object with all specification data pertaining to this hull object.
 * hull.**getStation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L154) - returns the station data related to the given input `x`.
 * hull.**getWaterline**(*z, nanCorrectionMode=1*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L56) - returns the waterline data related to the given input. `z`: level from bottom of ship (absolute value in meters). `nanCorrectionMode`: 0 to set all NaNs to zero, 1 to output NaNs, set all NaNs to zero, 2 to replace NaNs with interpolated or extrapolated values.
