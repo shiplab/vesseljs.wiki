@@ -8,7 +8,7 @@ The current version is [v0.13-alpha](https://github.com/shiplab/vesseljs/release
 ## Resources
 * [[API Reference]]
 * [[Examples]]
-* [[Library Structure]]
+* [[Repository Resources]]
 * [[Lab Projects]]
 
 ## Credited Libraries (used in examples only)
