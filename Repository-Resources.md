@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Library Structure**
 
-This page gives a brief outline of the main repository resources and files.
+This page gives a brief outline of the main repository resources and files. You can use it to understand how the library is arranged and what is the importance of each file. For detailed documentation of library classes and methods, visit [[API Reference]].
 
 ### Table of Contents
 * [build](#-build-)
