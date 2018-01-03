@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Library Structure**
 
-This page gives a brief outline of the main repository files and its functions.
+This page gives a brief outline of the main repository resources and files.
 
 ### Table of Contents
 * [build](#-build-)
