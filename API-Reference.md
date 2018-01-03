@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-This is a preliminary version of the API documentation, on constant update as the library is developed. The complete library can be accessed in a HTML document by simply referencing the [build file](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js):
+This is a preliminary version of the API documentation, on constant update as the library is developed. The complete library can be imported to a HTML document by simply referencing the [build file](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js):
 ```html
 <!--Import Vessel.js library-->
 <script src="Vessel.js"></script>
