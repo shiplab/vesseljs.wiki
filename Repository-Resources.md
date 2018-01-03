@@ -20,7 +20,7 @@ Contains a compact version of the library for easier inclusion in external proje
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#table-of-contents "Go to parent directory header")
 
-Folder with some examples of library applications. It includes sample ship specifications in the [ship_specifications folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
+Folder where the library application examples are stored. It includes sample ship specifications in the [`ship_specifications` folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
 
