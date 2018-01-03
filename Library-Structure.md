@@ -39,7 +39,7 @@ Contains the sub-folders:
 * [ImportExport](#-importexport-)
 * [functions](#-functions-)
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/CoreClasses "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
 
 Classes for different ship aspects handled by the library.
 
@@ -66,30 +66,9 @@ The object state assignments also have a `baseByGroup`. A group of `baseObjects`
 
 Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/ImportExport "Open directory") ImportExport [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/fileIO "Open directory") ImportExport [..](#-source- "Go to parent directory header")
 
-Functions for file exchange.
-
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js "Open file") **browseShip.js**: handy function for letting the user load a ship design from a local file. Typical usage:
-
-```html
-<a onclick="browseShip(useShip)">Click here</a>
-```
-
-Where `useShip` points to a function that takes the loaded ship design as a parameter and does something with it. According to the ECMAScript standard, it is required that the file browsing is initiated by the user. Google Chrome seems to handle indirect initiation very well, such as having this function in a click handler.
-
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/downloadShip.js "Open file") **downloadShip.js**: very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
-
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/loadShip.js "Open file") **loadShip.js**: handy function for loading a ship design from file. Typical usage:
-
-```js
-var myShip;
-var filePath = "ships/myShip.json";
-loadShip(filePath, function(ship) {
-	myShip = ship;
-	doSomething();
-});
-```
+Functions for file exchange. Documented on [[API Reference]].
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/functions "Open directory") functions [..](#-source- "Go to parent directory header")
 
