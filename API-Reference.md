@@ -205,7 +205,7 @@ Here, `deck1` is used as placeholder for the deck's name.
 
 Depends on `Ship` and the other core classes.
 
-* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) - Handy function for letting the user load a ship design from a local file. Typical usage:
+* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) - handy function for letting the user load a ship design from a local file. Typical usage:
 ```html
 <a onclick="browseShip(useShip)">Click here</a>
 ```
@@ -213,13 +213,13 @@ Where `useShip` takes the loaded ship design as a parameter and does something w
 
 # [downloadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js#L5) - Very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
+* Vessel.**downloadShip**(*ship*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/downloadShip.js#L5) - very simple download of the specification of a given ship design. Depends on a working `getSpecification` method.
 
 # [loadShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Depends on `Ship` and the other core classes.
 
-* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js#L18) - Handy function for loading a ship design from file. Typical usage:
+* Vessel.**loadShip**(*url, callback*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/loadShip.js#L18) - handy function for loading a ship design from file. Typical usage:
 ```js
 var myShip;
 var filePath = "ships/myShip.json";
