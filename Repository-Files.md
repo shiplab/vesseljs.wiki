@@ -6,13 +6,13 @@ This page gives a brief outline of the main repository resources and files. You 
 * [build](#-build-)
 * [examples](#-examples-)
 * [source](#-source-)
-  * [classes](#-coreclasses-)
-  * [fileIO](#-importexport-)
-  * [math](#-functions-)
+  * [classes](#-classes-)
+  * [fileIO](#-fileio-)
+  * [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#table-of-contents "Go to parent directory header")
 
-Contains a compact version of the library for easier inclusion in external projects.
+Contains a build version of the library for easy inclusion in external projects.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js "Open file") **Vessel.js**: compact version of the library including all classes, objects and functions.
 
