@@ -6,5 +6,5 @@ Ship Design and Operation Lab
 * [[Home]]
 * [[API Reference]]
 * [[Examples]]
-* [[Repository Resources]]
+* [[Repository Files]]
 * [[Lab Projects]]
