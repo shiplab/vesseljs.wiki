@@ -25,11 +25,11 @@ Folder where the library application examples are stored. It includes sample shi
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
 
 Contains the sub-folders:
-* [CoreClasses](#-coreclasses-)
-* [ImportExport](#-importexport-)
-* [functions](#-functions-)
+* [classes](#-classes-)
+* [fileIO](#-fileIO-)
+* [math](#-math-)
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") CoreClasses [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes [..](#-source- "Go to parent directory header")
 
 Classes for different ship aspects handled by the library.
 
@@ -56,11 +56,11 @@ The object state assignments also have a `baseByGroup`. A group of `baseObjects`
 
 Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/fileIO "Open directory") ImportExport [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/fileIO "Open directory") fileIO [..](#-source- "Go to parent directory header")
 
 Functions for file exchange. Documented on [[API Reference]].
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") functions [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
 
 Common functions for library calculations.
 
