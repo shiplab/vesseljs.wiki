@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Repository Files**
 
-This page gives a brief outline of the main repository resources and files. You can use it to understand how the library is arranged and what each file does. For detailed documentation of library classes and methods, visit [[API Reference]].
+This page briefly outlines the main repository resources and files. You can use it to understand how the library is arranged and what each file does. For detailed documentation of library classes and methods, visit [[API Reference]].
 
 ### Table of Contents
 * [build](#-build-)
