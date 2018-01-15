@@ -6,8 +6,8 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 
 * [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification-)
 * [Hull Hydrostatics](#hull-hydrostatics-)
-* [Ship Stability with Blocks](#ship-stability-with-blocks-)
 * [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation-)
+* [Ship Stability with Blocks](#ship-stability-with-blocks-)
 
 ## Visualization and Edition of Ship Specification [&uarr;](#table-of-contents "Back to Table of Contents")
 
@@ -93,10 +93,6 @@ gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 });
 ```
 
-## Ship Stability with Blocks [&uarr;](#table-of-contents "Back to Table of Contents")
-
-Open the page: https://shiplab.github.io/vesseljs/examples/Ship_stability_with_blocks.html.
-
 ## Validation of Ship Stability Calculation [&uarr;](#table-of-contents "Back to Table of Contents")
 
 Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
@@ -132,3 +128,7 @@ let bwlc = ship.structure.hull.calculateAttributesAtDraft().BWL;
 let Awpc = ship.structure.hull.calculateAttributesAtDraft().Awp;
 let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
 ```
+
+## Ship Stability with Blocks [&uarr;](#table-of-contents "Back to Table of Contents")
+
+Open the page: https://shiplab.github.io/vesseljs/examples/Ship_stability_with_blocks.html.
