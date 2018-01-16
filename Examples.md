@@ -132,7 +132,7 @@ let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
 
 Open the page: https://shiplab.github.io/vesseljs/examples/Ship_stability_with_blocks.html. The app displays a visualization of a ship carrying blocks. The blocks can be added, deleted and edited using the buttons and table below the visualization. As the block configuration is modified by the user, the stability calculations on the bottom of the page are automatically updated with new results.
 
-Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Ship_stability_with_blocks.html), we start by reading the block information provenient from the ship's specification. First, we store the weights (which, for simplification, will be considered as the lightweights only):
+Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/Ship_stability_with_blocks.html), we start by reading the block information coming from the ship's specification. First, we store the weights (which, for simplification, will be considered as the lightweights only):
 ```js
 // save original block weights in an array
 let bwe =[];
@@ -193,7 +193,6 @@ function appendRow(index) {
     document.getElementById("bwe"+index).setAttribute("value", bwe[index].toFixed(2));
 }
 ```
-
 
 Function ```update3D()``` updates the 3D visualization by removing the ```ship3D``` object from the scene, creating a new one and adding it again:
 ```js
