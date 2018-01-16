@@ -24,9 +24,9 @@ Folder where the library application examples are stored. It includes sample shi
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
 
-Contains the sub-folders:
+Library source code used to create the build file. Contains sub-folders:
 * [classes](#-classes-)
-* [fileIO](#-fileIO-)
+* [fileIO](#-fileio-)
 * [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes [..](#-source- "Go to parent directory header")
