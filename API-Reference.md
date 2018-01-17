@@ -227,7 +227,7 @@ Where `useShip` takes the loaded ship design as a parameter and does something w
 ```js
 var myShip;
 var filePath = "ships/myShip.json";
-loadShip(filePath, function(ship) {
+Vessel.loadShip(filePath, function(ship) {
 	myShip = ship;
 	doSomething();
 });
