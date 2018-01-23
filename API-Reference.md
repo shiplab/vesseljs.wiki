@@ -211,7 +211,7 @@ Here, `deck1` is used as placeholder for the deck's name.
 
 # [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/ImportExport/browseShip.js#L16) - handy function for letting the user load a ship design from a local file. Depends on `Ship` and the other core classes. Typical usage:
+* Vessel.**browseShip**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js#L16) - handy function for letting the user load a ship design from a local file. Depends on `Ship` and the other core classes. Typical usage:
 ```html
 <a onclick="browseShip(useShip)">Click here</a>
 ```
