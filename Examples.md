@@ -145,7 +145,7 @@ for (let prop in ship.baseObjects) {
 }
 ```
 
-Then, we make a ```posStates``` array composed by the objects storing the block positions:
+Then, we make a `posStates` array composed by the objects storing the block positions:
 ```js
 // index original block positions in an array
 let posStates = [];
@@ -156,7 +156,7 @@ for (var prop in ship.designState.objectCache) {
 }
 ```
 
-The fetched information is appended to the HTML table using the function ```appendRow(i)```, which will be defined soon.
+The fetched information is appended to the HTML table using the function `appendRow(i)`, which will be defined soon.
 ```js
 // create table rows with fetched data
 for (var i = 0; i < bwe.length; i++) {
@@ -178,11 +178,11 @@ createBlock = function() {
 };
 ```
 
-Function ```deleteBlock()``` deletes the last defined block from the HTML table, from the ```bwe```, ```posStates``` arrays and from the ```ship.designState.objectCache``` object. Function ```changePosition(no, coord)``` changes blocks states on the ```posStates``` array, which refers directly to the states inside the ```ship.designState.objectCache``` object.
+Function `deleteBlock()` deletes the last defined block from the HTML table, from the `bwe`, `posStates` arrays and from the `ship.designState.objectCache` object. Function `changePosition(no, coord)` changes blocks states on the `posStates` array, which refers directly to the states inside the `ship.designState.objectCache` object.
 
-Function ```changeWeights(no)``` does similarly, but the block weights need to be updated both on the ```bwe``` array and on the ```ship.baseObjects``` object separately. It also updates the ```blocksweight``` variable to keep track of the total weight of the blocks.
+Function `changeWeights(no)` does similarly, but the block weights need to be updated both on the `bwe` array and on the `ship.baseObjects` object separately. It also updates the `blocksweight` variable to keep track of the total weight of the blocks.
 
-Three other functions are defined to update the HTML document. The first one, ```appendRow(index)```, appends a row to the table when a block is created either from a ship specification or by the user. Cells are text inputs which call previously defined functions to update block positions and weights on change:
+Three other functions are defined to update the HTML document. The first one, `appendRow(index)`, appends a row to the table when a block is created either from a ship specification or by the user. Cells are text inputs which call previously defined functions to update block positions and weights on change:
 ```js
 function appendRow(index) {
 	...
@@ -194,7 +194,7 @@ function appendRow(index) {
 }
 ```
 
-Function ```update3D()``` updates the 3D visualization by removing the ```ship3D``` object from the scene, creating a new one and adding it again:
+Function `update3D()` updates the 3D visualization by removing the `ship3D` object from the scene, creating a new one and adding it again:
 ```js
 // update 3D ship model
 function update3D() {
@@ -204,4 +204,4 @@ function update3D() {
 }
 ```
 
-Finally, function ```fillDocument()``` updates the stability results and GZ curve. The calculations are performed as documented on previous examples.
+Finally, function `fillDocument()` updates the stability results and GZ curve. The calculations are performed as documented on previous examples.
