@@ -39,7 +39,7 @@ Methods:
 * ship.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L36) - returns an object with all specification data.
 * ship.**getWeight**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L48) - returns the ship weight based on its component weights and states.
 * ship.**setFromSpecification**(*specification*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L18) - fills `ship` properties with data from the specification.
-* ship.**calculateDraft**(*shipState, epsilon=0.001*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L70) - returns the ship draft based on the current ship state.
+* ship.**calculateDraft**(*shipState, epsilon=0.001, rho=1025*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L70) - returns the ship draft based on the current ship state.
 
 Properties:
 
