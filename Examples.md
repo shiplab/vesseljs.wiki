@@ -57,7 +57,7 @@ let Value = {
 };
 ```
 
-We create the function ```fillDocument()```, which should fill the HTML table with the hydrostatic results. We can get all hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft(Value.Draft)`. Those parameters are saved to local variables with the destructuring assignment syntax on the following lines:
+We create the function `fillDocument()`, which should fill the HTML table with the hydrostatic results. We can get all hydrostatic properties from method `ship.structure.hull.calculateAttributesAtDraft(Value.Draft)`. Those parameters are saved to local variables with the destructuring assignment syntax on the following lines:
 ```js
 let {LWL: lwlc, Cb: cbc, Cp: cpc, Cwp: cwpc, BWL: bwlc, Awp: Awpc, LCB: LCBc, KB: KBc, Ixwp: ixwpc, Iywp: iywpc,
 	LCF: LCFc, Vs: voldc, BMt: BMtc, BMl: BMlc} = ship.structure.hull.calculateAttributesAtDraft(Value.Draft);
@@ -85,7 +85,7 @@ And call the function to perform the calculations and fill the document:
 fillDocument();
 ```
 
-The ```Value.Draft``` object that we created before can now be used to change the ship's draft using the gui slider. When the user slides the control, the HTML table is automatically updated with ```fillDocument()``` and the ship model in the 3D visualization is moved to the new position:
+The `Value.Draft` object that we created before can now be used to change the ship's draft using the gui slider. When the user slides the control, the HTML table is automatically updated with `fillDocument()` and the ship model in the 3D visualization is moved to the new position:
 ```js
 gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 	fillDocument();
