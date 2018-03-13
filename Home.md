@@ -31,4 +31,4 @@ Vessel.js
 * Planned paper on [IMDC 2018 conference](http://imdc2018.aalto.fi/).
 
 Simulation with Vessel.js
-* Planned paper: Fonseca, Í. A.; Gaspar, H. M.; Ryan, C.; Thomas, G. A. An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations. COMPIT 2018.
+* Planned paper: Fonseca, Í. A.; Gaspar, H. M.; Ryan, C.; Thomas, G. A. *An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations*. COMPIT, 2018.
