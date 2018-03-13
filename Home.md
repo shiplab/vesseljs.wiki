@@ -3,7 +3,6 @@
 The library is developed by **Ship Design and Operation Lab** at Norwegian University of Science and Technology (**NTNU**) in Ålesund.
 
 ## Contributing
-
 When contributing, fork the repository and send pull requests with your commits. If your modifications are only to files related to examples and you have pull request authorization, you can approve them by yourself. If not, then wait for review and approval by the development team.
 
 You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
@@ -17,7 +16,6 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [Simulation Framework](https://github.com/icarofonseca/marsim) (this will be integrated to main Vessel.js repository in the future)
 
 ## Credited Libraries (used in examples only)
-
 Bootstrap: http://getbootstrap.com/
 
 jQuery: https://jquery.com/
@@ -27,3 +25,10 @@ three.js: https://threejs.org/
 dat.gui: https://github.com/dataarts/dat.gui/
 
 renderjson: https://github.com/caldwell/renderjson
+
+## References
+Vessel.js
+* Planned paper on [IMDC 2018 conference](http://imdc2018.aalto.fi/).
+
+Simulation with Vessel.js
+* Planned paper: Fonseca, Í. A.; Gaspar, H. M.; Ryan, C.; Thomas, G. A. An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations. COMPIT 2018.
