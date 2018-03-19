@@ -27,7 +27,7 @@ fileIO (functions for file exchange):
 
 # [Ship](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-A `Ship` object can be constructed as:
+This object joins instances of several classes and assembles a `Ship` object, which represents a physical vessel and includes methods which account for it as an entire system. At the moment, those methods are mainly calculations of weight, draft and stability. A `Ship` object can be constructed as:
 ```js
 let ship = new Vessel.Ship(specification);
 ```
