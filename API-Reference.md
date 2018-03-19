@@ -175,7 +175,7 @@ Those define how the object states are assigned. There are currently four types 
 
 # [Structure](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js) [&uarr;](#table-of-contents "Back to Table of Contents")
 
-A `Structure` object can be constructed as:
+Defines structure characteristics: hull, decks and bulkheads. A `Structure` object can be constructed as:
 ```js
 let structure = new Vessel.Structure(spec);
 ```
