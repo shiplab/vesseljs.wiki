@@ -41,8 +41,6 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js "Open file") **Structure.js**: defines structure characteristics such as decks and bulkheads.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js "Open file") **Ship.js**: this is the ship defined by the other classes. The `Ship` class will collect the analysis performed by the library as they are implemented.
-
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
 
 Common functions for library calculations.
