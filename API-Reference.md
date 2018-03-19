@@ -20,7 +20,7 @@ classes:
   * [bulkheads](#bulkheads-)
   * [decks](#decks-)
 
-fileIO:
+fileIO (functions for file exchange):
 * [browseShip](#browseship-)
 * [downloadShip](#downloadship-)
 * [loadShip](#loadship-)
