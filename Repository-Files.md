@@ -7,7 +7,6 @@ This page briefly outlines the main repository resources and files. You can use 
 * [examples](#-examples-)
 * [source](#-source-)
   * [classes](#-classes-)
-  * [fileIO](https://github.com/shiplab/vesseljs/tree/master/source/fileIO) - functions for file exchange. Documented on [[API Reference]].
   * [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#table-of-contents "Go to parent directory header")
