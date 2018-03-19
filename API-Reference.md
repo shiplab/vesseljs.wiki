@@ -119,7 +119,16 @@ A `ShipState` object holds several parameters that affect calculations. It is co
 ```js
 let shipState = new Vessel.ShipState(spec);
 ```
-A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification.
+A Ship object is required to have a `designState`, which is an instance of `ShipState`. Some calculations, like `ship.getWeight`, can be done with an external `shipState` parameter, e.g. to test different load configurations on the same ship without modifying the ship specification. The `ShipState` object now mainly accounts for load state, or states of `derivedObjects` in the ship.
+
+The object state assignments also have a `baseByGroup`. A group of `baseObjects` could for instance be a category including all tanks that carry a given compound, regardless of their size and shape. The same goes for `derivedByGroup`. With this, there would be five types of assignments:
+1. `common`: All objects.
+2. `baseByGroup`: Applies to every object that has its base object's property "group" set to the given name.
+3. `baseByID`: Applies to all objects that have base object consistent with the given ID.
+4. `derivedByGroup`: Applies to every object that has its property "group" set to the given name.
+5. `derivedByID`: Applies only to the object with given ID.
+
+Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
 
 Methods:
 * shipState.**extend**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js#L126) - overrides existing directives and adds new ones.
