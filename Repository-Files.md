@@ -43,17 +43,6 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js "Open file") **Ship.js**: this is the ship defined by the other classes. The `Ship` class will collect the analysis performed by the library as they are implemented.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/ShipState.js "Open file") **ShipState.js**: stores ship states for simulation calculations. `ShipState` now mainly accounts for load state, or the states of objects in the ship.
-
-The object state assignments also have a `baseByGroup`. A group of `baseObjects` could for instance be a category including all tanks that carry a given compound, regardless of their size and shape. The same goes for `derivedByGroup`. With this, there would be five types of assignments:
-1. `common`: All objects.
-2. `baseByGroup`: Applies to every object that has its base object's property "group" set to the given name.
-3. `baseByID`: Applies to all objects that have base object consistent with the given ID.
-4. `derivedByGroup`: Applies to every object that has its property "group" set to the given name.
-5. `derivedByID`: Applies only to the object with given ID.
-
-Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
-
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
 
 Common functions for library calculations.
