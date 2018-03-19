@@ -7,7 +7,7 @@ This page briefly outlines the main repository resources and files. You can use 
 * [examples](#-examples-)
 * [source](#-source-)
   * [classes](#-classes-)
-  * [fileIO](#-fileio-)
+  * [fileIO](#-fileio-) - 
   * [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#table-of-contents "Go to parent directory header")
@@ -26,7 +26,7 @@ Folder where the library application examples are stored. It includes sample shi
 
 Library source code used to create the build file. Contains sub-folders:
 * [classes](#-classes-)
-* [fileIO](#-fileio-)
+* [fileIO](https://github.com/shiplab/vesseljs/tree/master/source/fileIO) - functions for file exchange. Documented on [[API Reference]].
 * [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes [..](#-source- "Go to parent directory header")
@@ -55,10 +55,6 @@ The object state assignments also have a `baseByGroup`. A group of `baseObjects`
 5. `derivedByID`: Applies only to the object with given ID.
 
 Where assignments of subsequent types override assignments of previous types. The caching and version control of ship states is incomplete at this stage.
-
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/fileIO "Open directory") fileIO [..](#-source- "Go to parent directory header")
-
-Functions for file exchange. Documented on [[API Reference]].
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
 
