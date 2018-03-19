@@ -39,8 +39,6 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/JSONSpecObject.js "Open file") **JSONSpecObject.js**: base class for objects that are constructed from a literal object, (or optionally from a JSON string). Constructors can take more parameters than the specification, but the specification must be the first parameter. ```setFromSpecification``` will typically be overridden by derived classes. Overriding implementations will typically do some sanity checking. ```getSpecification``` will also typically be overridden. The default implementation is now at preliminary stage.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js "Open file") **Structure.js**: defines structure characteristics such as decks and bulkheads.
-
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
 
 Common functions for library calculations.
