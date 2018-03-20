@@ -21,6 +21,8 @@ Contains a build version of the library for easy inclusion in external projects.
 
 Folder where the library application examples are stored. It includes sample ship specifications in the [`ship_specifications` folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
 
+* [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface to construct THREE.js Object3D from Vessel.js `Ship` object.
+
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
 
 Library source code used to create the build file. Contains sub-folders:
