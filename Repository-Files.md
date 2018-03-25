@@ -3,13 +3,13 @@
 This page briefly outlines the main repository resources and files. You can use it to understand how the library is arranged and what each file does. For detailed documentation of library classes and methods, visit [[API Reference]].
 
 ### Table of Contents
-* [build](#-build-)
-* [examples](#-examples-)
-* [source](#-source-)
-  * [classes](#-classes-)
-  * [math](#-math-)
+* [build](#-build)
+* [examples](#-examples)
+* [source](#-source)
+  * [classes](#-classes)
+  * [math](#-math)
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build [..](#table-of-contents "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build
 
 Contains a build version of the library for easy inclusion in external projects.
 
@@ -17,19 +17,19 @@ Contains a build version of the library for easy inclusion in external projects.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples [..](#table-of-contents "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples
 
 Folder where the library application examples are stored. It includes sample ship specifications in the [`ship_specifications` folder](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications), which can be consulted for reference.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source [..](#table-of-contents "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source
 
 Library source code used to create the build file. Contains sub-folders:
 * [classes](#-classes-)
 * [math](#-math-)
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes
 
 Classes for different ship aspects handled by the library.
 
@@ -41,7 +41,7 @@ Classes for different ship aspects handled by the library.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/JSONSpecObject.js "Open file") **JSONSpecObject.js**: base class for objects that are constructed from a literal object, (or optionally from a JSON string). Constructors can take more parameters than the specification, but the specification must be the first parameter. ```setFromSpecification``` will typically be overridden by derived classes. Overriding implementations will typically do some sanity checking. ```getSpecification``` will also typically be overridden. The default implementation is now at preliminary stage.
 
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math [..](#-source- "Go to parent directory header")
+### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math
 
 Common functions for library calculations.
 
