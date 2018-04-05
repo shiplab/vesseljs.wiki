@@ -28,7 +28,7 @@ renderjson: https://github.com/caldwell/renderjson
 
 ## References
 Vessel.js
-* Planned paper: Gaspar, H. M. [*Vessel.js: An open and collaborative ship design object oriented library*](files/IMDC_preprint.pdf). IMDC, 2018. Helsinki, Finland.
+* Gaspar, H. M. [*Vessel.js: An open and collaborative ship design object oriented library*](files/IMDC_preprint.pdf). IMDC, 2018. Helsinki, Finland.
 
 Simulation with Vessel.js
 * Planned paper: Fonseca, Í. A.; Gaspar, H. M.; Ryan, C.; Thomas, G. A. *An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations*. COMPIT, 2018. Pavone, Italy.
