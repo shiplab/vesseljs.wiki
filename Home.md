@@ -26,6 +26,8 @@ dat.gui: https://github.com/dataarts/dat.gui/
 
 renderjson: https://github.com/caldwell/renderjson
 
+D3.js: https://d3js.org/
+
 ## References
 Vessel.js
 * Gaspar, H. M. [*Vessel.js: An open and collaborative ship design object-oriented library*](files/IMDC_preprint.pdf). IMDC, 2018. Helsinki, Finland.
