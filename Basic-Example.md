@@ -148,4 +148,8 @@ Here below is an example of two different decks.
 
 # 3D environment and hydrostatics
 Once the objects and the hull are finished, they can be imported [here](https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html) to preview them in a 3D environment and to further calculate the hydrostatics of the combination. The explanation of how it works can be seen [here.](https://github.com/shiplab/vesseljs/wiki/Examples#hull-hydrostatics-)
-The first step is to click the "choose file" button at the top of the page, below Input. Then, select the .json file you have edited with your own information and click enter. Th
+The first step is to click the "choose file" button at the top of the page, below Input. Then, select the .json file you have edited with your own information and click enter. 
+Below the 3D orbit view of hull you will see your imported hull and objects. You can interact with the windows to move, drag and zoom the view.
+Furthermore, below you can see the calculated hydrostatic properties of your imported combination of hull+objects.
+ 
+# 
