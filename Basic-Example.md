@@ -113,7 +113,39 @@ Below you can see an example of a hull, a simple prismatic barge.
 		"buttockHeights": {}
 ``` 
 
-However, the previous parameters do not create any horizontal planes, such as the decks. This requires the following:
+However, the previous parameters do not create any horizontal planes, such as the decks. In order to do that, something similar to the text code in line 39 needs to be added. A name of the required deck and the following characteristics:
+* zFloor: Height of the deck, from the keel.
+* thickness: Thickness of the deck. In meters.
+* xAft: Longitudinal position of the aft of the deck. The origin [0, 0, 0] is the same as earlier, bow, center of the vessel and keel.
+* xFwd: Longitudinal forward position of the deck.
+* yCentre: Transversal position of the center of the deck.
+* breadth: Breadth of the deck.
+* density: Density of the material that constitutes the deck.
+Here below is an example of two different decks.
+```js
+	"decks": {
+		"WheelHouseTop": {
+			"zFloor": 4,
+			"thickness": 0.3,
+			"xAft": 0,
+			"xFwd": 20,
+			"yCentre": 0,
+			"breadth": 10,
+			"density": 1500
+		},
+		"BridgeDeck": {
+			"zFloor": 2,
+			"thickness": 0.3,
+			"xAft": 0,
+			"xFwd": 20,
+			"yCentre": 0,
+			"breadth": 5,
+			"density": 1500
+		}
+		
+	}
+```
+
 # 3D environment and hydrostatics
 Once the objects and the hull are finished, they can be imported [here](https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html) to preview them in a 3D environment and to further calculate the hydrostatics of the combination. The explanation of how it works can be seen [here.](https://github.com/shiplab/vesseljs/wiki/Examples#hull-hydrostatics-)
 The first step is to click the "choose file" button at the top of the page, below Input. Then, select the .json file you have edited with your own information and click enter. Th
