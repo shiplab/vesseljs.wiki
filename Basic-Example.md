@@ -24,11 +24,23 @@ In line 66 of the code, you will find the further definition of the first block.
 * `affiliations`: Tags to associate the object with. It could be anything, from what is the function of the object, tank or accommodation, or which cargo it contains, fuel or ballast water.
   * `Deck`: Deck, from the ship, where the object is located.
   * `SFI`: Number of the classification system of the objects.
-* `referenceState: Represents the position of the center of the block, in respect with the vessel. The origin [0, 0, 0] is located in the bow, at the lowest height and in the middle of the vessel. Divided in 3: 
+* `referenceState`: Represents the position of the center of the block, in respect with the vessel. The origin [0, 0, 0] is located in the bow, at the lowest height and in the middle of the vessel. Divided in 3: 
   * `xCentre`: X position of the center of the block. The X-axis is located in the longitudinal direction of the vessel. In meters.
   * `yCentre`: Y position of the center of the block. The Y-axis is located in the transversal direction of the vessel. In meters.
   * `zBase`: Height of the center of the block. The Z-axis is located in the vertical direction of the vessel. In meters.
 The creation of several blocks is straightforward. You just need to copy and paste the lines of code and fill it with the new information about the objects. The .json file downloaded can be used as guidelines.
 Once you have written the required parameters of the number of blocks that you want to create, they are ready to be imported to the 3D environment. However, this example will teach how to create the basic shape of a hull, and then, import them all at the same time. If you wish to skip the hull creation, click [here.](#3d-enviroment)
-# 
-# 3D enviroment
+# Hull Creation
+The hull creation can be previewed in line 24. There are 3 main parameters that need to be defined in order to obtain a 3D hull.
+* `attributes`:
+  *`LOA`: Lenght over all of the vessel. In meters.
+  *`BOA`: Breath over all of the vessel. In meters.
+  *`Depth`: Depth of the vessel. In meters.
+  *`APP`: Location of the aft perpendicular of the vessel. In meters.
+  *`lightweight`: Weight of the steel of the vessel. In kg.
+*`halfBreadths`:
+  *`waterlines`: Coordinates of the waterlines of the hull.
+  *`stations`: Coordinates of the stations of the hull.
+  *`table`: Table of offsets of the hull. 
+*buttockHeights: Not yet in use. 
+# 3D environment
