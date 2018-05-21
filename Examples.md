@@ -8,6 +8,7 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 * [Hull Hydrostatics](#hull-hydrostatics-)
 * [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation-)
 * [Ship Stability with Blocks](#ship-stability-with-blocks-)
+* [Basic Example](https://github.com/shiplab/vesseljs/wiki/Basic-Example/_edit)
 
 ## Visualization and Edition of Ship Specification [&uarr;](#table-of-contents "Back to Table of Contents")
 
