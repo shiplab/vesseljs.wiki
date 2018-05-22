@@ -1,5 +1,5 @@
 # Downloading the .json file
-Go to [.STL file](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/blockCase.json) to download the file. You can also copy the text and create a new .json file. 
+Go [here](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/blockCase.json) to download the .json file. You can also copy the text and create a new document with a text editor and saving it as a .json. 
 # Creating the first block
 We will focus first on the creation of the blocks and its location on a 3D enviroment.
 The creation of the block is divided in two parts. The first one, baseObjects, defines the object as a block. The second one, derivedObjects, situates the object in the 3D environment. 
@@ -153,4 +153,28 @@ Below the 3D orbit view of hull you will see your imported hull and objects. You
 Furthermore, below you can see the calculated hydrostatic properties of your imported combination of hull+objects.
  
 # Importing the file to a a configurable ocean
-Similar to the previous part, the file can be imported 
+Similar to the previous part, the file can be imported [here](https://shiplab.github.io/vesseljs/examples/Ship_in_configurable_ocean.html)to visualize the behavior of the combination of hull and objects chosen in a configurable ocean. 
+To do so, you must download the whole GitHub library [vesseljs](https://github.com/shiplab/vesseljs).
+The next step is moving the modified .json file that you have created to vesseljs/tree/master/examples/data/ship_specifications. 
+Then, you should open the next file: vesseljs/blob/master/examples/Ship_in_configurable_ocean.html and in line 113 you will find:
+```js
+Vessel.loadShip("data/ship_specifications/PX121.json", function (ship) {
+```
+
+You should edit the `/PX121.json` part, with any text editor, with the name of the modified file you have just moved before. 
+```js
+Vessel.loadShip("data/ship_specifications/myFile.json", function (ship) {
+```
+
+Once this is done, you should right click the Ship_in_configurable_ocean.html file and open it with any explorer, such as Mozilla or Chrome. You will see then your created combination of hull+objects in the sea.
+In the right part of the screen you can see a control window. Here you can modify the characteristics of the sea and the waves, each of them are explained below.
+* Playback
+  * play/pause: Here you can play/pause the simulation.
+  * stop: This one stops completely the simulation.
+* Ocean
+  * Cosine waves
+    * addCosineWave: This adds a new cosine wave to the simulation.
+    * next: This allows the navigation through the different created waves.
+    * remove: This removes the currently selected cosine wave.
+    * A: Amplitude of the wave in meters.
+    * T: Period of the wave in s. 
