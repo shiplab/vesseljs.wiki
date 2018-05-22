@@ -177,4 +177,27 @@ In the right part of the screen you can see a control window. Here you can modif
     * next: This allows the navigation through the different created waves.
     * remove: This removes the currently selected cosine wave.
     * A: Amplitude of the wave in meters.
-    * T: Period of the wave in s. 
+    * T: Period of the wave in s.
+    * Auto wavelength: This allows the automatic calculation of the wavelength based on the selected parameters of amplitude and period.
+    * L: Length of the wave in m.
+    * theta: Angle of incidence of the wave in the vessel. In radians, from -pi to pi. 
+    * phi: Discrepancy in the phase angle of the wave. In radians, from -pi to pi.
+  * Splash waves
+    * addFakeSplash: This adds a new splash wave to the simulation.
+    * next: This allows the navigation through the different created waves.
+    * remove: This removes the currently selected cosine wave.
+    * xc: 
+    * yc:
+    * t0:
+    * A1:
+    * v:
+    * L:
+  * Sampled waves
+    * addSampled: This adds a new sampled wave to the simulation.
+    * next: This allows the navigation through the different created waves.
+    * remove: This removes the currently selected cosine wave.
+    * filename: Allows the introduction of sampled waves via file importing. 
+  * Sampling
+    * segments: 
+    * dt: 
+    * T: Period  in s.
