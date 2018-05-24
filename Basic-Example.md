@@ -94,7 +94,7 @@ The hull creation can be previewed in line 24. There are 3 main parameters that 
   * `waterlines`: Coordinates of the waterlines of the hull.
   * `stations`: Coordinates of the stations of the hull.
   * `table`: Table of offsets of the hull. 
-*buttockHeights: Not yet in use.
+* `buttockHeights`: Not yet in use.
 Below you can see an example of a hull, a simple prismatic barge.
 ```js
 "hull": {
