@@ -85,15 +85,15 @@ Below you can find an example, in concordance with the previous one.
 # Creating the Hull
 The hull creation can be previewed in line 24. There are 3 main parameters that need to be defined in order to obtain a 3D hull.
 * `attributes`:
-  *`LOA`: Lenght over all of the vessel. In meters.
-  *`BOA`: Breath over all of the vessel. In meters.
-  *`Depth`: Depth of the vessel. In meters.
-  *`APP`: Location of the aft perpendicular of the vessel. In meters.
-  *`lightweight`: Weight of the steel of the vessel. In kg.
-*`halfBreadths`:
-  *`waterlines`: Coordinates of the waterlines of the hull.
-  *`stations`: Coordinates of the stations of the hull.
-  *`table`: Table of offsets of the hull. 
+  * `LOA`: Lenght over all of the vessel. In meters.
+  * `BOA`: Breath over all of the vessel. In meters.
+  * `Depth`: Depth of the vessel. In meters.
+  * `APP`: Location of the aft perpendicular of the vessel. In meters.
+  * `lightweight`: Weight of the steel of the vessel. In kg.
+* `halfBreadths`:
+  * `waterlines`: Coordinates of the waterlines of the hull.
+  * `stations`: Coordinates of the stations of the hull.
+  * `table`: Table of offsets of the hull. 
 *buttockHeights: Not yet in use.
 Below you can see an example of a hull, a simple prismatic barge.
 ```js
