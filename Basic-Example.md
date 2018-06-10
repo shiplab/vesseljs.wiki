@@ -193,4 +193,6 @@ Looking at the dashboard data from Fig. X, we can affirm that:
 
 ![](https://github.com/shiplab/vesseljs/blob/master/examples/images/Example/6.png)
 
-We mentioned earlier that the possibility of obtaining the GZ curve, which represents the stability of the ship through the different angles of heeling, exist. The function that makes it possible iterates the geometric shape of the hull, calculating the area that changes every degree of heel, iterating the draft position until the area outside the water and the area inside the water are the same. Then, the GZ for every degree of heel is obtained. Fig. X shows the GZ curve for this initial vessel.
+We mentioned earlier that the possibility of obtaining the GZ curve, which represents the stability of the ship through the different angles of heeling, exist. The function that makes it possible iterates the geometric shape of the hull, calculating the area that changes every degree of heel, iterating the draft position until the area outside the water and the area inside the water are the same. Then, the GZ for every degree of heel is obtained. The next figure shows the GZ curve for this initial vessel.
+
+![](https://github.com/shiplab/vesseljs/blob/master/examples/images/Example/7.png)
