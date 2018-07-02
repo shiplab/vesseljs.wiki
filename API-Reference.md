@@ -219,25 +219,7 @@ Definition:
 }
 ```
 
-Where `zFloor` is
-
-thickness
-
-xAft
-
-xFwd
-
-yCentre
-`breadth` is the deck's breadth in meters
-
-
-* structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11) - deck's breadth.
-* structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) - density of the deck's steel.
-* structure.deck1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L41) - thickness of the deck.
-* structure.deck1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L42) - maximum aft reach of the deck.
-* structure.deck1.**xFwd** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L43) - maximum forward reach of the deck.
-* structure.deck1.**yCentre** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L44) - center of the deck in y direction.
-* structure.deck1.**zFloor** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L40) - z position of the deck (height).
+Where `zFloor` is the z position of the deck (height) in meters, `thickness` is the thickness of the deck in meters, `xAft` is the maximum aft reach of the deck in meters, `xFwd` is the maximum forward reach of the deck in meters, `yCentre` is the center of the deck in y direction in meters, `breadth` is the deck's breadth in meters and `density` is the density of the deck's steel in kg/m³.
 
 # [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js)
 
