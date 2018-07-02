@@ -11,7 +11,7 @@ This page briefly outlines the main repository resources and files. You can use 
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
 
-It includes sample ship specifications, which can be consulted for reference:
+Includes ship specifications:
 * PX121
 * Cruise
 * barge
