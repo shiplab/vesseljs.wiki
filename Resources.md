@@ -9,6 +9,17 @@ This page briefly outlines the main repository resources and files. You can use 
   * [classes](#-classes)
   * [math](#-math)
 
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
+
+It includes sample ship specifications, which can be consulted for reference:
+* PX121
+* Cruise
+* barge
+
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Three.js Interfaces
+
+* [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
+
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build
 
 Contains a build version of the library for easy inclusion in external projects.
@@ -19,17 +30,7 @@ Contains a build version of the library for easy inclusion in external projects.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples "Open directory") examples
 
-Folder where the library application examples are stored.
-
-* [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
-
-
-### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
-
-It includes sample ship specifications, which can be consulted for reference:
-* PX121
-* Cruise
-* barge
+Examples of applications built with the library.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source
 
