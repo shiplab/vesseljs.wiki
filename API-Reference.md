@@ -90,6 +90,8 @@ Properties:
 
 # [Hull](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js)
 
+This class represents the ship hull, with properties for calculating weight and water line shape. It also includes properties for GM calculation and for truncating hull visualization according to draft. When having a class for this, the specification can possibly be in one of several formats, and the handling will be contained in this class.
+
 A `Hull` object can be constructed as:
 ```js
 let hull = new Vessel.Hull(spec);
