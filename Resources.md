@@ -4,9 +4,8 @@ This page briefly outlines the main repository resources and files. You can use 
 
 ### Table of Contents
 * [build](#-build)
-* [source](#-source)
-  * [classes](#-classes)
-  * [math](#-math)
+* [classes](#-classes)
+* [math](#-math)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
 
@@ -32,12 +31,6 @@ Contains a build version of the library for easy inclusion in external projects.
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js "Open file") **Vessel.js**: compact version of the library including all classes, objects and functions.
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
-
-### [📁](https://github.com/shiplab/vesseljs/tree/master/source "Open directory") source
-
-Library source code used to create the build file. Contains sub-folders:
-* [classes](#-classes-)
-* [math](#-math-)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes
 
