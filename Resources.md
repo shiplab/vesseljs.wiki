@@ -20,6 +20,14 @@ Includes ship specifications:
 
 * [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
 
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/propeller_specifications "Open directory") Propeller Specifications
+
+Specifications of propellers systems for usage with fuel consumption simulations. [Read more](https://github.com/shiplab/vesseljs/blob/master/examples/data/propeller_specifications/README.md).
+
+### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/power_plant_specifications"Open directory") Propeller Specifications
+
+Specifications of power plants for usage with fuel consumption simulations. [Read more](https://github.com/shiplab/vesseljs/blob/master/examples/data/power_plant_specifications/README.md).
+
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/build "Open directory") build
 
 Contains a build version of the library for easy inclusion in external projects.
