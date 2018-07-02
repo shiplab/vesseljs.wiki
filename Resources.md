@@ -43,8 +43,6 @@ Library source code used to create the build file. Contains sub-folders:
 
 Classes for different ship aspects handled by the library.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js "Open file") **Hull.js**: this class represents the ship hull, with properties for calulating weight and water line shape. It also includes properties for GM calculation and for truncating hull visualization according to draft. When having a class for this, the specification can possibly be in one of several formats, and the handling will be contained in this class.
-
 * [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/JSONSpecObject.js "Open file") **JSONSpecObject.js**: base class for objects that are constructed from a literal object, (or optionally from a JSON string). Constructors can take more parameters than the specification, but the specification must be the first parameter. ```setFromSpecification``` will typically be overridden by derived classes. Overriding implementations will typically do some sanity checking. ```getSpecification``` will also typically be overridden. The default implementation is now at preliminary stage.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math
