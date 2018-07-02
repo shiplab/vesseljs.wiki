@@ -7,11 +7,11 @@ When contributing, fork the repository and send pull requests with your commits.
 
 You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
 
-## Resources
+## Pages
 * [[API Reference]]
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
-* [[Repository Files]]
+* [[Resources]]
 * [[Lab Projects]]
 * [Simulation with Vessel.js](https://github.com/icarofonseca/marsim) (will be integrated to main repository in the future)
 
