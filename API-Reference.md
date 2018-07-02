@@ -193,15 +193,43 @@ Properties:
 
 ## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L20)
 
-Here, `bulk1` is used as placeholder for the bulkheads's name.
+Definition:
+```js
+"bulkhead1": {
+	"xAft": 50,
+	"thickness": 0.1,
+	"density": 7850
+}
+```
 
-* structure.bulkheads.bulk1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L116) - density of the bulkhead's steel.
-* structure.bulkheads.bulk1.**thickness** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L115) - thickness of the bulkhead.
-* structure.bulkheads.bulk1.**xAft** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L114) - longitudinal position of the bulkhead.
+Where `xAft` is the longitudinal position of the bulkhead in meters, `thickness` is the thickness of the bulkhead in meters and `density` is the density of the bulkhead's steel in kg/m³.
 
 ## [decks](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11)
 
-Here, `deck1` is used as placeholder for the deck's name.
+Definition:
+```js
+"deck1": {
+	"zFloor": 13.8,
+	"thickness": 0.3,
+	"xAft": 44,
+	"xFwd": 82,
+	"yCentre": 0,
+	"breadth": 18,
+	"density": 1500
+}
+```
+
+Where `zFloor` is
+
+thickness
+
+xAft
+
+xFwd
+
+yCentre
+`breadth` is the deck's breadth in meters
+
 
 * structure.deck1.**breadth** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11) - deck's breadth.
 * structure.deck1.**density** [<>](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json#L46) - density of the deck's steel.
