@@ -6,5 +6,5 @@ Vessel.js
 * [[Home]]
 * [[API Reference]]
 * [[Examples]]
-* [[Repository Files]]
+* [[Resources]]
 * [[Lab Projects]]
