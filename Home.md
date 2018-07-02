@@ -7,7 +7,7 @@ When contributing, fork the repository and send pull requests with your commits.
 
 You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
 
-## Pages
+## Contents
 * [[API Reference]]
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
