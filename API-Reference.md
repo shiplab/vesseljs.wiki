@@ -210,12 +210,12 @@ Definition:
 ```js
 "deck1": {
 	"zFloor": 13.8,
-	"thickness": 0.3,
+	"thickness": 0.08,
 	"xAft": 44,
 	"xFwd": 82,
 	"yCentre": 0,
 	"breadth": 18,
-	"density": 1500
+	"density": 7850
 }
 ```
 
