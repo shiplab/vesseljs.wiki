@@ -16,7 +16,8 @@ Includes ship specifications:
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Three.js Interfaces
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file") **Ship3D.js**: interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
+* [Ship3D.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file"): interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
+* [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification.
 
 ### Propulsion System Specifications
 
@@ -28,28 +29,28 @@ Includes ship specifications:
 
 Contains a build version of the library for easy inclusion in external projects.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js "Open file") **Vessel.js**: compact version of the library including all classes, objects and functions.
+* [Vessel.js](https://github.com/shiplab/vesseljs/blob/master/build/Vessel.js "Open file"): compact version of the library including all classes, objects and functions.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file") **makeBuild.py**: Python script for building the library source code into the Vessel.js file.
+* [makeBuild.py](https://github.com/shiplab/vesseljs/blob/master/build/makeBuild.py "Open file"): Python script for building the library source code into the Vessel.js file.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/classes "Open directory") classes
 
 Classes for different ship aspects handled by the library.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/classes/JSONSpecObject.js "Open file") **JSONSpecObject.js**: base class for objects that are constructed from a literal object, (or optionally from a JSON string). Constructors can take more parameters than the specification, but the specification must be the first parameter. ```setFromSpecification``` will typically be overridden by derived classes. Overriding implementations will typically do some sanity checking. ```getSpecification``` will also typically be overridden. The default implementation is now at preliminary stage.
+* [JSONSpecObject.js](https://github.com/shiplab/vesseljs/blob/master/source/classes/JSONSpecObject.js "Open file"): base class for objects that are constructed from a literal object, (or optionally from a JSON string). Constructors can take more parameters than the specification, but the specification must be the first parameter. ```setFromSpecification``` will typically be overridden by derived classes. Overriding implementations will typically do some sanity checking. ```getSpecification``` will also typically be overridden. The default implementation is now at preliminary stage.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/source/math "Open directory") math
 
 Common functions for library calculations.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/Vectors.js "Open file") **Vectors.js**: some small helpers for operations on 3D vectors. A vector is defined as an object with properties `x`, `y` and `z`.
+* [Vectors.js](https://github.com/shiplab/vesseljs/blob/master/source/math/Vectors.js "Open file"): some small helpers for operations on 3D vectors. A vector is defined as an object with properties `x`, `y` and `z`.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/areaCalculations.js "Open file") **areaCalculations.js**: calculation of sectional areas and moments of inertia.
+* [areaCalculations.js](https://github.com/shiplab/vesseljs/blob/master/source/math/areaCalculations.js "Open file"): calculation of sectional areas and moments of inertia.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/combineWeights.js "Open file") **combineWeights.js**: returns mass and CG for a combination of weight arrays.
+* [combineWeights.js](https://github.com/shiplab/vesseljs/blob/master/source/math/combineWeights.js "Open file"): returns mass and CG for a combination of weight arrays.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/interpolation.js "Open file") **interpolation.js**: linear and bilinear interpolation helpers. Also includes **bisectionSearch**, a function that takes a sorted array as input, and finds the last index that holds a numerical value less than, or equal to, a given value. Returns an object with the index and an interpolation parameter `mu` that gives the position of value between `index` and `index+1`.
+* [interpolation.js](https://github.com/shiplab/vesseljs/blob/master/source/math/interpolation.js "Open file"): linear and bilinear interpolation helpers. Also includes **bisectionSearch**, a function that takes a sorted array as input, and finds the last index that holds a numerical value less than, or equal to, a given value. Returns an object with the index and an interpolation parameter `mu` that gives the position of value between `index` and `index+1`.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/parametricWeightParsons.js "Open file") **parametricWeightParsons.js**: this function estimates the structural weight of the hull. This includes the weight of the basic hull to its depth amidships. It is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
+* [parametricWeightParsons.js](https://github.com/shiplab/vesseljs/blob/master/source/math/parametricWeightParsons.js "Open file"): this function estimates the structural weight of the hull. This includes the weight of the basic hull to its depth amidships. It is based on Watson and Gilfillan modeling approach using a specific modification of the Lloyd's Equipment Numeral E as the independent variable.
 
-* [📄](https://github.com/shiplab/vesseljs/blob/master/source/math/volumeCalculations.js "Open file") **volumeCalculations.js**: volume calculation for vessel displacement based on numerical integration of sectional areas.
+* [volumeCalculations.js](https://github.com/shiplab/vesseljs/blob/master/source/math/volumeCalculations.js "Open file"): volume calculation for vessel displacement based on numerical integration of sectional areas.
