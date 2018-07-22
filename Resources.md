@@ -24,8 +24,8 @@ Main ship specifications:
 * [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json): simple square barge with cargo and ballast tanks.
 
 <img src="files/barge.png" width="450">
-<img src="files/barge1.png" width="550">
-<img src="files/barge2.png" width="550">
+<img src="files/barge1.png" width="650">
+<img src="files/barge2.png" width="650">
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Auxiliary Scripts
 
