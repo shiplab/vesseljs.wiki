@@ -20,7 +20,7 @@ Main ship specifications:
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Auxiliary Scripts
 
 * [Ship3D.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file"): interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
-* [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification. The figure below shows the original PX121 specification compared to two others scaled in 10% each.
+* [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification. The ship is scaled geometrically with linear scaling factors. Thicknesses of structural elements (decks and bulkheads) and lightweights of derived objects remain constant. The figure below shows the original PX121 specification compared to two others scaled in 10% each.
 
 <img src="files/scalespec.png" width="350">
 
