@@ -22,7 +22,7 @@ Main ship specifications:
 * [Ship3D.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file"): interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
 * [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification. The figure below shows the original PX121 specification compared to two others scaled in 10% each.
 
-<img src="files/scalespec.png" width="200">
+<img src="files/scalespec.png" width="350">
 
 ### Propulsion System Specifications
 
