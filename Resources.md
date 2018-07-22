@@ -12,15 +12,17 @@ This page briefly outlines the main repository resources and files. You can use 
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
 
-Includes ship specifications:
-* [PX121.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json)
-* [Cruise.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/Cruise.json)
-* [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json)
+Main ship specifications:
+* [PX121.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json): PSV partly based on Ulstein PX121.
+* [Cruise.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/Cruise.json): cruise ship.
+* [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json): simple square barge with cargo and ballast tanks.
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Auxiliary Scripts
 
 * [Ship3D.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js "Open file"): interface for constructing THREE.js Object3D from Vessel.js `Ship` object.
-* [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification.
+* [scaleShipSpec.js](https://github.com/shiplab/vesseljs/blob/master/examples/js/scaleShipSpec.js "Open file"): function for scaling a `Ship` specification. The figure below shows the original PX121 specification compared to two others scaled in 10% each.
+
+[files/scalespec.png]
 
 ### Propulsion System Specifications
 
