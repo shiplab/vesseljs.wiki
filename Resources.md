@@ -13,9 +13,9 @@ This page briefly outlines the main repository resources and files. You can use 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
 
 Includes ship specifications:
-* PX121
-* Cruise
-* barge
+* [PX121.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json)
+* [Cruise.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/Cruise.json)
+* [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json)
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Auxiliary Scripts
 
