@@ -31,7 +31,7 @@ This object joins instances of several classes and assembles a `Ship`, which rep
 ```js
 let ship = new Vessel.Ship(specification);
 ```
-Where `specification` is an input specification such [as this one](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json). Once constructed, the `ship` object inherits the following methods and properties (including also objects, arrays and variables).
+Where `specification` is an input specification such [as these ones](https://github.com/shiplab/vesseljs/wiki/Resources#-ship-specifications). Once constructed, the `ship` object inherits the following methods and properties (including also objects, arrays and variables).
 
 Methods:
 * ship.**calculateStability**(*shipState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Ship.js#L86) - returns calculations for ship GM, KB, BM and KG.
@@ -92,11 +92,28 @@ Properties:
 
 This class represents the ship hull, with properties for calculating weight and water line shape. It also includes properties for GM calculation and for truncating hull visualization according to draft. When having a class for this, the specification can possibly be in one of several formats, and the handling will be contained in this class.
 
+When having a class for this, the specification can possibly be in one of several formats, and the handling will be contained in this class. There is reduced dependency on the `ship` object, in order to be able to optimize updates. An example of hull specification is:
+```js
+"hull": {
+	"attributes": {
+		"LOA": 22.5,
+		"BOA": 10,
+		"Depth": 2.5,
+		"APP": 0
+	},
+	"halfBreadths": {
+		"waterlines": [0, 0, 1],
+		"stations": [0, 1],
+		"table": [[0, 0], [1, 1], [1, 1]]
+	},
+	"buttockHeights": {}
+}
+```
+
 A `Hull` object can be constructed as:
 ```js
 let hull = new Vessel.Hull(spec);
 ```
-When having a class for this, the specification can possibly be in one of several formats, and the handling will be contained in this class. There is reduced dependency on the `ship` object, in order to be able to optimize updates.
 
 Methods:
 * hull.**calculateAttributesAtDraft**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L318) - returns an object with hull geometric coefficients at the current draft.
