@@ -198,7 +198,6 @@ Defines structure characteristics: hull, decks and bulkheads. A `Structure` spec
 * [structure.**bulkheads**](#bulkheads)
 * [structure.**decks**](#decks)
 * structure.**hull** (a [`Hull`](#hull-) object instance)
-* [structure.**ship**](#ship)
 
 A `Structure` object can be constructed as:
 ```js
