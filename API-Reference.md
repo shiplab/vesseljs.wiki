@@ -194,7 +194,13 @@ Those define how the object states are assigned. There are currently four types 
 
 # [Structure](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js)
 
-Defines structure characteristics: hull, decks and bulkheads. A `Structure` object can be constructed as:
+Defines structure characteristics: hull, decks and bulkheads. A `Structure` specification contains the following objects:
+* [structure.**bulkheads**](#bulkheads)
+* [structure.**decks**](#decks)
+* structure.**hull** (a [`Hull`](#hull-) object instance)
+* [structure.**ship**](#ship)
+
+A `Structure` object can be constructed as:
 ```js
 let structure = new Vessel.Structure(spec);
 ```
@@ -203,12 +209,6 @@ Methods:
 * structure.**getSpecification**() [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L30) - returns an object with all specification data pertaining to this structure object.
 * structure.**getWeight**(*designState*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L54) - returns structure weight based on its state.
 * structure.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L9) - fills the structure object with data from the specification.
-
-Properties:
-* [structure.**bulkheads**](#bulkheads-)
-* [structure.**decks**](#decks-)
-* structure.**hull** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L10) - a [`Hull`](#hull-) object instance.
-* [structure.**ship**](#ship-)
 
 ## [bulkheads](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L20)
 
