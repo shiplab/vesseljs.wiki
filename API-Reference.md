@@ -110,6 +110,10 @@ When having a class for this, the specification can possibly be in one of severa
 }
 ```
 
+Where:
+* `attributes` collects hull main dimensions in meters.
+* `halfBreadths` is the hull offset table data, as fractions of the main dimensions.
+
 A `Hull` object can be constructed as:
 ```js
 let hull = new Vessel.Hull(spec);
@@ -125,10 +129,6 @@ Methods:
 * hull.**setFromSpecification**(*spec*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L17) - fills the hull object with data from the specification.
 * hull.**stationCalculation**(*x*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L292) - calculates geometric coefficients for a given hull station.
 * hull.**waterlineCalculation**(*z, bounds*) [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L188) - calculates geometric coefficients for a given hull waterline.
-
-Properties:
-* hull.**attributes** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L20) - shows attributes from the provided JSON specification, if available.
-* hull.**halfBreadths** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L18) - object with hull offset table data, fetched from the specification.
 * hull.**levels** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L388) - hull geometric properties calculated for predefined waterline level.
 * hull.**levelsNeedUpdate** [<>](https://github.com/shiplab/vesseljs/blob/master/source/classes/Hull.js#L21) - flag for indicating necessity to recalculate geometric properties of the hull. Set to true if the geometry (stations, waterlines or offsets table) or main dimensions are modified, in order to redo the cached calculations.
 
@@ -221,7 +221,10 @@ Definition:
 }
 ```
 
-Where `xAft` is the longitudinal position of the bulkhead in meters, `thickness` is the thickness of the bulkhead in meters and `density` is the density of the bulkhead's steel in kg/m³.
+Where:
+* `xAft` is the longitudinal position of the bulkhead in meters.
+* `thickness` is the thickness of the bulkhead in meters.
+* `density` is the density of the bulkhead's steel in kg/m³.
 
 ## [decks](https://github.com/shiplab/vesseljs/blob/master/source/classes/Structure.js#L11)
 
@@ -238,7 +241,14 @@ Definition:
 }
 ```
 
-Where `zFloor` is the z position of the deck (height) in meters, `thickness` is the thickness of the deck in meters, `xAft` is the maximum aft reach of the deck in meters, `xFwd` is the maximum forward reach of the deck in meters, `yCentre` is the center of the deck in y direction in meters, `breadth` is the deck's breadth in meters and `density` is the density of the deck's steel in kg/m³.
+Where:
+* `zFloor` is the z position of the deck (height) in meters.
+* `thickness` is the thickness of the deck in meters.
+* `xAft` is the maximum aft reach of the deck in meters.
+* `xFwd` is the maximum forward reach of the deck in meters.
+* `yCentre` is the center of the deck in y direction in meters.
+* `breadth` is the deck's breadth in meters.
+* `density` is the density of the deck's steel in kg/m³.
 
 # [browseShip](https://github.com/shiplab/vesseljs/blob/master/source/fileIO/browseShip.js)
 
