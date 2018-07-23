@@ -13,6 +13,12 @@ This page briefly outlines the main repository resources and files. You can use 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/data/ship_specifications "Open directory") Ship Specifications
 
 Main ship specifications:
+* [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json): simple square barge with cargo and ballast tanks.
+
+<img src="files/barge.png" width="450">
+<img src="files/barge1.png" width="650">
+<img src="files/barge2.png" width="650">
+
 * [PX121.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json): PSV partly based on Ulstein PX121.
 
 <img src="files/psv.png" width="450">
@@ -20,12 +26,6 @@ Main ship specifications:
 * [Cruise.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/Cruise.json): cruise ship.
 
 <img src="files/cruise.png" width="450">
-
-* [barge.json](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/barge.json): simple square barge with cargo and ballast tanks.
-
-<img src="files/barge.png" width="450">
-<img src="files/barge1.png" width="650">
-<img src="files/barge2.png" width="650">
 
 ### [📁](https://github.com/shiplab/vesseljs/tree/master/examples/js "Open directory") Auxiliary Scripts
 
