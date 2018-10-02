@@ -9,8 +9,9 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 * [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation-)
 * [Ship Stability with Blocks](#ship-stability-with-blocks-)
 * [Basic Example](https://github.com/shiplab/vesseljs/wiki/Basic-Example)
+* [Lab Projects](#lab-projects)
 
-## Visualization and Edition of Ship Specification [&uarr;](#table-of-contents "Back to Table of Contents")
+## Visualization and Edition of Ship Specification
 
 To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html.
 
@@ -45,7 +46,7 @@ scene.add(ship3D);
 
 Where [Ship3D](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js) is an interface layer which constructs a THREE.js Object3D from a Ship object.
 
-## Hull Hydrostatics [&uarr;](#table-of-contents "Back to Table of Contents")
+## Hull Hydrostatics
 
 This app calculates hydrostatic properties of an input ship specification. To follow this demo, open the page: https://shiplab.github.io/vesseljs/examples/Hull_hydrostatics.html.
 
@@ -94,7 +95,7 @@ gui.add(Value, "Draft", 0, 4, 0.01).onChange(function (value) {
 });
 ```
 
-## Validation of Ship Stability Calculation [&uarr;](#table-of-contents "Back to Table of Contents")
+## Validation of Ship Stability Calculation
 
 Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
 
@@ -129,7 +130,7 @@ let Awpc = ship.structure.hull.calculateAttributesAtDraft().Awp;
 let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
 ```
 
-## Ship Stability with Blocks [&uarr;](#table-of-contents "Back to Table of Contents")
+## Ship Stability with Blocks
 
 Open the page: https://shiplab.github.io/vesseljs/examples/Ship_stability_with_blocks.html. The app displays a visualization of a ship carrying blocks. The blocks can be added, deleted and edited using the buttons and table below the visualization. As the block configuration is modified by the user, the stability calculations on the bottom of the page are automatically updated with new results.
 
@@ -206,3 +207,24 @@ function update3D() {
 ```
 
 Finally, function `fillDocument()` updates the stability results and GZ curve. The calculations are performed as documented on previous examples.
+
+## Lab Projects
+
+<table>
+    <tr valign="top">
+        <td width="25%">Ship Motions<br><a href="https://github.com/MrEranwe/ShipMotion-2.0"><img width="133" src="https://github.com/MrEranwe/ShipMotion-2.0/blob/master/delta.jpg"></a></td>
+        <td width="25%">Open Ship<br><a href="https://github.com/hmgaspar/OpenShip/"><img width="133" src="https://github.com/hmgaspar/OpenShip/blob/master/ship_example.jpg"></a></td>
+        <td width="25%">SFI Group System<br><a href="https://github.com/shiplab/osvd3/tree/master/SFI%20Tools"><img width="133" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SFI_Triangle.png/1024px-SFI_Triangle.png"></a>
+
+<!---
+</td>
+    </tr>
+    <tr valign="top">
+        <td width="25%">Placeholder 1<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 2<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 3<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+        <td width="25%">Placeholder 4<br><a href="http://www.vesseljs.org/"><img width="133" src="http://www.vesseljs.org/vessel.png"></a></td>
+    </tr>
+-->
+
+</table>
