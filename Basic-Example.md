@@ -11,7 +11,6 @@ Accommodation space for 10 people ship crew.
 
 All this data is added by the user to the designState in Input Objects after its elucidation.
 
-# Title
 ## Phase 1 – Analysis of the Initial Data. 
 Since the vessel.js is based on objects and starts by designing the subsystems that are necessary to fulfill the vessel mission, we can affirm that it requires three objects: 
 * Tank: Required a volume of 80 m3 of water. Therefore, the dimensions of the object should satisfy:
