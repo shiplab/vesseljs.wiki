@@ -10,9 +10,9 @@ Live examples:
 * [Hull Definition and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
 
 Applications:
-* [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification-)
-* [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation-)
-* [Ship Stability with Blocks](#ship-stability-with-blocks-)
+* [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
+* [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation)
+* [Ship Stability with Blocks](#ship-stability-with-blocks)
 * [Basic Example](https://github.com/shiplab/vesseljs/wiki/Basic-Example)
 * [Lab Projects](#lab-projects)
 
