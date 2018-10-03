@@ -7,7 +7,7 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 Live examples:
 * [Object Visualization](https://shiplab.github.io/vesseljs/examples/Object_geom.html)
 * [Object Weight and CG](https://shiplab.github.io/vesseljs/examples/Object_weight.html)
-* [Hull Visualization and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
+* [Hull Definition and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
 
 Applications:
 * [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification-)
