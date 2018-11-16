@@ -10,6 +10,7 @@ Live examples:
 * [Load a Vessel Specification](https://shiplab.github.io/vesseljs/examples/Load_spec.html)
 * [Hull Definition and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
 * [Stability](https://shiplab.github.io/vesseljs/examples/Stability.html)
+* [Validation of Ship Stability Calculation](https://shiplab.github.io/vesseljs/examples/blockCase_compare.html)
 
 Applications:
 * [Visualization and Edition of Ship Specification](#visualization-and-edition-of-ship-specification)
@@ -52,41 +53,6 @@ scene.add(ship3D);
 ```
 
 Where [Ship3D](https://github.com/shiplab/vesseljs/blob/master/examples/js/Ship3D.js) is an interface layer which constructs a THREE.js Object3D from a Ship object.
-
-## Validation of Ship Stability Calculation
-
-Open the page: https://shiplab.github.io/vesseljs/examples/blockCase_compare.html. The app calculates geometric and stability coefficients of a ship, including draft at different sections, KB, KG and GM. The table compares the estimated values with reference values calculated by hand, and shows the relative difference between them.
-
-Inside the [HTML file](https://github.com/shiplab/vesseljs/blob/master/examples/blockCase_compare.html), the ship specification is parsed from the content of an input file uploaded by the user:
-```js
-var shipspec = JSON.parse(contents);
-```
-
-Then, a ship object is created from the specification:
-```js
-var ship = new Vessel.Ship(shipspec);
-```
-
-Estimated values are calculated with methods embedded in the library. Stability results are saved from method `ship.calculateStability()` to an object `a` and then written to the HTML document. For example, for the ship GM:
-```js
-//calculate stability
-let a = ship.calculateStability();
-let GMc = a.GM.toFixed(3);
-document.getElementById("GM2").innerHTML = GMc;
-```
-
-Similarly, KB, KG and BM are obtained from the same object. Draft values are calculated from method `ship.calculateDraft()` and LWL, BWL, Awp and Cb from method `ship.structure.hull.calculateAttributesAtDraft()`:
-```js
-//calculated values
-let KBc = a.KB.toFixed(3);
-let KGc = a.KG.toFixed(3);
-let BMc = a.BM.toFixed(3);
-let draftc = ship.calculateDraft().toFixed(3);
-let lwlc = ship.structure.hull.calculateAttributesAtDraft().LWL;
-let bwlc = ship.structure.hull.calculateAttributesAtDraft().BWL;
-let Awpc = ship.structure.hull.calculateAttributesAtDraft().Awp;
-let cbc = ship.structure.hull.calculateAttributesAtDraft().Cb;
-```
 
 ## Ship Stability with Blocks
 
