@@ -8,7 +8,7 @@ Live examples:
 * [Object Visualization](https://shiplab.github.io/vesseljs/examples/Object_geom.html)
 * [Object Weight and CG](https://shiplab.github.io/vesseljs/examples/Object_weight.html)
 * [Load a Vessel Specification](https://shiplab.github.io/vesseljs/examples/Load_spec.html)
-* [Visualization and Detailing of Ship Specification](https://github.com/shiplab/vesseljs/blob/master/examples/data/ship_specifications/PX121.json)
+* [Visualization and Detailing of Ship Specification](https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html)
 * [Hull Definition and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
 * [Stability](https://shiplab.github.io/vesseljs/examples/Stability.html)
 * [Validation of Ship Stability Calculation](https://shiplab.github.io/vesseljs/examples/blockCase_compare.html)
