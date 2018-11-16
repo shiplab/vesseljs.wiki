@@ -14,7 +14,6 @@ Live examples:
 * [Validation of Ship Stability Calculation](https://shiplab.github.io/vesseljs/examples/blockCase_compare.html)
 
 Applications:
-* [Validation of Ship Stability Calculation](#validation-of-ship-stability-calculation)
 * [Ship Stability with Blocks](#ship-stability-with-blocks)
 * [Lab Projects](#lab-projects)
 
