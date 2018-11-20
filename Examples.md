@@ -2,7 +2,7 @@
 
 Demonstrations of library applications. You can access them on: https://shiplab.github.io/vesseljs/examples/.
 
-### Table of Contents
+### Visual Index
 
 Live examples:
 * [Object Visualization](https://shiplab.github.io/vesseljs/examples/Object_geom.html)
