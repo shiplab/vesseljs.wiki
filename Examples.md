@@ -5,13 +5,13 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 ### Visual Index
 
 Live examples:
-* [Object Visualization](https://shiplab.github.io/vesseljs/examples/Object_geom.html)
-* [Object Weight and CG](https://shiplab.github.io/vesseljs/examples/Object_weight.html)
-* [Load a Vessel Specification](https://shiplab.github.io/vesseljs/examples/Load_spec.html)
-* [Visualization and Detailing of Ship Specification](https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html)
-* [Hull Definition and Hydrostatics](https://shiplab.github.io/vesseljs/examples/Hydrostatics.html)
-* [Stability](https://shiplab.github.io/vesseljs/examples/Stability.html)
-* [Validation of Ship Stability Calculation](https://shiplab.github.io/vesseljs/examples/blockCase_compare.html)
+* [Object Visualization](https://vesseljs.org/examples/Object_geom.html)
+* [Object Weight and CG](https://vesseljs.org/examples/examples/Object_weight.html)
+* [Load a Vessel Specification](https://vesseljs.org/examples/examples/Load_spec.html)
+* [Visualization and Detailing of Ship Specification](https://vesseljs.org/examples/examples/Ship3D_with_pretty_JSON.html)
+* [Hull Definition and Hydrostatics](https://vesseljs.org/examples/Hydrostatics.html)
+* [Stability](https://vesseljs.org/examples/Stability.html)
+* [Validation of Ship Stability Calculation](https://vesseljs.org/examples/blockCase_compare.html)
 
 <table>
     <tr valign="top">
