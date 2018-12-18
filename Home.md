@@ -12,7 +12,8 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
 * [[Resources]]
-* [Simulation with Vessel.js](https://github.com/icarofonseca/marsim) (currently being integrated to main repository)
+* [[Style Guide]]
+* [Simulation with Vessel.js](https://github.com/icarofonseca/marsim) (currently being integrated into main repository)
 
 ## Credited Libraries
 These libraries are used in the examples only.
