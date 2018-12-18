@@ -6,12 +6,12 @@ Demonstrations of library applications. You can access them on: https://shiplab.
 
 Live examples:
 * [Object Visualization](https://vesseljs.org/examples/Object_geom.html)
-* [Object Weight and CG](https://vesseljs.org/examples/examples/Object_weight.html)
-* [Load a Vessel Specification](https://vesseljs.org/examples/examples/Load_spec.html)
-* [Visualization and Detailing of Ship Specification](https://vesseljs.org/examples/examples/Ship3D_with_pretty_JSON.html)
+* [Object Weight and CG](https://vesseljs.org/examples/Object_weight.html)
+* [Load a Vessel Specification](https://vesseljs.org/examples/Load_spec.html)
+* [Visualization and Detailing of Ship Specification](https://shiplab.github.io/vesseljs/examples/Ship3D_with_pretty_JSON.html)
 * [Hull Definition and Hydrostatics](https://vesseljs.org/examples/Hydrostatics.html)
 * [Stability](https://vesseljs.org/examples/Stability.html)
-* [Validation of Ship Stability Calculation](https://vesseljs.org/examples/blockCase_compare.html)
+* [Validation of Ship Stability Calculation](https://shiplab.github.io/vesseljs/examples/blockCase_compare.html)
 
 <table>
     <tr valign="top">
