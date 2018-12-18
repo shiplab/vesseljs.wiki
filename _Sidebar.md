@@ -7,3 +7,4 @@ Vessel.js
 * [[API Reference]]
 * [[Examples]]
 * [[Resources]]
+* [[Style Guide]]
