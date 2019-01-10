@@ -20,20 +20,21 @@ Below are some examples of how the library can be used, along with other librari
 <dt><a href="Ship_in_regular_ocean.html">Ship_in_regular_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
 <dt><a href="Many_ships_in_regular_ocean.html">Many_ships_in_regular_ocean.html</a></dt> <dd>Many ships in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
 <dt><a href="make_strip.html">make_strip.html</a></dt> <dd>Convert a ship specification into input files for strip theory analyses.</dd>
-<dt><a href="https://icarofonseca.github.io/marsim/examples/lifting.html">lifting.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame.</dd>
+<dt><a href="lifting.html">lifting.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame.</dd>
+<dt><a href="Ship_with_aframe_in_regular_ocean.html">Ship_with_aframe_in_regular_ocean.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame in ship subject to regular waves.</dd>
 </dl>
 
 <h3>Fuel Consumption</h3>
 <dl>
-<dt><a href="https://icarofonseca.github.io/marsim/examples/path.html">path.html</a></dt> <dd>Estimation of fuel consumption of vessel sailing through a certain path and wave pattern.</dd>
-<dt><a href="https://icarofonseca.github.io/marsim/examples/lifecycle.html">lifecycle.html</a></dt> <dd>Evaluation of vessel suitability for a given operating region based on the fuel consumption in transit.</dd>
+<dt><a href="https://vesseljs.org/examples/path.html">path.html</a></dt> <dd>Estimation of fuel consumption of vessel sailing through a certain path and wave pattern.</dd>
+<dt><a href="https://vesseljs.org/examples/lifecycle.html">lifecycle.html</a></dt> <dd>Evaluation of vessel suitability for a given operating region based on the fuel consumption in transit.</dd>
 </dl>
 
 <h3>Hydrostatics and Stability</h3>
 <dl>
 <dt><a href="TDvsBU.html">TDvsBU.html</a></dt> <dd>Comparison of hydrostatics and stability results between top-down and bottom-up approaches.</dd>
-<dt><a href="https://icarofonseca.github.io/marsim/examples/loading.html">loading.html</a></dt> <dd>Simulation of draft and GM during cargo loading in a simple barge.</dd>
-<dt><a href="https://icarofonseca.github.io/marsim/examples/ballasting.html">ballasting.html</a></dt> <dd>Simulation of draft and GM during cargo loading and ballast unloading.</dd>
+<dt><a href="loading.html">loading.html</a></dt> <dd>Simulation of draft and GM during cargo loading in a simple barge.</dd>
+<dt><a href="ballasting.html">ballasting.html</a></dt> <dd>Simulation of draft and GM during cargo loading and ballast unloading.</dd>
 <dt><a href="blockCase_compare.html">blockCase_compare.html</a></dt> <dd>Comparison between manual and automatic calculations on a very simple ship.</dd>
 <dt><a href="Hull_hydrostatics.html">Hull_hydrostatics.html</a></dt> <dd>This app calculates hydrostatic properties of a hull, with a slider to control the draft.</dd>
 <dt><a href="Ship_stability_with_blocks.html">Ship_stability_with_blocks.html</a></dt> <dd>Calculation of ship stability properties with configurable cargo blocks.</dd>
@@ -43,6 +44,7 @@ Below are some examples of how the library can be used, along with other librari
 <dl>
 <dt><a href="Ship3D_GA.html">Ship3D_GA.html</a></dt> <dd>Orthographic views of each deck of a ship.</dd>
 <dt><a href="Ship3D_with_pretty_JSON.html">Ship3D_with_pretty_JSON.html</a></dt> <dd>A 3D visualization of the provided ship specification, along with the specification data in a format with expand and collapse.</dd>
+<dt><a href="Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 </dl>
 
 <h3>Ship Specification</h3>
@@ -52,11 +54,9 @@ Below are some examples of how the library can be used, along with other librari
 
 <h3>Tests</h3>
 <dl>
-<dt><a href="Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 <dt><a href="PX121_calculations.html">PX121_calculations.html</a></dt> <dd>Some calculations on a test specification partially based on an Ulstein vessel.</dd>
 <dt><a href="Ship3D_load_state_controls.html">Ship3D_load_state_controls.html</a></dt> <dd>Very simple test of changing tank fullness with a slider to see change of draft.</dd>
 <dt><a href="blockCase_compare_json.html">blockCase_compare_json.html</a></dt> <dd>A field by field comparison, to verify library calculations.</dd>
 <dt><a href="Hull_Weight.html">Hull_Weight.html</a></dt> <dd>A field by field comparison of different hull weight estimation methods.</dd>
-<dt><a href="Ship_in_Ocean_dynamical.html">Ship_in_Ocean_dynamical.html</a></dt> <dd>Dynamical system of a 6DOF model vessel.</dd>
 <!--<dt><a href="Vessel.js_test.html">Vessel.js_test.html</a></dt> <dd>A script that does a few calculations based on the provided specification, and outputs to the screen and the console.</dd>-->
 </dl>
