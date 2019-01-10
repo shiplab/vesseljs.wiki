@@ -13,10 +13,10 @@ Below are some examples of how the library can be used, along with other librari
 <dl>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_Ocean_still_water.html">Ship_in_Ocean_still_water.html</a></dt> <dd>Even simpler version.</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_Ocean_heave_only.html">Ship_in_Ocean_heave_only.html</a></dt> <dd>Simpler version of the above demo.</dd>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_configurable_ocean.html">Ship_in_configurable_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a configurable ocean. Note that the motion is not at all physically correct. </dd>
+<!--<dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_configurable_ocean.html">Ship_in_configurable_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a configurable ocean. Note that the motion is not at all physically correct. </dd>-->
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_in_still_water.html">Many_ships_in_still_water.html</a></dt> <dd>Many ships in still water.</dd>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_in_configurable_ocean.html">Many_ships_in_configurable_ocean.html</a></dt> <dd>Many ships in configurable ocean.</dd>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_Jensen_defective.html">Many_ships_Jensen_defective.html</a></dt> <dd>An attempt at showing more realistic motion. This example has unresolved issues.</dd>
+<!--<dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_in_configurable_ocean.html">Many_ships_in_configurable_ocean.html</a></dt> <dd>Many ships in configurable ocean.</dd>-->
+<!--<dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_Jensen_defective.html">Many_ships_Jensen_defective.html</a></dt> <dd>An attempt at showing more realistic motion. This example has unresolved issues.</dd>-->
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_regular_ocean.html">Ship_in_regular_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_in_regular_ocean.html">Many_ships_in_regular_ocean.html</a></dt> <dd>Many ships in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/make_strip.html">make_strip.html</a></dt> <dd>Convert a ship specification into input files for strip theory analyses.</dd>
