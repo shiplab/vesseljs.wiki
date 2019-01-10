@@ -1,15 +1,13 @@
 > [Wiki](Home) ▸ **Examples**
 
-Demonstrations of library applications. You can access them on: https://shiplab.github.io/vesseljs/examples/.
+Below are some examples of how the library can be used, along with other libraries and custom scripts.
 
-Tutorials:
+<h3>Tutorials</h3>
 * [Object Visualization](https://vesseljs.org/examples/object_geom.html)
 * [Object Weight and CG](https://vesseljs.org/examples/object_weight.html)
 * [Load a Vessel Specification](https://vesseljs.org/examples/load_spec.html)
 * [Hull Definition and Hydrostatics](https://vesseljs.org/examples/hydrostatics.html)
 * [Stability](https://vesseljs.org/examples/stability.html)
-
-<p>Below are some examples of how the library can be used, along with other libraries and custom scripts.</p>
 
 <h3>Ship Motions</h3>
 <dl>
