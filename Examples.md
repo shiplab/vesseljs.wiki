@@ -2,7 +2,7 @@
 
 Below are some examples of how the library can be used, along with other libraries and custom scripts.
 
-<h3>Tutorials</h3>
+### Tutorials
 * [Object Visualization](https://vesseljs.org/examples/object_geom.html)
 * [Object Weight and CG](https://vesseljs.org/examples/object_weight.html)
 * [Load a Vessel Specification](https://vesseljs.org/examples/load_spec.html)
