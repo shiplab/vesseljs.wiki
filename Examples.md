@@ -44,16 +44,16 @@ Below are some examples of how the library can be used, along with other librari
 <dl>
 <dt><a href="Ship3D_GA.html">Ship3D_GA.html</a></dt> <dd>Orthographic views of each deck of a ship.</dd>
 <dt><a href="Ship3D_with_pretty_JSON.html">Ship3D_with_pretty_JSON.html</a></dt> <dd>A 3D visualization of the provided ship specification, along with the specification data in a format with expand and collapse.</dd>
-<dt><a href="Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 </dl>
 
 <h3>Ship Specification</h3>
 <dl>
-	<dt><a href="scaleApp.html">scaleApp.html</a></dt> <dd>Create a new ship specification by linearly scaling a parent one.</dd>
+<dt><a href="scaleApp.html">scaleApp.html</a></dt> <dd>Create a new ship specification by linearly scaling a parent one.</dd>
 </dl>
 
 <h3>Tests</h3>
 <dl>
+<dt><a href="Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 <dt><a href="PX121_calculations.html">PX121_calculations.html</a></dt> <dd>Some calculations on a test specification partially based on an Ulstein vessel.</dd>
 <dt><a href="Ship3D_load_state_controls.html">Ship3D_load_state_controls.html</a></dt> <dd>Very simple test of changing tank fullness with a slider to see change of draft.</dd>
 <dt><a href="blockCase_compare_json.html">blockCase_compare_json.html</a></dt> <dd>A field by field comparison, to verify library calculations.</dd>
