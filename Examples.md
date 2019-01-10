@@ -15,7 +15,7 @@ Below are some examples of how the library can be used, along with other librari
 <dt><a href="Ship_in_Ocean_heave_only.html">Ship_in_Ocean_heave_only.html</a></dt> <dd>Simpler version of the above demo.</dd>
 <dt><a href="Ship_in_configurable_ocean.html">Ship_in_configurable_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a configurable ocean. Note that the motion is not at all physically correct. </dd>
 <dt><a href="Many_ships_in_still_water.html">Many_ships_in_still_water.html</a></dt> <dd>Many ships in still water.</dd>
-<dt><a href="Many_ships_in_configurable_ocean.html">Many_ships_in_configurable_ocean.html</a></dt> <dd>Many ships in configurable ocean.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/Many_ships_in_configurable_ocean.html">Many_ships_in_configurable_ocean.html</a></dt> <dd>Many ships in configurable ocean.</dd>
 <dt><a href="Many_ships_Jensen_defective.html">Many_ships_Jensen_defective.html</a></dt> <dd>An attempt at showing more realistic motion. This example has unresolved issues.</dd>
 <dt><a href="Ship_in_regular_ocean.html">Ship_in_regular_ocean.html</a></dt> <dd>A 3D ship made from a ship specification, moving with waves in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
 <dt><a href="Many_ships_in_regular_ocean.html">Many_ships_in_regular_ocean.html</a></dt> <dd>Many ships in a regular wave ocean. Motion calculated with closed-form expressions.</dd>
