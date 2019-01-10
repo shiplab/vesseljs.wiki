@@ -2,8 +2,6 @@
 
 Demonstrations of library applications. You can access them on: https://shiplab.github.io/vesseljs/examples/.
 
-### Visual Index
-
 Tutorials and live examples:
 * [Object Visualization](https://vesseljs.org/examples/object_geom.html)
 * [Object Weight and CG](https://vesseljs.org/examples/object_weight.html)
