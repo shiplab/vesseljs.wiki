@@ -51,7 +51,7 @@ Below are some examples of how the library can be used, along with other librari
 <dt><a href="https://shiplab.github.io/vesseljs/examples/scaleApp.html">scaleApp.html</a></dt> <dd>Create a new ship specification by linearly scaling a parent one.</dd>
 </dl>
 
-<h3>Tests</h3>
+<h3>Others</h3>
 <dl>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/PX121_calculations.html">PX121_calculations.html</a></dt> <dd>Some calculations on a test specification partially based on an Ulstein vessel.</dd>
