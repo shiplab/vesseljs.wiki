@@ -22,6 +22,7 @@ Below are some examples of how the library can be used, along with other librari
 <dt><a href="https://shiplab.github.io/vesseljs/examples/make_strip.html">make_strip.html</a></dt> <dd>Convert a ship specification into input files for strip theory analyses.</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/lifting.html">lifting.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame.</dd>
 <dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_with_aframe_in_regular_ocean.html">Ship_with_aframe_in_regular_ocean.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame in ship subject to regular waves.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/Ship_in_Ocean_dynamical.html">Ship_in_Ocean_dynamical.html</a></dt> <dd>6DOF vessel model solved with equations of motion.</dd>
 </dl>
 
 <h3>Fuel Consumption</h3>
