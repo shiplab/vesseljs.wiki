@@ -12,7 +12,6 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
 * [[Resources]]
-* [[Style Guide]]
 
 ## Credited Libraries
 These libraries are used in the examples only.
