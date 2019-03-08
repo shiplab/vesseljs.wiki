@@ -14,7 +14,7 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [[Resources]]
 
 ## Code Style
-Standardize code style with the following configurations (in Visual Studio Code):
+Standardize code style with the following configurations in Prettier:
 ```
 // prettier.config.js or .prettierrc.js
 module.exports = {
