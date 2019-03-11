@@ -3,7 +3,10 @@
 The library is developed by Ship Design and Operation Lab at Norwegian University of Science and Technology (NTNU) in Ålesund.
 
 ## Contributing
-When contributing, fork the repository and send pull requests with your commits. If your modifications are only to files related to examples and you have pull request authorization, you can approve them by yourself. If not, then wait for review and approval by the development team.
+When contributing, fork the repository and send pull requests with your commits. If your modifications are only to files related to examples and you have pull request authorization, you can approve them by yourself. If not, then wait for review and approval by the development team. Please adopt the following code style:
+* Indentation with tabs.
+* No trailing spaces.
+* Spaces around binary operators.
 
 You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
 
@@ -12,18 +15,6 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
 * [[Resources]]
-
-## Code Style
-Standardize code style with the following configurations in [Prettier](https://prettier.io/):
-```
-// prettier.config.js or .prettierrc.js
-module.exports = {
-  printWidth: 120,
-  useTabs: True,
-  tabWidth: 4,
-  bracketSpacing: False,
-}
-```
 
 ## Credited Libraries
 These libraries are used in the examples only.
