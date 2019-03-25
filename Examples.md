@@ -2,6 +2,16 @@
 
 Below are some examples of how the library can be used, along with other libraries and custom scripts.
 
+### Contents
+* [Tutorials](#tutorials)
+* [Ship Motions](#ship-motions)
+* [Fuel Consumption](#fuel-consumption)
+* [Hydrostatics and Stability](#hydrostatics-and-stability)
+* [3D Visualizations and General Arrangement](#3d-visualizations-and-general-arrangement)
+* [Ship Specification](#ship-specification)
+* [Others](#others)
+* [Credited Libraries](#credited-libraries)
+
 ### Tutorials
 * [Object Visualization](https://vesseljs.org/examples/object_geom.html)
 * [Object Weight and CG](https://vesseljs.org/examples/object_weight.html)
@@ -54,6 +64,7 @@ Below are some examples of how the library can be used, along with other librari
 
 <h3>Others</h3>
 <dl>
+<dt><a href="https://vesseljs.org/examples/ECMS_2019.html">ECMS_2019.html</a></dt> <dd>Demo about web-simulations from the ECMS conference paper.</dd>
 <dt><a href="https://vesseljs.org/examples/Ship3D_test.html">Ship3D_test.html</a></dt> <dd>A fullscreen 3D visualization of an example ship specification (based on Ulstein PX121).</dd>
 <dt><a href="https://vesseljs.org/examples/PX121_calculations.html">PX121_calculations.html</a></dt> <dd>Some calculations on a test specification partially based on an Ulstein vessel.</dd>
 <dt><a href="https://vesseljs.org/examples/Ship3D_load_state_controls.html">Ship3D_load_state_controls.html</a></dt> <dd>Very simple test of changing tank fullness with a slider to see change of draft.</dd>
@@ -63,7 +74,7 @@ Below are some examples of how the library can be used, along with other librari
 </dl>
 
 ### Credited Libraries
-List of some libraries used to develop the examples.
+Some of the libraries used to develop the examples.
 
 Bootstrap: http://getbootstrap.com/
 
