@@ -61,3 +61,18 @@ Below are some examples of how the library can be used, along with other librari
 <dt><a href="https://vesseljs.org/examples/Hull_Weight.html">Hull_Weight.html</a></dt> <dd>A field by field comparison of different hull weight estimation methods.</dd>
 <!--<dt><a href="https://vesseljs.org/examples/Vessel.js_test.html">Vessel.js_test.html</a></dt> <dd>A script that does a few calculations based on the provided specification, and outputs to the screen and the console.</dd>-->
 </dl>
+
+## Credited Libraries
+List of some libraries used to develop the examples.
+
+Bootstrap: http://getbootstrap.com/
+
+jQuery: https://jquery.com/
+
+three.js: https://threejs.org/
+
+dat.gui: https://github.com/dataarts/dat.gui/
+
+renderjson: https://github.com/caldwell/renderjson
+
+D3.js: https://d3js.org/
