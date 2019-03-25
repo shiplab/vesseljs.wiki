@@ -15,18 +15,3 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
 * [[Resources]]
-
-## Credited Libraries
-These libraries are used in the examples only.
-
-Bootstrap: http://getbootstrap.com/
-
-jQuery: https://jquery.com/
-
-three.js: https://threejs.org/
-
-dat.gui: https://github.com/dataarts/dat.gui/
-
-renderjson: https://github.com/caldwell/renderjson
-
-D3.js: https://d3js.org/
