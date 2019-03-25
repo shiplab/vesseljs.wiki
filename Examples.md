@@ -62,7 +62,7 @@ Below are some examples of how the library can be used, along with other librari
 <!--<dt><a href="https://vesseljs.org/examples/Vessel.js_test.html">Vessel.js_test.html</a></dt> <dd>A script that does a few calculations based on the provided specification, and outputs to the screen and the console.</dd>-->
 </dl>
 
-## Credited Libraries
+### Credited Libraries
 List of some libraries used to develop the examples.
 
 Bootstrap: http://getbootstrap.com/
