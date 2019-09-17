@@ -13,7 +13,7 @@ Below are some examples of how the library can be used, along with other librari
 * [Credited Libraries](#credited-libraries)
 
 ### Tutorials
-The Vessel.js tutorials on [ObservableHQ notebooks](https://observablehq.com/collection/@icarofonseca/vessel-js). Don't know whre to start? Try the [learning guide](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js).
+Vessel.js tutorials are available on the [ObservableHQ notebook collection](https://observablehq.com/collection/@icarofonseca/vessel-js). Don't know where to start? Try the [learning guide](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js).
 
 <h3>Ship Motions</h3>
 <dl>
