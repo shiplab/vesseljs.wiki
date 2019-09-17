@@ -13,11 +13,7 @@ Below are some examples of how the library can be used, along with other librari
 * [Credited Libraries](#credited-libraries)
 
 ### Tutorials
-* [Object Visualization](https://vesseljs.org/examples/object_geom.html)
-* [Object Weight and CG](https://vesseljs.org/examples/object_weight.html)
-* [Load a Vessel Specification](https://vesseljs.org/examples/load_spec.html)
-* [Hull Definition and Hydrostatics](https://vesseljs.org/examples/hydrostatics.html)
-* [Stability](https://vesseljs.org/examples/stability.html)
+The Vessel.js tutorials on [ObservableHQ notebooks](https://observablehq.com/collection/@icarofonseca/vessel-js). Don't know whre to start? Try the [learning guide](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js).
 
 <h3>Ship Motions</h3>
 <dl>
