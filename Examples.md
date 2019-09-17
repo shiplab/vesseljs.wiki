@@ -29,6 +29,11 @@ The Vessel.js tutorials on [ObservableHQ notebooks](https://observablehq.com/col
 <dt><a href="https://vesseljs.org/examples/lifting.html">lifting.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame.</dd>
 <dt><a href="https://vesseljs.org/examples/Ship_with_aframe_in_regular_ocean.html">Ship_with_aframe_in_regular_ocean.html</a></dt> <dd>Pendulum motion of load hanging from an A-frame in ship subject to regular waves.</dd>
 <dt><a href="https://vesseljs.org/examples/Ship_in_Ocean_dynamical.html">Ship_in_Ocean_dynamical.html</a></dt> <dd>6DOF vessel model solved with equations of motion.</dd>
+<dt><a href="https://vesseljs.org/examples/Side_by_side_operation_complex_case.html">Side_by_side_operation_complex_case.html</a></dt> <dd>Side by side operation with mooring lines.</dd>
+<dt><a href="https://vesseljs.org/examples/Side_by_side_operation_different_loading_conditons.html">Side_by_side_operation_different_loading_conditons.html</a></dt> <dd>Side by side operation with one platform and two vessels.</dd>
+<dt><a href="https://vesseljs.org/examples/Radiation_WAMIT.html">Radiation_WAMIT.html</a></dt> <dd>Simple barge motion example with coefficients calculated from WAMIT.</dd>
+<dt><a href="https://vesseljs.org/examples/Explore_file_side_to_side.html">Explore_file_side_to_side.html</a></dt> <dd>Visualization of side to side operation with a platform and one vessel.</dd>
+<dt><a href="https://vesseljs.org/examples/Simple_example_with_explore_file.html">Simple_example_with_explore_file.html</a></dt> <dd>Simple example with vessel linked to a fixed platform.</dd>
 </dl>
 
 <h3>Fuel Consumption</h3>
