@@ -12,6 +12,7 @@ You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issu
 
 ## Contents
 * [[API Reference]]
+* [[3D Engine]]
 * [Release Notes](/shiplab/vesseljs/releases)
 * [[Examples]]
 * [[Resources]]
