@@ -5,5 +5,6 @@ Vessel.js
 
 * [[Home]]
 * [[API Reference]]
+* [[3D Visualizations]]
 * [[Examples]]
 * [[Resources]]
