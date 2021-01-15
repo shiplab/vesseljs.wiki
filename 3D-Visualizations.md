@@ -21,6 +21,6 @@ An ocean model with waves can be added to the 3D visualization environment. The 
 Ocean({parentGUI: gui, size: oSize, segments: 127})
 ```
 
-Where `gui` is the graphic interface controller for modifying the physical parameters of the wave in real-time. The physical parameters are the period `T`, amplitude `A`, direction `theta`, phase shift `Phi` and length `L`. However, the script automatically calculates the wave length based on the period according to the dispersion relation for deep waters. Alternatively, there is an other version of the ocean visualization: a [configurable ocean](../tree/master/examples/3D_engine/Configurable_ocean_v2.js) which allows simple inclusion of multiple waves to represent complex ocean states, among other features.
+Where `gui` is the graphic interface controller for modifying the physical parameters of the wave in real-time. The physical parameters are the period `T`, amplitude `A`, direction `theta`, phase shift `phi` and length `L`. However, the script automatically calculates the wave length based on the period according to the dispersion relation for deep waters. Alternatively, there is an other version of the ocean visualization: a [configurable ocean](../tree/master/examples/3D_engine/Configurable_ocean_v2.js) which allows simple inclusion of multiple waves to represent complex ocean states, among other features.
 
 ### Operations
