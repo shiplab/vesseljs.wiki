@@ -1,5 +1,7 @@
 Vessel.js can be linked to a [3D engine](../tree/master/examples/3D_engine) built with the [Three.js](https://threejs.org/) library for visualizing different simulations. The examples can be created with a single ship specification or an entire maritime operation, e.g., ship in transit or motion response to waves.
 
+## Ship and Systems
+
 ### Ship Object
 
 Once a ship object has been created as an instance, its visualization can be generated automatically with the script [Ship3D](../tree/master/examples/3D_engine/Ship3D_v2.js):
@@ -22,7 +24,7 @@ The examples include also other 3D models created with Three.js objects, such as
 
 Since the visualization is based on a Three.js scene, it is possible to add any 3D models to the visualization. For example, in case the user does not want to define a ship specification as explained above, they can load a model in the STL or glTF formats, then manipulate them inside the visualization environment. However, in that case the 3D models will not be attached to any functions for analyses such as calculation of draft, CG or motion response.
 
-### Ocean
+## Ocean
 
 An ocean model with waves can be added to the 3D visualization environment. The most used version is the [regular ocean model](../tree/master/examples/3D_engine/Regular_ocean.js), which creates an ocean with a single regular wave:
 ```js
@@ -31,4 +33,4 @@ Ocean({parentGUI: gui, size: oSize, segments: 127})
 
 Where `gui` is the graphic interface controller for modifying the physical parameters of the wave in real-time. The physical parameters are the period `T`, amplitude `A`, direction `theta`, phase shift `phi` and length `L`. However, the script automatically calculates the wave length based on the period according to the dispersion relation for deep waters. Alternatively, there is an other version of the ocean visualization: a [configurable ocean](../tree/master/examples/3D_engine/Configurable_ocean_v2.js) which allows simple inclusion of multiple waves to represent complex ocean states, among other features.
 
-### Operations
+## Operations
