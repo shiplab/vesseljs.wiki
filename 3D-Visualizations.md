@@ -18,7 +18,7 @@ When stored in the ship specification and ship object, the coordinates of these 
 
 ### Auxiliary Systems
 
-The examples include also other 3D models created with Three.js objects, such as offshore lines (catenary mooring and hawsers), or an A-frame for lifting operations.
+The examples include also other 3D elements, such as offshore lines (catenary mooring and hawsers), or an A-frame for lifting operations. These elements are created separately from the ship specification with the suitable Three.js objects and then are added to the 3D scene and connected to the ship model.
 
 ### Other Approaches for Loading 3D Models
 
