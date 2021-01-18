@@ -22,15 +22,23 @@ The examples include also other 3D elements, such as offshore lines (catenary mo
 
 ### Other Approaches for Loading 3D Models
 
-Since the visualization is based on a Three.js scene, it is possible to add any 3D models to the visualization. For example, in case the user does not want to define a ship specification as explained above, they can load a model in the STL or glTF formats, then manipulate them inside the visualization environment. However, in that case the 3D models will not be attached to any functions for analyses such as calculation of draft, CG or motion response.
+Since the visualization is based on a Three.js scene, it is possible to add external 3D models to the visualization such as ships, rigs, systems or components. For example, in case the user does not want to define a ship specification as explained above, they can load a model in the STL or glTF formats, then manipulate them inside the visualization environment. However, in that case the 3D models will not be attached to any functions for analyses such as calculation of draft, CG or motion response.
 
 ## Ocean
+
+### Regular Wave
 
 An ocean model with waves can be added to the 3D visualization environment. The most used version is the [regular ocean model](../tree/master/examples/3D_engine/Regular_ocean.js), which creates an ocean with a single regular wave:
 ```js
 Ocean({parentGUI: gui, size: oSize, segments: 127})
 ```
 
-Where `gui` is the graphic interface controller for modifying the physical parameters of the wave in real-time. The physical parameters are the period `T`, amplitude `A`, direction `theta`, phase shift `phi` and length `L`. However, the script automatically calculates the wave length based on the period according to the dispersion relation for deep waters. Alternatively, there is an other version of the ocean visualization: a [configurable ocean](../tree/master/examples/3D_engine/Configurable_ocean_v2.js) which allows simple inclusion of multiple waves to represent complex ocean states, among other features.
+Where `gui` is the graphic interface controller for modifying the physical parameters of the wave in real-time. The physical parameters are the period `T`, amplitude `A`, direction `theta`, phase shift `phi` and length `L`. However, the script automatically calculates the wave length based on the period according to the dispersion relation for deep waters.
+
+### Irregular Sea State
+
+Alternatively, there is an other version of the ocean visualization: a [configurable ocean](../tree/master/examples/3D_engine/Configurable_ocean_v2.js) which allows inclusion of multiple waves to represent complex ocean states, among other features.
 
 ## Operations
+
+A visualization of operation can be created by combining the ocean model, a ship model and eventually other elements. Most of the simulations focus on simulation of motion in waves, however there are several ways to calculate the motion response.
