@@ -23,7 +23,7 @@ The examples include also other 3D elements, such as offshore lines (catenary mo
 ### Other Approaches for Loading 3D Models
 
 Since the visualization is based on a Three.js scene, it is possible to add external 3D models to the visualization such as ships, rigs, systems or components. For example, in case the user does not want to define a ship specification as explained above, they can load a model in the STL or glTF formats, then manipulate them inside the visualization environment. However, in that case the 3D models will not be attached to any functions for analyses such as calculation of draft, CG or motion response.
-* (Preliminary UI concept for hierarchical navigation of ship components with the glTF format.)[https://shiplab.github.io/vesseljs/examples/Gunnerus_Browser.html]
+* [Preliminary UI concept for hierarchical navigation of ship components with the glTF format.](https://shiplab.github.io/vesseljs/examples/Gunnerus_Browser.html)
 
 ## Ocean
 
