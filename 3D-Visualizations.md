@@ -59,5 +59,5 @@ In the third and final approach for calculation of motion response, the equation
 
 ### Other Visualizations
 
-A few examples illustrate visualizations for other purposes:
+A few examples illustrate visualizations for other purposes. For more details about the simulation, read the paper linked on the example.
 * [Simulation of dissolution and capacity of an offshore salt cave.](https://shiplab.github.io/vesseljs/examples/epoch.html)
