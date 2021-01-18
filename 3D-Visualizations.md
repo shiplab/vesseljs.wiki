@@ -23,6 +23,7 @@ The examples include also other 3D elements, such as offshore lines (catenary mo
 ### Other Approaches for Loading 3D Models
 
 Since the visualization is based on a Three.js scene, it is possible to add external 3D models to the visualization such as ships, rigs, systems or components. For example, in case the user does not want to define a ship specification as explained above, they can load a model in the STL or glTF formats, then manipulate them inside the visualization environment. However, in that case the 3D models will not be attached to any functions for analyses such as calculation of draft, CG or motion response.
+* (Preliminary UI concept for hierarchical navigation of ship components with the glTF format.)[https://shiplab.github.io/vesseljs/examples/Gunnerus_Browser.html]
 
 ## Ocean
 
@@ -42,3 +43,21 @@ Alternatively, there is an other version of the ocean visualization: a [configur
 ## Operations
 
 A visualization of operation can be created by combining the ocean model, a ship model and eventually other elements. Most of the simulations focus on simulation of motion in waves, however there are several ways to calculate the motion response.
+
+### Ship Motion Response with Closed-Form Expressions
+
+Once a 3D model is created from a ship object, it is possible to calculate its amplitude response to regular waves with [closed-form expressions](https://www.sciencedirect.com/science/article/pii/S0029801803001082), which provide an initial estimate for conceptual design stage. After they are calculated they can be used to create a sinusoidal time series and synced with the wave visualization.
+
+### Ship Motion Response with RAO Results
+
+A second approach to visualize motion response is to calculate the response amplitude operators with an exertenal software suite (e.g., strip theory or boundary element method) and them import them to an application. Once the results are imported they may be converted to a time series and visualized in sync with the waves.
+
+### Barge Motion Response with Equations of Motion
+
+In the third and final approach for calculation of motion response, the equations of motion are solved in real-time during the execution of the web application. This has been accomplished by making use of the ordinary differential equation solver provided by the [Numeric.js](https://github.com/sloisel/numeric) library. As the calculation of the hydrodynamic coefficients for solution of the ODEs is quite challenging, the examples following that approach have been simplified in terms of features and hull geometry (for more details, read the report on the link below).
+* [Simulation of barge motion with real-time ODE solving.](https://shiplab.github.io/vesseljs/examples/Ship_in_Ocean_dynamical_MooringWave.html)
+
+### Other Visualizations
+
+A few examples illustrate visualizations for other purposes:
+* [Simulation of dissolution and capacity of an offshore salt cave.](https://shiplab.github.io/vesseljs/examples/epoch.html)
