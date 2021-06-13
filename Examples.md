@@ -54,9 +54,9 @@ Vessel.js tutorials are available on the [ObservableHQ notebook collection](http
 
 <h3>Maneuvering</h3>
 <dl>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring.html">Maneuvering</a></dt> <dd>A simplified maneuvering model.</dd>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring_UiTModel.html">ADAF Project</a></dt> <dd>A detailed maneuvering model, containing the features for fuel consumption model.</dd>
-<dt><a href="https://shiplab.github.io/vesseljs/examples/trondheim.html">Trondheim Scene</a></dt> <dd>A maneuvering application using the trondheim terrain in the back ground.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring.html">manoeuvring.html</a></dt> <dd>A simplified maneuvering model.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring_UiTModel.html">manoeuvring_UiTModel.html</a></dt> <dd>A detailed maneuvering model, containing the features for fuel consumption model.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/trondheim.html">trondheim.html</a></dt> <dd>A maneuvering application using the trondheim terrain in the back ground.</dd>
 </dl>
 
 <h3>3D Visualizations and General Arrangement</h3>
