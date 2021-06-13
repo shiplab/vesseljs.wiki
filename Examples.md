@@ -13,7 +13,7 @@ Below are some examples of how the library can be used, along with other librari
 * [Credited Libraries](#credited-libraries)
 
 ### Tutorials
-Vessel.js tutorials are available on the [ObservableHQ notebook collection](https://observablehq.com/collection/@icarofonseca/vessel-js). Don't know where to start? Try the [learning guide](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js).
+Vessel.js tutorials are available on the [ObservableHQ notebook collection](https://observablehq.com/collection/@icarofonseca/vessel-js). Don't know where to start? Try the [learning guide](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js) and the [step by step](https://observablehq.com/@icarofonseca/vessel-js-learn-guide?collection=@icarofonseca/vessel-js) full tutorial.
 
 <h3>Ship Motions</h3>
 <dl>
@@ -50,6 +50,13 @@ Vessel.js tutorials are available on the [ObservableHQ notebook collection](http
 <dt><a href="https://vesseljs.org/examples/blockCase_compare.html">blockCase_compare.html</a></dt> <dd>Comparison between manual and automatic calculations on a very simple ship.</dd>
 <dt><a href="https://vesseljs.org/examples/Hull_hydrostatics.html">Hull_hydrostatics.html</a></dt> <dd>This app calculates hydrostatic properties of a hull, with a slider to control the draft.</dd>
 <dt><a href="https://vesseljs.org/examples/Ship_stability_with_blocks.html">Ship_stability_with_blocks.html</a></dt> <dd>Calculation of ship stability properties with configurable cargo blocks.</dd>
+</dl>
+
+<h3>Maneuvering</h3>
+<dl>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring.html">Maneuvering</a></dt> <dd>A simplified maneuvering model.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/manoeuvring_UiTModel.html">ADAF Project</a></dt> <dd>A detailed maneuvering model, containing the features for fuel consumption model.</dd>
+<dt><a href="https://shiplab.github.io/vesseljs/examples/trondheim.html">Trondheim Scene</a></dt> <dd>A maneuvering application using the trondheim terrain in the back ground.</dd>
 </dl>
 
 <h3>3D Visualizations and General Arrangement</h3>
