@@ -9,3 +9,4 @@ Vessel.js
 * [[Examples]]
 * [[Resources]]
 * [[Credited libraries]]
+* [[Academic publications]]
