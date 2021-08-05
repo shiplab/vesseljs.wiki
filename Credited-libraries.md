@@ -1,4 +1,4 @@
-The developed applications use several open source libraries. The [3D engine](https://github.com/shiplab/vesseljs/tree/master/examples/3D_engine) is based on [Three.js](https://threejs.org/). You can find a comprehensive list of libraries on the [corresponding folder](https://github.com/shiplab/vesseljs/tree/master/examples/libs). Some of them are listed below.
+The developed applications use several open source libraries. The [3D engine](https://github.com/shiplab/vesseljs/tree/master/examples/3D_engine) is based on [Three.js](https://threejs.org/). You can find a comprehensive list of libraries on the [corresponding folder](https://github.com/shiplab/vesseljs/tree/master/examples/libs); some of them are listed below.
 
 ### Page layout
 * Bootstrap: http://getbootstrap.com/
