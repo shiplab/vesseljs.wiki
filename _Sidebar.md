@@ -8,3 +8,4 @@ Vessel.js
 * [[3D Visualizations]]
 * [[Examples]]
 * [[Resources]]
+* [[Credited libraries]]
