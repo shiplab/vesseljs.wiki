@@ -7,7 +7,18 @@
 				<li>Oliveira, F. F. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/open_6_DOF.pdf">
 						Implementation of Open Source Code for 6 Degrees of Freedom Simulations in Maritime Applications</a>. Report.
 				</li>
-				<li>Fonseca, Í. A; Gaspar, H. M. <a href="http://www.scs-europe.net/dlib/2019/2019-0023.htm"> A Prime on Web-Based Simulation</a>. 33rd ECMS, 2019, Caserta, Italy.
-				</li>
+
+```
+@InProceedings{Fonseca2019,
+  author    = {Icaro A. Fonseca and Henrique M. Gaspar},
+  booktitle = {{ECMS} 2019 Proceedings edited by Mauro Iacono, Francesco Palmieri, Marco Gribaudo, Massimo Ficco},
+  title     = {A Prime On Web-Based Simulation},
+  year      = {2019},
+  month     = {jun},
+  publisher = {{ECMS}},
+  doi       = {https://doi.org/10.7148/2019-0023},
+}
+```
+
 				<li>Fonseca, Í. A.; Oliveira, F. F.; Gaspar, H. M. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2019.pdf">
 						Virtual Prototyping and Simulation of Multibody Marine Operations Using Web-Based Technologies</a>. OMAE, 2019. Glasgow, Scotland.
