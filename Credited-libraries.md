@@ -13,3 +13,7 @@ The developed applications use several open source libraries. The [3D engine](ht
 * D3.js: https://d3js.org/
 * Plotly: https://plotly.com/javascript/
 * ZingChart: https://www.zingchart.com/ (Not open source, but proprietary freeware.)
+
+### Equations and mathematics
+* Algebra.js: https://algebra.js.org/
+* Numeric.js: https://github.com/sloisel/numeric (Not under support.)
