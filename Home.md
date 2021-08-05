@@ -4,10 +4,3 @@ The library is developed by Ship Design and Operation Lab at Norwegian Universit
 
 ## Contributing
 Create a pull request to the dev branch. It will be reviewed and considered for merging. The master branch is occasionally updated from the dev. You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
-
-## Contents
-* [[API Reference]]
-* [[3D Visualizations]]
-* [Release Notes](/shiplab/vesseljs/releases)
-* [[Examples]]
-* [[Resources]]
