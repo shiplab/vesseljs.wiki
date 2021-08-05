@@ -1,5 +1,4 @@
-			<ul>
-				<li>Gaspar, H. M. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf">
+<li>Gaspar, H. M. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf">
 						Vessel.js: An open and collaborative ship design object-oriented library</a>. IMDC, 2018, Helsinki, Finland.
 				</li>
 				<li>Fonseca, Í. A.; Gaspar, H. M.; Ryan, C. F.; Thomas, G. A. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/COMPIT_2018.pdf">
@@ -12,5 +11,3 @@
 				</li>
 				<li>Fonseca, Í. A.; Oliveira, F. F.; Gaspar, H. M. <a href="https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2019.pdf">
 						Virtual Prototyping and Simulation of Multibody Marine Operations Using Web-Based Technologies</a>. OMAE, 2019. Glasgow, Scotland.
-				</li>
-			</ul>
