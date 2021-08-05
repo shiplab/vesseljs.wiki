@@ -1,15 +1,34 @@
 1. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf) / [final version](https://www.taylorfrancis.com/chapters/edit/10.1201/9780429440533-10/) ). Reference:
 ```
-Gaspar, H. M. Vessel.js: An open and collaborative ship design object-oriented library</a>. IMDC, 2018, Helsinki, Finland.
+@InProceedings{gaspar2018veseljs,
+  author    = {Gaspar, H M},
+  title     = {Vessel.js: an open and collaborative ship design object-oriented library},
+  booktitle = {Marine Design Conference (IMDC'18)},
+  year      = {2018}
+}
 ```
+
 2. [Link to final version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/COMPIT_2018.pdf). Reference:
 ```
-Fonseca, Í. A.; Gaspar, H. M.; Ryan, C. F.; Thomas, G. A. An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations</a>. COMPIT, 2018. Pavone, Italy.
+@InProceedings{FonsecaGasparRyanEtAl2018,
+  author    = {{\'I}caro A. Fonseca and Henrique M. Gaspar and Christopher F. Ryan and Giles A. Thomas},
+  title     = {An Open and Collaborative Object-Oriented Taxonomy for Simulation of Marine Operations},
+  booktitle = {17th Conference on Computer and IT Applications in the Maritime Industries (COMPIT’18)},
+  year      = {2018},
+  pages     = {412--425},
+}
 ```
+
 3. [Link to final version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/open_6_DOF.pdf). Reference:
 ```
-Oliveira, F. F. Implementation of Open Source Code for 6 Degrees of Freedom Simulations in Maritime Applications</a>. Report.
+@TechReport{Oliveira2019,
+  author      = {Felipe Ferrari de Oliveira},
+  title       = {Implementation of Open Source Code for 6 Degrees of Freedom Simulations in Maritime Applications},
+  institution = {Ship Design and Operation Lab},
+  year        = {2019},
+}
 ```
+
 4. [Link to final version](https://doi.org/10.7148/2019-0023). Reference:
 ```
 @InProceedings{Fonseca2019,
@@ -19,10 +38,48 @@ Oliveira, F. F. Implementation of Open Source Code for 6 Degrees of Freedom Simu
   year      = {2019},
   month     = {jun},
   publisher = {{ECMS}},
-  doi       = {https://doi.org/10.7148/2019-0023},
+  doi       = {10.7148/2019-0023},
 }
 ```
+
 5. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2019.pdf) / [final version](https://doi.org/10.1115/omae2019-96051) ). Reference:
 ```
-<li>Fonseca, Í. A.; Oliveira, F. F.; Gaspar, H. M. Virtual Prototyping and Simulation of Multibody Marine Operations Using Web-Based Technologies</a>. OMAE, 2019. Glasgow, Scotland.
+@InProceedings{Fonseca2019a,
+  author    = {{\'{I}}caro A. Fonseca and Felipe F. de Oliveira and Henrique M. Gaspar},
+  booktitle = {Volume 7A: Ocean Engineering},
+  title     = {Virtual Prototyping and Simulation of Multibody Marine Operations Using Web-Based Technologies},
+  year      = {2019},
+  month     = {jun},
+  publisher = {American Society of Mechanical Engineers},
+  doi       = {10.1115/omae2019-96051},
+}
+```
+
+5. [Link to final version](https://doi.org/10.7148/2020-0214). Reference:
+```
+@InProceedings{Vieira2020,
+  author    = {Daniel Prata Vieira and Kazuo Nishimoto and Felipe Ferrari de Oliveira and Henrique M. Gaspar},
+  booktitle = {{ECMS} 2020 Proceedings edited by Mike Steglich, Christian Mueller, Gaby Neumann, Mathias Walther},
+  title     = {Simulation Of The Conceptual Design Of Offshore Salt Caves For {CO}2 Storage},
+  year      = {2020},
+  month     = {jun},
+  publisher = {{ECMS}},
+  doi       = {10.7148/2020-0214},
+}
+```
+
+6. [Link to final version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+```
+@Article{Miquel2020,
+  author    = {Sergi Escamilla i Miquel and {\'{I}}caro Arag{\~{a}}o Fonseca and Henrique Murilo Gaspar and Daniel Prata Vieira},
+  journal   = {Marine Systems {\&} Ocean Technology},
+  title     = {An open-source library for hydrodynamic simulation of marine structures},
+  year      = {2020},
+  month     = {jul},
+  number    = {3},
+  pages     = {160--174},
+  volume    = {15},
+  doi       = {10.1007/s40868-020-00083-3},
+  publisher = {Springer Science and Business Media {LLC}},
+}
 ```
