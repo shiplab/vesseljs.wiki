@@ -4,3 +4,5 @@ The library is developed by Ship Design and Operation Lab at Norwegian Universit
 
 ## Contributing
 Create a pull request to the dev branch. It will be reviewed and considered for merging. The master branch is occasionally updated from the dev. You are also welcome to create [issues](https://github.com/shiplab/vesseljs/issues) reporting bugs or suggesting improvements and features for development.
+
+We adopted [Mr.doob's Code Style™](https://github.com/mrdoob/three.js/wiki/Mr.doob%27s-Code-Style%E2%84%A2), which is gradually being enforced through the code base. You may find tools for automation of compliance [here](https://www.npmjs.com/package/eslint-config-mdcs).
