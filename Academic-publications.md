@@ -1,4 +1,4 @@
-1. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf) / [final version](https://www.taylorfrancis.com/chapters/edit/10.1201/9780429440533-10/) ). Reference:
+1. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf) / [published version](https://www.taylorfrancis.com/chapters/edit/10.1201/9780429440533-10/) ). Reference:
 ```
 @InProceedings{gaspar2018veseljs,
   author    = {Gaspar, H M},
@@ -8,7 +8,7 @@
 }
 ```
 
-2. [Link to final version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/COMPIT_2018.pdf). Reference:
+2. [Link to published version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/COMPIT_2018.pdf). Reference:
 ```
 @InProceedings{FonsecaGasparRyanEtAl2018,
   author    = {{\'I}caro A. Fonseca and Henrique M. Gaspar and Christopher F. Ryan and Giles A. Thomas},
@@ -19,7 +19,7 @@
 }
 ```
 
-3. [Link to final version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/open_6_DOF.pdf). Reference:
+3. [Link to published version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/open_6_DOF.pdf). Reference:
 ```
 @TechReport{Oliveira2019,
   author      = {Felipe Ferrari de Oliveira},
@@ -29,7 +29,7 @@
 }
 ```
 
-4. [Link to final version](https://doi.org/10.7148/2019-0023). Reference:
+4. [Link to published version](https://doi.org/10.7148/2019-0023). Reference:
 ```
 @InProceedings{Fonseca2019,
   author    = {Icaro A. Fonseca and Henrique M. Gaspar},
@@ -42,7 +42,7 @@
 }
 ```
 
-5. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2019.pdf) / [final version](https://doi.org/10.1115/omae2019-96051) ). Reference:
+5. [Link to published version](http://hdl.handle.net/11250/2633536). Reference:
 ```
 @InProceedings{Fonseca2019a,
   author    = {{\'{I}}caro A. Fonseca and Felipe F. de Oliveira and Henrique M. Gaspar},
@@ -55,7 +55,7 @@
 }
 ```
 
-5. [Link to final version](https://doi.org/10.7148/2020-0214). Reference:
+5. [Link to published version](https://doi.org/10.7148/2020-0214). Reference:
 ```
 @InProceedings{Vieira2020,
   author    = {Daniel Prata Vieira and Kazuo Nishimoto and Felipe Ferrari de Oliveira and Henrique M. Gaspar},
@@ -68,7 +68,7 @@
 }
 ```
 
-6. [Link to final version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+6. [Link to published version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
 ```
 @Article{Miquel2020,
   author    = {Sergi Escamilla i Miquel and {\'{I}}caro Arag{\~{a}}o Fonseca and Henrique Murilo Gaspar and Daniel Prata Vieira},
