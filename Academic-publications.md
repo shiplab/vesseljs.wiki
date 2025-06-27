@@ -86,7 +86,7 @@
 }
 ```
 
-7. [Link to published version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+7. [Link to published version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2022.pdf). Reference:
 ```
 @InProceedings{Oliveira2022,
   author    = {Felipe F. de Oliveira and {\'{I}}caro A. Fonseca and Henrique M. Gaspar},
@@ -103,7 +103,7 @@ ___
 
 ### Other Works
 
-1. [Link to published version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+1. [Link to published version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2024.pdf). Reference:
 ```
 @InProceedings{Bronson_2024b,
   author    = {Janica A. Bronson and {\'{I}}caro A. Fonseca and Henrique M. Gaspar},
