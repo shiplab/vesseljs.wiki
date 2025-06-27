@@ -1,3 +1,5 @@
+### Vessel.js
+
 1. Link to ( [preprint](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/IMDC_preprint.pdf) / [published version](https://www.taylorfrancis.com/chapters/edit/10.1201/9780429440533-10/) ). Reference:
 ```
 @InProceedings{gaspar2018veseljs,
@@ -46,7 +48,7 @@
 ```
 @InProceedings{Fonseca2019a,
   author    = {{\'{I}}caro A. Fonseca and Felipe F. de Oliveira and Henrique M. Gaspar},
-  booktitle = {Volume 7A: Ocean Engineering},
+  booktitle = {OMAE -- International Conference on Ocean, Offshore and Arctic Engineering},
   title     = {Virtual Prototyping and Simulation of Multibody Marine Operations Using Web-Based Technologies},
   year      = {2019},
   month     = {jun},
@@ -81,5 +83,35 @@
   volume    = {15},
   doi       = {10.1007/s40868-020-00083-3},
   publisher = {Springer Science and Business Media {LLC}},
+}
+```
+
+7. [Link to published version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+```
+@InProceedings{Oliveira2022,
+  author    = {Felipe F. de Oliveira and {\'{I}}caro A. Fonseca and Henrique M. Gaspar},
+  booktitle = {OMAE -- International Conference on Ocean, Offshore and Arctic Engineering},
+  title     = {Applying Open Web Architectures Towards Collaborative Maritime Design and Simulation},
+  year      = {2022},
+  month     = {jun},
+  publisher = {American Society of Mechanical Engineers},
+  doi       = {10.1115/omae2022-81505},
+}
+```
+
+___
+
+### Other Works
+
+1. [Link to published version](https://doi.org/10.1007/s40868-020-00083-3). Reference:
+```
+@InProceedings{Bronson_2024b,
+  author    = {Janica A. Bronson and {\'{I}}caro A. Fonseca and Henrique M. Gaspar},
+  booktitle = {OMAE -- International Conference on Ocean, Offshore and Arctic Engineering},
+  title     = {Challenges Towards an Integrated Digital Twin Platform for Maritime Systems: Tackling Shifts in Data Ownership},
+  year      = {2024},
+  month     = {jun},
+  publisher = {American Society of Mechanical Engineers},
+  doi       = {10.1115/omae2024-136483},
 }
 ```
