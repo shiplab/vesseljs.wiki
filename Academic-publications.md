@@ -98,20 +98,3 @@
   doi       = {10.1115/omae2022-81505},
 }
 ```
-
-___
-
-### Other Works
-
-1. [Link to published version](https://raw.githubusercontent.com/wiki/shiplab/vesseljs/files/OMAE_2024.pdf). Reference:
-```
-@InProceedings{Bronson_2024b,
-  author    = {Janica A. Bronson and {\'{I}}caro A. Fonseca and Henrique M. Gaspar},
-  booktitle = {OMAE -- International Conference on Ocean, Offshore and Arctic Engineering},
-  title     = {Challenges Towards an Integrated Digital Twin Platform for Maritime Systems: Tackling Shifts in Data Ownership},
-  year      = {2024},
-  month     = {jun},
-  publisher = {American Society of Mechanical Engineers},
-  doi       = {10.1115/omae2024-136483},
-}
-```
